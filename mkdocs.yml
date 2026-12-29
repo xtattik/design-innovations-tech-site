@@ -1,0 +1,81 @@
+site_name: Design Innovation Technology
+site_description: Stage 5 Design Innovation Technology course site - projects, workshops and course content
+# GUESS: Workers URL, right once deployed under the name in wrangler.jsonc
+site_url: https://design-innovations-tech-site.xtattik.workers.dev/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Start here:
+      - start/index.md
+      - "The six checkpoints": start/checkpoints.md
+      - "Your folio": start/folio.md
+  - Projects:
+      - projects/index.md
+      - "Project 1: one person, one problem": projects/project-1.md
+      - "Ideas: products": projects/products.md
+      - "Ideas: systems": projects/systems.md
+      - "Ideas: spaces and events": projects/spaces-and-events.md
+  - Learn:
+      - learn/index.md
+      - "Finding a need and writing a brief": learn/finding-a-need.md
+      - "Research and specifications": learn/research-and-specifications.md
+      - "Getting and choosing ideas": learn/ideas.md
+      - "Models and prototypes": learn/models-and-prototypes.md
+      - "Safe and legal making": learn/safe-making.md
+      - "Testing and evaluating": learn/testing-and-evaluating.md
+  - Workshops:
+      - workshops/index.md
+      - "Workshop safety": workshops/workshop-safety.md
+      - "Sketching": workshops/sketching.md
+      - "Measuring, card and quick models": workshops/card-models.md
+      - "Vector drawing and laser cutting": workshops/laser-cutting.md
+      - "3D modelling": workshops/3d-modelling.md
+      - "3D printing": workshops/3d-printing.md
+      - "Testing with people": workshops/testing-with-people.md
+  - Resources:
+      - resources/index.md
+      - Rubrics: resources/rubrics.md

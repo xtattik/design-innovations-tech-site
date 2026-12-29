@@ -1,0 +1,67 @@
+"""Checks that catch the mistakes we're most likely to make. Run: python -m pytest"""
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / 'docs'
+sys.path.insert(0, str(ROOT / 'tools'))
+import build_coverage  # noqa: E402
+
+LEVELS = ['Emerging', 'Developing', 'Competent', 'Proficient', 'Mastery']
+TOPICS = [p for p in sorted((DOCS / 'learn').glob('*.md')) if p.name != 'index.md']
+WORKSHOPS = [p for p in sorted((DOCS / 'workshops').glob('*.md')) if p.name != 'index.md']
+# How many content points each focus area has in the NESA Stage 5 syllabus (checked 29 December 2026).
+SYLLABUS = {'de': 7, 'dp': 9, 'ie': 13, 'inv': 10, 'idg': 9, 'pr': 4, 'ev': 5, 'ut': 5, 'at': 7}
+
+
+def read(p):
+    return p.read_text(encoding='utf-8')
+
+
+def test_every_content_point_has_one_home():
+    topics = yaml.safe_load(read(ROOT / 'teacher' / 'coverage.yaml'))['topics']
+    codes = [c for t in topics for c in t['points']]
+    assert sorted(codes) == sorted(f'{area}-{n:02}' for area, count in SYLLABUS.items() for n in range(1, count + 1))
+
+
+def test_coverage_matches_the_pages():
+    topics = yaml.safe_load(read(ROOT / 'teacher' / 'coverage.yaml'))['topics']
+    assert sorted(t['page'] for t in topics if t.get('page')) == [p.name for p in TOPICS]
+    assert read(ROOT / 'teacher' / 'coverage.md') == build_coverage.render(), 'run tools/build_coverage.py'
+
+
+def test_topic_pages_have_a_question_for_each_level_and_key_words():
+    for p in TOPICS:
+        text = read(p)
+        section = text.split('## Test yourself')[1].split('## Key words')
+        assert re.findall(r'^\d\. \*\*(\w+)\.\*\*', section[0], re.M) == LEVELS, p.name
+        assert re.findall(r'"Answer (\d)"', section[0]) == list('12345'), p.name
+        assert len(section) == 2, p.name
+
+
+def test_workshops_have_a_practice_piece_and_sign_off():
+    for p in WORKSHOPS:
+        assert '**Practice piece:**' in read(p) and '## Sign-off' in read(p), p.name
+
+
+def test_terminology():
+    # nesa.nsw.edu.au: "Aboriginal and Torres Strait Islander"; and no grade letters or grade-scale words for students
+    bad = re.compile(r'First Nations|\bATSI\b|\bAboriginals\b|Indigenous Australian|\b[A-E] grade\b|\bgrade [A-E]\b|A[–-]E\b')
+    for p in [*DOCS.rglob('*.md'), *(ROOT / 'teacher').glob('*.md'), ROOT / 'README.md']:
+        assert not bad.search(read(p)), (p.name, bad.search(read(p)))
+
+
+def test_site_builds_with_no_broken_links(tmp_path):
+    r = subprocess.run([sys.executable, '-m', 'mkdocs', 'build', '--strict', '--site-dir', str(tmp_path / 'site')],
+                       cwd=ROOT, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+
+
+def test_teacher_links():
+    for p in [*(ROOT / 'teacher').glob('*.md'), ROOT / 'README.md']:
+        for link in re.findall(r'\]\((?!https?:|#)([^)#]+)', read(p)):
+            assert (p.parent / link).exists(), (p.name, link)

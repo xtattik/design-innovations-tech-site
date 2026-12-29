@@ -1,0 +1,46 @@
+# Which topic page teaches each Stage 5 content point. Edit this file, then run: python tools/build_coverage.py
+# Codes match syllabus/dit-5.yaml in the DIT rubrics. The labels are short summaries, not NESA's wording.
+# page: the topic page in docs/learn, once it's written.
+topics:
+- name: What designers do
+  points: {de-01: purposes of design, de-02: design disciplines, dp-09: careers, ie-11: skills used in design industries}
+- name: Design processes and teamwork
+  points: {dp-04: design processes, dp-05: working across disciplines, ie-09: collaborating in design and production, at-07: digital tools for group work}
+- name: Finding a need and writing a brief
+  page: finding-a-need.md
+  points: {inv-04: finding needs and opportunities, inv-05: writing design briefs, inv-06: factors when analysing a brief, dp-02: factors that affect design, ie-07: finding opportunities in own projects}
+- name: Research and specifications
+  page: research-and-specifications.md
+  points: {inv-07: using research in decisions, inv-09: evaluating existing products, inv-10: writing specifications, ie-03: learning from innovative designers}
+- name: Getting and choosing ideas
+  page: ideas.md
+  points: {idg-03: generating ideas, idg-05: choosing against specifications, idg-06: critiquing ideas, ie-08: innovative design methods}
+- name: Drawing, folios and presenting
+  points: {idg-01: graphical communication, idg-02: annotating folios, at-05: digital presentation, ev-05: writing about design processes}
+- name: Models and prototypes
+  page: models-and-prototypes.md
+  points: {idg-07: modelling function and form, idg-09: refining through iteration, pr-01: building and testing prototypes}
+- name: Running a project
+  points: {inv-02: "managing time, money and resources", inv-03: managing data safely}
+- name: Safe and legal making
+  page: safe-making.md
+  points: {pr-04: safe work practices, at-01: using tools and technologies safely, idg-08: "regulations, standards and codes", de-05: industrial practices and workplace law}
+- name: Materials, tools and processes
+  points: {pr-02: justifying materials, pr-03: choosing and using tools}
+- name: Sustainable design
+  points: {de-06: why sustainability matters, inv-08: sustainable materials and strategies, idg-04: applying sustainable strategies, ut-05: technologies that support sustainability}
+- name: Digital making
+  points: {at-03: computer-aided design, at-04: computer-aided manufacturing, at-02: digital control technologies}
+- name: Testing and evaluating
+  page: testing-and-evaluating.md
+  points: {ev-01: ongoing evaluation, ev-02: suitability and end-user testing, ev-03: evaluating against specifications, ev-04: evaluating the process}
+- name: Responsibilities and ownership
+  points: {dp-01: ethical perspectives, dp-03: past and contemporary designers, dp-06: responsibilities of a designer, de-04: intellectual property}
+- name: Aboriginal and Torres Strait Islander design
+  points: {de-03: protocols and ICIP, de-07: sustainable use of resources, dp-07: Aboriginal and Torres Strait Islander designers, inv-01: "materials, technologies and Practices", ut-01: technologies that inform innovation}
+- name: Inclusive design
+  points: {ie-05: designs that improve inclusion, ie-06: universal design and safety by design in briefs, ut-03: assistive and adaptive technologies}
+- name: Innovation and enterprise
+  points: {ie-01: what innovation is, ie-02: types of innovation, ie-04: impacts of innovation, ie-10: entrepreneurial skills, ie-12: business plans and pitching, ie-13: writing about enterprise and innovation}
+- name: Technology past, present and future
+  points: {ut-02: impact of technologies over time, ut-04: writing critiques of technologies, dp-08: preferred futures, at-06: using AI critically and ethically}

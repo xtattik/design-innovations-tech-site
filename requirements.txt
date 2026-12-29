@@ -1,0 +1,3 @@
+# Design Innovation Technology - build/preview dependencies (Cloudflare installs this file only)
+mkdocs-material>=9.7,<10
+pymdown-extensions>=11,<12
