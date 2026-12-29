@@ -11,7 +11,7 @@ Open an idea to see the brief. Change anything you like: the best projects start
     - **What you'll learn:** timber or sheet work, safe finishes, testing with children
     - **Good size for:** a term
     - **Harder version:** design one toy that still works as the child gets older
-    - **Watch out for:** small parts. Toys for children up to 36 months must meet a [mandatory safety standard](https://www.productsafety.gov.au/product-safety-laws/safety-standards-bans/mandatory-standards/toys-for-children-up-to-and-including-36-months-of-age). Loose parts that fit inside a cylinder 31 mm wide and 57 mm long are a choking hazard.
+    - **Watch out for:** small parts. Toys for children up to 36 months must meet a [mandatory safety standard](https://www.productsafety.gov.au/business/search-mandatory-standards/toys-for-children-up-to-and-including-36-months-of-age-mandatory-standard). Loose parts that fit inside a cylinder 31 mm wide and 57 mm long are a choking hazard.
 
 ??? example "Board or card game"
     **Brief:** Design a game that takes under 20 minutes and is fun to play more than once.

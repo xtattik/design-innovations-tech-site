@@ -2,7 +2,7 @@
 
 ## Decide together
 
-1. **100 or 200 hours?** The 100-hour course needs at least two projects with folios, including at least one done as a group, and all nine outcomes. The 200-hour course needs all the content and at least four projects.
+1. **100 or 200 hours?** The site is built for 200, and [this page](100-or-200-hours.md) shows what to leave out for 100. The 100-hour course needs at least two projects with folios, including at least one done as a group, and all nine outcomes. The 200-hour course needs all the content and at least four projects.
 2. **What have the students already done?** Some may have done Design and Technology in Year 9. A student can't count both the 2019 Design and Technology course and this course for the same number of hours, so check each student's record with whoever enters courses.
 3. **How many lessons a week, how long, and which rooms?**
 4. **Who runs what?** Teacher A and Teacher B can swap between leading workshops and doing checkpoints.
@@ -27,7 +27,6 @@
 
 ## What isn't written yet
 
-- 12 of the 18 topic pages (see [coverage](coverage.md))
-- The electronics workshop and all of the choice workshops
-- Briefs and folios for Projects 2 to 4
+- The choice workshops, such as timber, sewing, kitchen and the CNC router
+- Teacher cards for the choice workshops, and week-by-week plans after Term 1
 - Printable workbooks for each topic

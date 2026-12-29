@@ -3,6 +3,7 @@
 ## Print these
 
 - [Project 1 folio (PDF)](../files/project-1-folio.pdf): a guided folio with space for every step
+- [Folio for any project (PDF)](../files/any-project-folio.pdf): for Projects 2 to 4, with team, planning and pitch pages
 - [All rubrics (PDF)](../files/rubrics/dit-stage5-outcome-rubrics.pdf), or [read them online](rubrics.md)
 
 ## Free tools for designing

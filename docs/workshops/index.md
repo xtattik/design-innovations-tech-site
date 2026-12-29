@@ -14,9 +14,8 @@ You can't use a machine without its sign-off. You can do a workshop early, or co
 | [Vector drawing and laser cutting](laser-cutting.md) | Two pieces that press together without glue | Laser cutter |
 | [3D modelling](3d-modelling.md) | A digital copy of a real part | |
 | [3D printing](3d-printing.md) | A clip that fits a real part | 3D printer |
+| [Electronics and Arduino](electronics.md) | A light that turns on in the dark | Electronics kit |
 | [Testing with people](testing-with-people.md) | A test of a classmate's prototype | |
-
-Electronics and Arduino is the last core workshop. It starts in Term 2.
 
 ## Choice workshops: coming during the year
 

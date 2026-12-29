@@ -1,12 +1,15 @@
 # Projects
 
-**You do three projects this year. Try to make each one a different type, because good designers can solve more than one kind of problem.**
+**There are four projects. Each one is a different type, because good designers can solve more than one kind of problem.**
 
-| Project | When | Start here |
+| Project | You'll design | Work |
 | --- | --- | --- |
-| 1. One person, one problem | Term 1 | [Project 1](project-1.md) |
-| 2. Team project | Term 2 | Choose with your team from [systems](systems.md) or [spaces and events](spaces-and-events.md) |
-| 3. My project | Terms 3 and 4 | Your own idea, or change one from any page |
+| [1. One person, one problem](project-1.md) | A small product for someone you know | Alone |
+| [2. Team system](project-2.md) | Something that senses and reacts | In a team |
+| [3. A place or an event](project-3.md) | A space or an event for a real group | Alone or in a group |
+| [4. My project](project-4.md) | Your own idea | Alone or in a group |
+
+Your teacher will tell you which ones your class does. If your class does fewer than four, you can take the others when you finish early.
 
 ## Four types of design
 

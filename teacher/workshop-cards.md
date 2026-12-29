@@ -61,6 +61,17 @@ Settings, speeds and machine rules depend on your equipment. Fill in the **At ou
 - **What goes wrong:** a poor first layer, tiny parts that come loose, supports everywhere because the part is upside down, everybody printing at once.
 - **At our school:** printer and nozzle: ______ Plastic: ______ Who removes stuck prints: ______ Ventilation: ______
 
+## Electronics and Arduino (three lessons, pairs)
+
+- **Before the day:** test every board and cable. Install the software, and check that student computers can upload to a board. Pack a kit for each pair, with a parts list to tick off at the end.
+- **Lesson 1:** breadboard and blink. Build the circuit once under a camera, then let them copy it.
+- **Lesson 2:** the button, then a planned fault. Loosen one wire in each circuit while they look away. They find it with the checklist.
+- **Lesson 3:** light sensor, Serial Monitor and choosing a limit.
+- **Say:** "Unplug, change, check, plug in."
+- **What goes wrong:** both LED legs in one row, the LED backwards, the wrong port, missing semicolons, 5V joined to GND.
+- **Don't sign off if** they change wires while it's plugged in.
+- **At our school:** boards and how many: ______ Software and login: ______ Spare LEDs: ______
+
 ## Testing with people (one lesson, whole class)
 
 - **Set up:** pairs with any prototype or card model.

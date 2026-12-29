@@ -3,6 +3,7 @@
 **Your folio is the story of your design: what you decided, why, and what changed.** It's where most of the evidence for your marks comes from, because the finished product can't show how you got there.
 
 [Print the Project 1 folio (PDF)](../files/project-1-folio.pdf){ .md-button .md-button--primary }
+[Print the folio for any other project (PDF)](../files/any-project-folio.pdf){ .md-button }
 
 You can use the printed folio, a slide deck or a document. The sections are the same in each one.
 

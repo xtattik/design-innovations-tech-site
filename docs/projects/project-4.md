@@ -1,0 +1,88 @@
+# Project 4: my project
+
+**You choose the person, the problem and what you'll make. First, you have to convince somebody that it's worth doing.**
+
+[Print the folio (PDF)](../files/any-project-folio.pdf){ .md-button .md-button--primary }
+
+!!! abstract "The design brief"
+    You write it. It has to:
+
+    - solve a **real problem** for somebody other than you
+    - teach you **at least one new tool or skill**
+    - be a **different type** from your favourite project so far, unless your teacher agrees
+    - go through **two rounds** of testing with users
+    - be shown at the **class showcase**.
+
+Work alone, or in a small group.
+
+## Not sure what to do?
+
+- What annoyed somebody at home this week?
+- What did you wish you'd had time for in the last three projects?
+- Which tool have you never used?
+- What does a local club, shop or shelter need?
+- Look through the ideas for [products](products.md), [systems](systems.md) and [spaces and events](spaces-and-events.md).
+
+## The proposal
+
+Write one page before Checkpoint 1.
+
+1. **Who** is it for, and how do you know that they need it?
+2. **What** will you make? One sentence.
+3. **What will you learn** that you can't do now?
+4. **What do you need?** Materials, tools, money and help
+5. **What's the smallest version** that would still be useful?
+6. **What's most likely to go wrong?**
+
+Question 5 matters most. Make the smallest version first. If there's time, add the rest.
+
+## Pitch it
+
+Give a [two-minute pitch](../learn/innovation-and-enterprise.md#the-two-minute-pitch) to the class. They'll answer three questions: Is the problem real? Can it be finished? What would make it better?
+
+## What you'll learn
+
+Everybody reads [Innovation and enterprise](../learn/innovation-and-enterprise.md) and writes a one-page business plan, even if it won't be sold. Then look at the [list of topics](../learn/index.md). Finish any that you haven't done.
+
+## Your steps
+
+### 1. Brief approved
+
+- [ ] Proposal and pitch
+- [ ] Interview, and write the brief
+- [ ] **Checkpoint 1.**
+
+### 2. Idea chosen
+
+- [ ] Research, including what people pay for something similar
+- [ ] Specifications, ideas and choice
+- [ ] **Checkpoint 2.**
+
+### 3. Safe to make
+
+- [ ] New workshop finished and signed off
+- [ ] Drawings, budget, Gantt chart and risk assessment
+- [ ] **Checkpoint 3.**
+
+### 4. Prototype tested
+
+- [ ] Round one: a rough version, tested early
+- [ ] Round two: a better version, tested with different people
+- [ ] Business plan finished
+- [ ] **Checkpoint 4.**
+
+### 5. Finished
+
+- [ ] Final version
+- [ ] Showcase display: the product, one poster and one thing that visitors can try
+- [ ] **Checkpoint 5.**
+
+### 6. Evaluated
+
+- [ ] Evaluate the design and your process
+- [ ] Compare your rubric levels with Project 1. What changed?
+- [ ] **Checkpoint 6.**
+
+## How it's marked
+
+Choose your level on **every** [rubric](../resources/rubrics.md), using your best evidence from the whole course.

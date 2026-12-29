@@ -45,7 +45,7 @@ Open an idea to see the brief. Change anything you like: the best projects start
     - **What you'll learn:** sewing, soft circuits, conductive thread, battery safety
     - **Good size for:** a term
     - **Harder version:** make it respond to movement or braking
-    - **Watch out for:** button batteries can kill a small child who swallows one. Choose a different battery if you can. If you can't, the [safety standard](https://productsafety.gov.au/product-safety-laws/safety-standards-bans/mandatory-standards/consumer-goods-products-containing-buttoncoin-batteries-safety-standard) covers how the battery must be secured.
+    - **Watch out for:** button batteries can kill a small child who swallows one. Choose a different battery if you can. If you can't, the [safety standard](https://www.productsafety.gov.au/business/search-mandatory-standards/button-and-coin-batteries-mandatory-standards/products-containing-button-and-coin-batteries-mandatory-safety-standard) covers how the battery must be secured.
 
 ??? example "Switch or controller for limited movement"
     **Brief:** Design a switch or controller that one person can use with the movement they have.

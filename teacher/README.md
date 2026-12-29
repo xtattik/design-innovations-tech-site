@@ -8,6 +8,7 @@ These notes are for whoever teaches the course. They aren't part of the website,
 | [workshop-cards.md](workshop-cards.md) | Running each core workshop: set-up, timing, what to say, what goes wrong |
 | [safety-checklist.md](safety-checklist.md) | What to have in place before anyone uses a tool |
 | [coverage.md](coverage.md) | Where each NESA content point is taught, and what has been written so far |
+| [100-or-200-hours.md](100-or-200-hours.md) | Choosing projects and topics for a shorter course |
 | [january-meeting.md](january-meeting.md) | Decisions to make together, and what to test |
 
 ## How the course works in one minute
