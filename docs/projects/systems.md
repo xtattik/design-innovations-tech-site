@@ -45,7 +45,7 @@ Open an idea to see the brief. Change anything you like: the best projects start
     - **What you'll learn:** sewing, soft circuits, conductive thread, battery safety
     - **Good size for:** a term
     - **Harder version:** make it respond to movement or braking
-    - **Watch out for:** button batteries can kill a small child who swallows one. Choose a different battery if you can. If you can't, the [safety standard](https://productsafety.gov.au/product-safety-laws/safety-standards-bans/mandatory-standards/consumer-goods-products-containing-buttoncoin-batteries-safety-standard) covers how the battery must be secured.
+    - **Watch out for:** button batteries can kill a small child who swallows one. Choose a different battery if you can. If you can't, the [safety standard](https://www.productsafety.gov.au/business/search-mandatory-standards/button-and-coin-batteries-mandatory-standards/products-containing-button-and-coin-batteries-mandatory-safety-standard) covers how the battery must be secured.
 
 ??? example "Switch or controller for limited movement"
     **Brief:** Design a switch or controller that one person can use with the movement they have.
@@ -71,3 +71,12 @@ Open an idea to see the brief. Change anything you like: the best projects start
     - **Good size for:** a major project
     - **Harder version:** make it succeed nine times out of ten, and show the data
     - **Watch out for:** moving parts. Keep fingers, hair and lanyards clear.
+
+??? example "Getting there"
+    **Brief:** Improve one real trip, such as moving people through the school gate or getting equipment to the oval.
+
+    - **Who it could be for:** students at the bus stop, bike riders, a canteen that delivers lunches
+    - **What you'll learn:** watching and counting, mapping, models, signs, testing with crowds
+    - **Good size for:** a term
+    - **Harder version:** model it with real numbers, make one change and measure the time saved
+    - **Watch out for:** traffic. Count from a safe place that your teacher has approved.

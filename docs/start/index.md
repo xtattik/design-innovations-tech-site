@@ -2,13 +2,18 @@
 
 **You learn design by designing. Most of your class time is for making, testing and getting help, and this site covers the rest.**
 
-## Your year
+## Your projects
 
-| When | Project | What you choose |
-| --- | --- | --- |
-| Term 1 | [One person, one problem](../projects/project-1.md): make a small product for someone you know | The person and the problem |
-| Term 2 | Team project: design a system, a space or an event | Your team's project, from the [ideas pages](../projects/index.md) |
-| Terms 3 and 4 | My project: propose, pitch, make, test and exhibit your own idea | Almost everything |
+The course has four projects. You choose more for yourself each time.
+
+| Project | What you choose |
+| --- | --- |
+| [1. One person, one problem](../projects/project-1.md): make a small product for someone you know | The person and the problem |
+| [2. Team system](../projects/project-2.md): build something that senses and reacts | Your team's user, and what it does |
+| [3. A place or an event](../projects/project-3.md): design somewhere to go, or something to join | The place, the people and the part that you build |
+| [4. My project](../projects/project-4.md): propose, pitch, make, test and exhibit your own idea | Almost everything |
+
+Your teacher will tell you which projects your class does. A shorter course might leave out Project 3.
 
 If you finish early, you don't wait for the class. You take the harder version of your brief, or start another project in an area you haven't tried.
 

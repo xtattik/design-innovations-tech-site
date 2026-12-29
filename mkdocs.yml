@@ -53,20 +53,41 @@ nav:
       - start/index.md
       - "The six checkpoints": start/checkpoints.md
       - "Your folio": start/folio.md
+      - "Your laptop and software": start/your-laptop.md
   - Projects:
       - projects/index.md
       - "Project 1: one person, one problem": projects/project-1.md
+      - "Project 2: team system": projects/project-2.md
+      - "Project 3: a place or an event": projects/project-3.md
+      - "Project 4: my project": projects/project-4.md
       - "Ideas: products": projects/products.md
       - "Ideas: systems": projects/systems.md
       - "Ideas: spaces and events": projects/spaces-and-events.md
   - Learn:
       - learn/index.md
-      - "Finding a need and writing a brief": learn/finding-a-need.md
-      - "Research and specifications": learn/research-and-specifications.md
-      - "Getting and choosing ideas": learn/ideas.md
-      - "Models and prototypes": learn/models-and-prototypes.md
-      - "Safe and legal making": learn/safe-making.md
-      - "Testing and evaluating": learn/testing-and-evaluating.md
+      - Understand:
+          - "What designers do": learn/what-designers-do.md
+          - "Design processes and teamwork": learn/design-processes.md
+          - "Finding a need and writing a brief": learn/finding-a-need.md
+          - "Research and specifications": learn/research-and-specifications.md
+      - Design:
+          - "Getting and choosing ideas": learn/ideas.md
+          - "Drawing, folios and presenting": learn/drawing-and-presenting.md
+          - "Models and prototypes": learn/models-and-prototypes.md
+          - "Running a project": learn/running-a-project.md
+      - Make and test:
+          - "Safe and legal making": learn/safe-making.md
+          - "Materials, tools and processes": learn/materials-and-tools.md
+          - "Digital making": learn/digital-making.md
+          - "Testing and evaluating": learn/testing-and-evaluating.md
+      - Design for people and the planet:
+          - "Sustainable design": learn/sustainable-design.md
+          - "Responsibilities and ownership": learn/responsibilities.md
+          - "Aboriginal and Torres Strait Islander design": learn/aboriginal-and-torres-strait-islander-design.md
+          - "Inclusive design": learn/inclusive-design.md
+      - Take it further:
+          - "Innovation and enterprise": learn/innovation-and-enterprise.md
+          - "Technology past, present and future": learn/technology-and-futures.md
   - Workshops:
       - workshops/index.md
       - "Workshop safety": workshops/workshop-safety.md
@@ -75,6 +96,7 @@ nav:
       - "Vector drawing and laser cutting": workshops/laser-cutting.md
       - "3D modelling": workshops/3d-modelling.md
       - "3D printing": workshops/3d-printing.md
+      - "Electronics and Arduino": workshops/electronics.md
       - "Testing with people": workshops/testing-with-people.md
   - Resources:
       - resources/index.md

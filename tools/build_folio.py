@@ -28,7 +28,7 @@ h1 { font-size: 21pt; color: #a8480f; margin: 0 0 3mm } p { margin: 2mm 0 }
 h2 { background: #a8480f; color: #fff; font-size: 14pt; padding: 2.2mm 4mm; border-radius: 2mm; margin: 0 0 3mm; break-after: avoid }
 h3 { font-size: 12pt; color: #6e2d07; margin: 5mm 0 1mm; break-after: avoid }
 blockquote { margin: 3mm 0; padding: 2mm 4mm; background: #fbe6d8; border-left: 1.2mm solid #a8480f; break-inside: avoid }
-table { border-collapse: collapse; width: 100%; margin: 2mm 0; break-inside: avoid } th { background: #fbe6d8; text-align: left }
+table { border-collapse: collapse; width: calc(100% - 1mm); margin: 2mm 0.5mm; break-inside: avoid } th { background: #fbe6d8; text-align: left }
 td, th { border: .3mm solid #999; padding: 1.4mm 2mm; vertical-align: top } td { height: var(--row, 9mm) }
 .ln { height: 8.5mm; border-bottom: .25mm solid #999 } .lines { margin-bottom: 3mm; break-inside: avoid }
 .boxes { display: grid; gap: 3mm; margin: 2mm 0; break-inside: avoid }

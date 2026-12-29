@@ -2,7 +2,7 @@
 
 **A 3D model is a set of sizes that you can change. Build it well and you can fix a mistake by typing one new number.** This is called computer-aided design (CAD).
 
-**Practice piece:** a digital copy of a real part, from your own measurements. **Time:** three lessons. **You need:** a computer, a 3D modelling program such as [Onshape](https://www.onshape.com/en/blog/education-plans-overview-student-educator-enterprise) (free for students, and runs in a web browser), and a caliper.
+**Practice piece:** a digital copy of a real part, from your own measurements. **Time:** three lessons. **You need:** a computer, a 3D modelling program such as [Onshape](https://www.onshape.com/en/blog/education-plans-overview-student-educator-enterprise) (free for students, and runs in a web browser) or [FreeCAD](https://www.freecad.org/downloads.php) (open source, and installed on your laptop), and a caliper. See [Your laptop and software](../start/your-laptop.md).
 
 ## The big idea: sketch, then extrude
 

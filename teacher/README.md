@@ -8,6 +8,8 @@ These notes are for whoever teaches the course. They aren't part of the website,
 | [workshop-cards.md](workshop-cards.md) | Running each core workshop: set-up, timing, what to say, what goes wrong |
 | [safety-checklist.md](safety-checklist.md) | What to have in place before anyone uses a tool |
 | [coverage.md](coverage.md) | Where each NESA content point is taught, and what has been written so far |
+| [100-or-200-hours.md](100-or-200-hours.md) | Choosing projects and topics for a shorter course |
+| [pacing.md](pacing.md) | How our pace compares with NESA's sample program |
 | [january-meeting.md](january-meeting.md) | Decisions to make together, and what to test |
 
 ## How the course works in one minute
@@ -15,7 +17,8 @@ These notes are for whoever teaches the course. They aren't part of the website,
 - Students do **real projects for real people**, alone or in small groups, at their own speed.
 - The website teaches the required content. Students read a page when their project needs it.
 - Every project has the same **six checkpoints**. A checkpoint is a two-minute talk. You say "go" or "fix this first".
-- **No tool without a sign-off.** Each workshop ends with a small practice piece and a checklist.
+- **No tool without a sign-off.** That means the online safety test, then your demonstration, then the student's own practice piece while you watch.
+- Students **bring their own laptops** and install the software at home. The list is on the [laptop page](../docs/start/your-laptop.md).
 - Students who are ready move on. You spend your time with the ones who aren't.
 
 ## A normal lesson

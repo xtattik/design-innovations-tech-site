@@ -2,7 +2,7 @@
 
 **A laser cutter follows the lines in your drawing with a very hot beam of light. If the drawing is accurate, the part is accurate.**
 
-**Practice piece:** two pieces that press together at a right angle, without glue. **Time:** three lessons. **You need:** a computer with a vector drawing program, such as Inkscape, a caliper, and 3 mm laser-safe plywood or MDF.
+**Practice piece:** two pieces that press together at a right angle, without glue. **Time:** three lessons. **You need:** your laptop with [Inkscape](../start/your-laptop.md) installed, a caliper, and 3 mm laser-safe plywood or MDF.
 
 !!! warning "Laser cutter rules"
     - **Never leave it while it's cutting.** Stay and watch. Small flames can grow in seconds.

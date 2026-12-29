@@ -39,7 +39,7 @@ def test_topic_pages_have_a_question_for_each_level_and_key_words():
         text = read(p)
         section = text.split('## Test yourself')[1].split('## Key words')
         assert re.findall(r'^\d\. \*\*(\w+)\.\*\*', section[0], re.M) == LEVELS, p.name
-        assert re.findall(r'"Answer (\d)"', section[0]) == list('12345'), p.name
+        assert re.findall(r'"Answer (\d)"', text) == list('12345'), p.name
         assert len(section) == 2, p.name
 
 

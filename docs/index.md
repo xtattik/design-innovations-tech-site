@@ -1,6 +1,6 @@
 # Design Innovation Technology
 
-**In this course you design and make things for real people.** You do three projects across the year, and you choose more for yourself each time.
+**In this course you design and make things for real people.** There are four projects, and you choose more for yourself each time.
 
 This site holds everything you need to work at your own pace: what to do, how to do it, and how to tell if it's good.
 
@@ -12,6 +12,7 @@ This site holds everything you need to work at your own pace: what to do, how to
 | Understand an idea, such as a design brief | [Learn](learn/index.md) |
 | Check what level my work is at | [Rubrics](resources/rubrics.md) |
 | Print my folio pages | [Your folio](start/folio.md) |
+| Set up my laptop | [Your laptop and software](start/your-laptop.md) |
 
 !!! warning "Before you touch a tool"
     You need a teacher's sign-off for each tool or machine before you use it. Start with [Workshop safety](workshops/workshop-safety.md).

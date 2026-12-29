@@ -2,7 +2,13 @@
 
 **Each workshop teaches you one tool or skill, and you make one small practice piece. Show it to your teacher to get signed off.**
 
-You can't use a machine without its sign-off. You can do a workshop early, or come back to one whenever you need it.
+For each tool or machine, there are three steps:
+
+1. **Learn:** read the workshop page, and finish the online safety test that your teacher sets.
+2. **Watch:** your teacher demonstrates it.
+3. **Show:** make the practice piece while your teacher watches.
+
+You can't use a machine until you've done all three. Passing the online test isn't enough by itself. You can do a workshop early, or come back to one whenever you need it.
 
 ## Core workshops: everyone does these
 
@@ -14,9 +20,8 @@ You can't use a machine without its sign-off. You can do a workshop early, or co
 | [Vector drawing and laser cutting](laser-cutting.md) | Two pieces that press together without glue | Laser cutter |
 | [3D modelling](3d-modelling.md) | A digital copy of a real part | |
 | [3D printing](3d-printing.md) | A clip that fits a real part | 3D printer |
+| [Electronics and Arduino](electronics.md) | A light that turns on in the dark | Electronics kit |
 | [Testing with people](testing-with-people.md) | A test of a classmate's prototype | |
-
-Electronics and Arduino is the last core workshop. It starts in Term 2.
 
 ## Choice workshops: coming during the year
 

@@ -39,7 +39,8 @@ def save(name, w, h, body):
     defs = ('<defs>'
             f'<marker id="e" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="{OR}"/></marker>'
             f'<marker id="s" markerWidth="8" markerHeight="8" refX="0" refY="3" orient="auto"><path d="M7,0 L0,3 L7,6 z" fill="{OR}"/></marker>'
-            f'<marker id="big" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="{GN}"/></marker></defs>')
+            f'<marker id="big" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="{GN}"/></marker>'
+            f'<marker id="grey" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="{GR}"/></marker></defs>')
     p.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
                  f'font-family="Arial, Helvetica, sans-serif">{defs}{body}</svg>\n', encoding='utf-8', newline='\n')
 
@@ -188,6 +189,125 @@ def layers():
     save('workshops/layers', 640, 250, b)
 
 
+def boxes(names, y=60, w=130, h=64, gap=50, x=20):
+    """A row of labelled boxes joined by arrows. A name can have two lines, split with |."""
+    b = ''
+    for i, n in enumerate(names):
+        bx = x + i * (w + gap)
+        b += rect(bx, y, w, h, LT, OR, 2.5, 'rx="8"')
+        lines = n.split('|')
+        for k, t in enumerate(lines):
+            b += text(bx + w / 2, y + h / 2 + 6 + (k - (len(lines) - 1) / 2) * 20, t, 16, weight='bold' if k == 0 else 'normal')
+        if i < len(names) - 1:
+            b += line(bx + w + 6, y + h / 2, bx + w + gap - 14, y + h / 2, GN, 3.5, 'marker-end="url(#big)"')
+    return b
+
+
+def double_diamond():
+    b = ''
+    for x, a, c, top in ((20, 'Discover', 'Define', 'Find the right problem'), (340, 'Develop', 'Deliver', 'Find the right answer')):
+        b += poly([(x, 130), (x + 160, 50), (x + 160, 210)], LT, OR) + poly([(x + 160, 50), (x + 320, 130), (x + 160, 210)], '#f1c9ae', OR)
+        b += text(x + 103, 136, a, 17, weight='bold') + text(x + 217, 136, c, 17, weight='bold') + text(x + 160, 30, top, 16, fill=GN, weight='bold')
+        b += text(x + 85, 235, 'go wide', 14, fill=GR) + text(x + 235, 235, 'go narrow', 14, fill=GR)
+    save('learn/double-diamond', 680, 250, b)
+
+
+def gantt():
+    jobs = [('Research and brief', 0, 1), ('Ideas', 1, 1), ('Order parts', 1, 1.5), ('Prototype', 2.5, 1), ('Test and change', 3.5, .75), ('Final version', 4.25, .75), ('Spare time', 5, 1)]
+    b = ''
+    for w in range(7):
+        b += line(180 + 80 * w, 40, 180 + 80 * w, 50 + 34 * len(jobs), '#ccc', 1)
+        if w < 6:
+            b += text(220 + 80 * w, 30, f'Week {w + 1}', 14)
+    for i, (n, s, d) in enumerate(jobs):
+        y = 50 + 34 * i
+        b += text(168, y + 18, n, 15, 'end')
+        spare = n == 'Spare time'
+        b += rect(180 + 80 * s, y, 80 * d, 24, '#fff' if spare else OR, OR, 2, 'rx="4"' + (' stroke-dasharray="5 4"' if spare else ''))
+    save('learn/gantt', 680, 300, b)
+
+
+def circular():
+    b = text(150, 28, 'A line', 18, weight='bold') + text(520, 28, 'A circle', 18, weight='bold')
+    for i, n in enumerate(('Take', 'Make', 'Use', 'Throw away')):
+        y = 50 + 66 * i
+        b += rect(85, y, 130, 40, '#eee' if i < 3 else '#d9b0a5', GR, 2, 'rx="8"') + text(150, y + 26, n, 16)
+        if i < 3:
+            b += line(150, y + 42, 150, y + 55, GR, 3, 'marker-end="url(#grey)"')
+    b += rect(355, 125, 100, 50, LT, OR, 2.5, 'rx="8"') + text(405, 156, 'Make', 17, weight='bold')
+    b += rect(585, 125, 100, 50, LT, OR, 2.5, 'rx="8"') + text(635, 156, 'Use', 17, weight='bold')
+    b += line(462, 150, 572, 150, GN, 3.5, 'marker-end="url(#big)"')
+    for d, x1, x2, n in ((45, 615, 425, 'Repair'), (85, 632, 408, 'Reuse'), (128, 652, 390, 'Recycle')):
+        b += f'<path d="M{x1},178 C{x1},{178 + d} {x2},{178 + d} {x2},188" fill="none" stroke="{GN}" stroke-width="3" marker-end="url(#big)"/>'
+        b += f'<rect x="{520 - 36}" y="{178 + d * .75 - 11:.0f}" width="72" height="20" fill="#fff"/>' + text(520, 178 + d * .75 + 5, n, 15, fill=GN, weight='bold')
+    save('learn/circular', 720, 310, b)
+
+
+def cad_cam():
+    save('learn/cad-cam', 720, 170, boxes(['CAD|your design', 'CAM|plans the path', 'Code|for the machine', 'Machine|makes the part'], 50))
+
+
+def control():
+    b = boxes(['Input|senses', 'Process|decides', 'Output|acts'], 40, 150, 70, 70, 30)
+    b += f'<path d="M545,114 C545,175 105,175 105,124" fill="none" stroke="{GN}" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#big)"/>'
+    b += text(325, 182, 'Feedback: check the result', 15, fill=GN)
+    save('learn/control', 650, 195, b)
+
+
+def breadboard():
+    b = rect(20, 20, 560, 300, '#fbfbf7', '#999', 2, 'rx="8"')
+    hole = lambda x, y: f'<circle cx="{x}" cy="{y}" r="4" fill="#555"/>'
+    cols = [60 + 32 * i for i in range(16)]
+    for y, c in ((45, '#d22'), (65, '#1a4fa0'), (275, '#d22'), (295, '#1a4fa0')):
+        b += line(48, y, 552, y, c, 9, 'opacity=".35" stroke-linecap="round"') + ''.join(hole(x, y) for x in cols)
+    for x in cols:
+        for y0 in (100, 190):
+            b += line(x, y0 - 2, x, y0 + 58, '#2d6a4f', 12, 'opacity=".3" stroke-linecap="round"') + ''.join(hole(x, y0 + 14 * k) for k in range(5))
+    b += rect(40, 167, 520, 12, '#ddd', '#bbb', 1)
+    b += text(595, 60, 'Rails: joined all', 14, 'start') + text(595, 78, 'the way along', 14, 'start')
+    b += text(595, 130, 'Row of five holes:', 14, 'start') + text(595, 148, 'joined together', 14, 'start')
+    b += text(595, 178, 'Gap: not joined', 14, 'start')
+    save('workshops/breadboard', 730, 340, b)
+
+
+def _resistor(x, y, label, vertical=False):
+    w, h = (18, 54) if vertical else (54, 18)
+    lab = text(x + 18, y + 5, label, 14, 'start') if vertical else text(x, y - 16, label, 14)
+    return rect(x - w / 2, y - h / 2, w, h, '#fff', INK, 2.5) + lab
+
+
+def _led(x, y):
+    b = poly([(x - 13, y - 14), (x - 13, y + 14), (x + 12, y)], '#ffd9d9', '#d22', 2.5) + line(x + 12, y - 14, x + 12, y + 14, '#d22', 3)
+    for d in (0, 11):
+        b += line(x - 2 + d, y - 19, x + 8 + d, y - 33, '#d22', 2)
+    return b + text(x, y + 34, 'LED', 14) + text(x - 26, y + 18, '+', 16)
+
+
+def _uno(pins, h):
+    b = rect(20, 30, 130, h, '#e3f0f3', '#2b6f80', 2.5, 'rx="8"') + text(75, 60, 'Arduino', 16, weight='bold')
+    for y, n in pins:
+        b += f'<circle cx="150" cy="{y}" r="5" fill="#2b6f80"/>' + text(138, y + 5, n, 14, 'end', weight='bold')
+    return b
+
+
+def _led_circuit(top, bottom):
+    b = line(150, top, 450, top) + line(450, top, 450, bottom) + line(450, bottom, 150, bottom)
+    return b + _resistor(240, top, '220 \u03a9') + _led(350, top)
+
+
+def circuits():
+    save('workshops/circuit-led', 480, 210, _led_circuit(85, 170) + _uno([(85, 'Pin 9'), (170, 'GND')], 160))
+    b = _led_circuit(85, 230) + line(150, 160, 230, 160) + line(290, 160, 380, 160) + line(380, 160, 380, 230)
+    b += f'<circle cx="230" cy="160" r="4" fill="{INK}"/><circle cx="290" cy="160" r="4" fill="{INK}"/><circle cx="380" cy="230" r="5" fill="{INK}"/>'
+    b += line(228, 146, 292, 146, INK, 3) + line(260, 146, 260, 134, INK, 3) + text(260, 184, 'Button', 14)
+    save('workshops/circuit-button', 480, 265, b + _uno([(85, 'Pin 9'), (160, 'Pin 2'), (230, 'GND')], 220))
+    b = _led_circuit(85, 330) + line(150, 150, 300, 150) + line(300, 150, 300, 330) + line(150, 235, 300, 235)
+    b += rect(291, 165, 18, 50, '#fff3c4', INK, 2.5) + text(320, 186, 'Light sensor', 14, 'start') + text(320, 203, '(LDR)', 14, 'start')
+    b += _resistor(300, 285, '10 k\u03a9', True) + ''.join(f'<circle cx="300" cy="{y}" r="5" fill="{INK}"/>' for y in (235, 330))
+    save('workshops/circuit-ldr', 480, 365, b + _uno([(85, 'Pin 9'), (150, '5V'), (235, 'A0'), (330, 'GND')], 320))
+
+
 if __name__ == '__main__':
-    for draw in (checkpoints, hierarchy, isometric, orthographic, kerf, extrude, layers):
+    for draw in (checkpoints, hierarchy, isometric, orthographic, kerf, extrude, layers,
+                 double_diamond, gantt, circular, cad_cam, control, breadboard, circuits):
         draw()

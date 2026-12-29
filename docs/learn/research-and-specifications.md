@@ -42,7 +42,17 @@ Products have to fit bodies. Measure your user, or several people like them.
 
 - For something a person **reaches**, design for the shortest reach.
 - For something a person **fits into**, design for the largest person.
-- For something a person **grips**, make a few sizes from card or clay and let them choose.
+- For something a person **grips**, make a few sizes from clay or foam and let them choose.
+
+Measurements of people's bodies are called **anthropometric data**. For a hand, measure:
+
+- **hand length**, from the crease at the wrist to the tip of the middle finger
+- **palm width**, across the knuckles without the thumb
+- **grip diameter:** the thickest tube they can hold with thumb and finger just touching.
+
+Compare your numbers with a published guide. For example, one [guide to tool handles](https://www.ccohs.ca/oshanswers/ergonomics/handtools/tooldesign.html) suggests about 40 mm across for a strong grip, and about 12 mm for careful work, such as holding a pen. Your user may need something different, so test it.
+
+Ask before you measure someone, and let them measure themselves if they'd prefer. Record the sizes, not the name.
 
 ## Writing specifications
 
@@ -55,6 +65,8 @@ Products have to fit bodies. Measure your user, or several people like them.
 | It should be easy to use | A new user can work it out in 30 seconds without help |
 | It should be cheap | Materials cost less than $5 |
 | It should look nice | Four out of five people choose it over the old one |
+
+Give each one a **reason** from your research. "Handle 35 mm across, because my user's grip was most comfortable at that size" is much stronger than a number you guessed.
 
 Five to eight is a good number. Mark the two that matter most to your user. You'll use them to choose an idea, and again to judge the finished design.
 
@@ -106,6 +118,7 @@ Five to eight is a good number. Mark the two that matter most to your user. You'
 | --- | --- |
 | Primary research | Information that you collect yourself. |
 | Secondary research | Information that somebody else collected. |
+| Anthropometric data | Measurements of people's bodies, used to make products fit. |
 | PMI | Plus, minus, interesting: a quick way to compare things. |
 | Specification | A clear, testable statement of what a design must do or be. |
 | Criteria | The things you judge a design against. |
