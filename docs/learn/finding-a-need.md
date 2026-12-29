@@ -70,6 +70,8 @@ These factors pull against each other. A stronger product often costs more. A ch
 
 ## Writing the brief
 
+Start with the **gap**: what happens now, and what should happen instead? Turn it into a question that starts with "How can I…". If your question already contains a product, take the product out. The [thinking guide](../start/thinking-guide.md#consider) goes through this step by step.
+
 A **design brief** is a short statement of the job. It says who, what, why and the limits. The limits are called **constraints**.
 
 > Design a **[kind of thing]** that helps **[person or group]** to **[do something]**, because **[reason you found out]**. It must **[constraints: size, cost, time, materials]**.

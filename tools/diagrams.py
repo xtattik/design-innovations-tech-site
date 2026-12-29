@@ -57,6 +57,23 @@ def checkpoints():
     save('start/checkpoints', 800, 200, b)
 
 
+def thinking_guide():
+    names = [('Consider', 'What needs', 'to change?'), ('Collect', 'What do I have', 'to work with?'), ('Combine', 'What could', 'work together?'),
+             ('Craft', 'How will I', 'make it happen?'), ('Critique', 'Did it', 'work?')]
+    b = text(12, 122, 'How', 16, 'start', GR, 'bold') + text(12, 142, 'things are', 16, 'start', GR, 'bold')
+    b += text(988, 122, 'How they', 16, 'end', GR, 'bold') + text(988, 142, 'should be', 16, 'end', GR, 'bold')
+    b += line(92, 128, 112, 128, GR, 3, 'marker-end="url(#grey)"') + line(882, 128, 902, 128, GR, 3, 'marker-end="url(#grey)"')
+    for i, (a, q, r) in enumerate(names):
+        x = 122 + 154 * i
+        b += rect(x, 78, 132, 100, OR, 'none', 0, 'rx="12"')
+        b += text(x + 66, 109, a, 20, fill='#fff', weight='bold') + text(x + 66, 136, q, 15, fill='#fff') + text(x + 66, 156, r, 15, fill='#fff')
+        if i < 4:
+            b += line(x + 134, 128, x + 149, 128, GR, 3, 'marker-end="url(#grey)"')
+    b += f'<path d="M804,74 C780,20 210,20 190,70" fill="none" stroke="{GN}" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#big)"/>'
+    b += text(497, 22, 'Something still missing? Ask what the gap is now.', 16, fill=GN)
+    save('start/thinking-guide', 1000, 195, b)
+
+
 def hierarchy():
     rows = [('Eliminate', '#2d6a4f'), ('Substitute', '#4f8a5b'), ('Isolate', '#8a9a3f'), ('Engineering controls', '#c98a1b'),
             ('Administrative controls', '#c9651b'), ('PPE', '#a83a1b')]
@@ -308,6 +325,6 @@ def circuits():
 
 
 if __name__ == '__main__':
-    for draw in (checkpoints, hierarchy, isometric, orthographic, kerf, extrude, layers,
+    for draw in (checkpoints, thinking_guide, hierarchy, isometric, orthographic, kerf, extrude, layers,
                  double_diamond, gantt, circular, cad_cam, control, breadboard, circuits):
         draw()

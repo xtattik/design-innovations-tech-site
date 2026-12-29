@@ -14,6 +14,10 @@ Making ideas and judging ideas use different kinds of thinking. If you judge too
 
 Fold a sheet of A4 paper into eight boxes. Set a timer for eight minutes. Draw one idea in each box, one minute each. Bad drawings are fine. The last three are often the most interesting, because you've used up the obvious ones.
 
+### Your backpack
+
+New ideas are old things, combined in a new way. List what you can **do**, what you **know about** and what you **have**. Pick one from each list and ask what they could make together. See [Collect and Combine](../start/thinking-guide.md#collect) in the thinking guide.
+
 ### SCAMPER
 
 Take any idea, or a product that exists, and ask:

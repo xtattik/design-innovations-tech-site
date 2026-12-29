@@ -48,6 +48,12 @@ You need both. A chair can hold 200 kg and still be uncomfortable.
 
     **A strong evaluation:** "The stand met the cost specification and mostly met the tipping one. It was slower to clean than I wanted, because flour collected in the joint. One user took 19 seconds. I would fill the joint, or cut the base from one piece. Cleaning mattered most to my user, so this is the first thing I'd fix."
 
+### Look for what you didn't want
+
+A design can meet every specification and still cause a new problem. A louder doorbell helps one person to hear it, and wakes the baby. So also ask: **What does it do that I didn't want?**
+
+Then decide if you're finished. If a **need** isn't met, go around again. If only a **want** is missing, fix it if there's time, or explain it. The [thinking guide](../start/thinking-guide.md#critique) has questions for this.
+
 ## Quality
 
 A good-quality design is:

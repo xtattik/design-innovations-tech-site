@@ -6,13 +6,13 @@
 
 There are many design processes. They use different names, but the same thinking.
 
-| What you're doing | Our checkpoints | Design thinking | Double diamond |
-| --- | --- | --- | --- |
-| Understand the people | 1. Brief approved | Empathise | Discover |
-| Decide what the real problem is | 1. Brief approved | Define | Define |
-| Get ideas, and choose | 2. Idea chosen | Ideate | Develop |
-| Make and try | 3 and 4. Safe to make, prototype tested | Prototype, test | Develop |
-| Finish and judge | 5 and 6. Finished, evaluated | | Deliver |
+| What you're doing | Our checkpoints | [Thinking guide](../start/thinking-guide.md) | Design thinking | Double diamond |
+| --- | --- | --- | --- | --- |
+| Understand the people | 1. Brief approved | Consider | Empathise | Discover |
+| Decide what the real problem is | 1. Brief approved | Consider | Define | Define |
+| Get ideas, and choose | 2. Idea chosen | Collect, combine | Ideate | Develop |
+| Make and try | 3 and 4. Safe to make, prototype tested | Craft | Prototype, test | Develop |
+| Finish and judge | 5 and 6. Finished, evaluated | Critique | | Deliver |
 
 ![Two diamonds side by side. Each one opens wide, then narrows. The first goes from discover to define. The second goes from develop to deliver.](../images/learn/double-diamond.svg)
 
