@@ -17,6 +17,8 @@ Work alone, or in a small group.
 
 ## Not sure what to do?
 
+Print the [thinking planner](../files/thinking-planner-folio.pdf) and start with these:
+
 - What annoyed somebody at home this week?
 - What did you wish you'd had time for in the last three projects?
 - Which tool have you never used?

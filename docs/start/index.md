@@ -23,7 +23,7 @@ Every project has [six checkpoints](checkpoints.md). When you reach one, book a 
 
 Everybody gets stuck. When it happens:
 
-1. Look at the page for that step again, especially the worked example.
+1. Find your problem in the [thinking guide](thinking-guide.md), then look at the page for that step again.
 2. Ask someone who has already passed that checkpoint.
 3. Write your name on the help list, and do another part of your project while you wait.
 

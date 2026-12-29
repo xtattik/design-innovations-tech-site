@@ -11,6 +11,7 @@ This site holds everything you need to work at your own pace: what to do, how to
 | Learn how to use a tool or machine | [Workshops](workshops/index.md) |
 | Understand an idea, such as a design brief | [Learn](learn/index.md) |
 | Check what level my work is at | [Rubrics](resources/rubrics.md) |
+| Get unstuck, or plan an idea | [Thinking guide](start/thinking-guide.md) |
 | Print my folio pages | [Your folio](start/folio.md) |
 | Set up my laptop | [Your laptop and software](start/your-laptop.md) |
 
