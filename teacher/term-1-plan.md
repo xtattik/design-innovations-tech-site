@@ -17,6 +17,17 @@
 | **9:** 29 Mar (Easter Monday is 29 Mar) | Make the final version | Finish edges and surfaces. **Checkpoint 5** | Test against specifications | Checkpoint 5 done |
 | **10:** 5 Apr | Write the evaluation | Rubrics and **Checkpoint 6** | Class gallery. Look ahead to Term 2 | Project 1 handed in |
 
+## Homework that protects lesson time
+
+| By the start of week | Students do this at home |
+| --- | --- |
+| 2 | OnGuard: general workshop safety. Install Inkscape |
+| 3 | OnGuard: hand tools and knives |
+| 5 | Install or open a 3D modelling program |
+| 7 | OnGuard: laser cutter and 3D printer. Install the slicer |
+
+Check the installs with a show of hands the lesson before. Some students need a parent to approve them.
+
 ## The tight spots
 
 - **Week 7 machine queues.** With one laser cutter and a few printers, not everybody can print. Limit prints to 30 minutes in class, run longer ones after school, and let half of the class use card and laser cutting only.

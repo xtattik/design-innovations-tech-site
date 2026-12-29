@@ -6,15 +6,9 @@
 - [Folio for any project (PDF)](../files/any-project-folio.pdf): for Projects 2 to 4, with team, planning and pitch pages
 - [All rubrics (PDF)](../files/rubrics/dit-stage5-outcome-rubrics.pdf), or [read them online](rubrics.md)
 
-## Free tools for designing
+## Software
 
-| Tool | Use it for |
-| --- | --- |
-| [Inkscape](https://inkscape.org/) | Vector drawing, for laser cutting and graphics |
-| [Onshape](https://www.onshape.com/en/blog/education-plans-overview-student-educator-enterprise) | 3D modelling in a web browser |
-| [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/) | Getting a 3D model ready to print. It works with many brands of printer |
-
-Check with your teacher before you make an account or install anything.
+[Your laptop and software](../start/your-laptop.md) lists what to install, what runs in a browser, and what to do if a download is blocked. Everything on it is free, and most of it is open source.
 
 ## Ideas and how-to
 

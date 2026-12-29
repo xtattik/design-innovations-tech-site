@@ -2,7 +2,13 @@
 
 **Each workshop teaches you one tool or skill, and you make one small practice piece. Show it to your teacher to get signed off.**
 
-You can't use a machine without its sign-off. You can do a workshop early, or come back to one whenever you need it.
+For each tool or machine, there are three steps:
+
+1. **Learn:** read the workshop page, and finish the online safety test that your teacher sets.
+2. **Watch:** your teacher demonstrates it.
+3. **Show:** make the practice piece while your teacher watches.
+
+You can't use a machine until you've done all three. Passing the online test isn't enough by itself. You can do a workshop early, or come back to one whenever you need it.
 
 ## Core workshops: everyone does these
 

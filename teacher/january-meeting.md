@@ -10,10 +10,18 @@
 6. **Digital or paper folio?** The PDF works for either.
 7. **Material budget** for each student and project.
 
+## Already settled
+
+- **Laptops:** students bring their own (Windows 11 with Intel or AMD and at least 8 GB, or a MacBook Neo, Air or better) and can install programs.
+- **Software:** open source first, next to Office 365 and any other licences.
+- **Safety training:** OnGuard for the record, plus a demonstration and a practical test in class.
+
 ## Find out
 
 - [ ] The make and model of each laser cutter, 3D printer and router
-- [ ] Which software IT will allow: vector drawing, 3D modelling, slicer, Arduino
+- [ ] Whether the school has Adobe licences for students, and which programs
+- [ ] Which OnGuard modules the school has, and whether last year's results carry over
+- [ ] Which of the download sites on the [laptop page](../docs/start/your-laptop.md) are blocked at school
 - [ ] Number of Arduinos, ESP32 boards, breadboards and sensors
 - [ ] When the kitchen and science labs are free
 - [ ] When the large woodworking machines will arrive, and who will be trained

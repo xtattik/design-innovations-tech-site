@@ -45,6 +45,8 @@ These ten touch all nine outcomes.
 
 Topics 15 and 18, and parts of 11 and 16, are where the technologies outcome (IVT) is taught. Keep at least one of them for everybody.
 
+See [pacing](pacing.md) for how long each project takes.
+
 ## Keep a record
 
 For each student, note the projects, the topics and the rubrics with evidence. Keep that in a school system, not here.

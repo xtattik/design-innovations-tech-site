@@ -19,7 +19,7 @@
 | Idea | Who might need it | Harder version |
 | --- | --- | --- |
 | **Desk or bag helper:** hold, hang or sort something that always gets lost or tangled | A classmate, a parent who works from home | Design it to fold flat, with no glue |
-| **Easier to hold:** a grip that fits over a peeler, key, pen or zip | A grandparent, someone with a sore hand | Make a set of sizes, and test which fits most people |
+| **Easier to hold:** a grip for a peeler, spoon, key, pen or zip | A grandparent, someone with a sore hand | Make a set of sizes, and test which fits most people |
 | **Phone holder that boosts sound**, with no electronics | Someone who cooks or draws with music on | Measure the sound level of three shapes, and explain the best one |
 | **Fix it, don't bin it:** make a part that repairs something broken | Anyone with a snapped clip, foot or knob | Write a repair guide so that others can print and fit the part |
 | **Pocket game:** a small game for someone who waits a lot | A younger sibling, a commuter | Design it for a player who can't see colours well |
@@ -39,15 +39,17 @@ Work through these in order. The weeks are a guide, not a limit.
 
 ### 2. Idea chosen (weeks 4 and 5)
 
-- [ ] Find three products that solve a similar problem. Write what's good and bad about each.
-- [ ] Write five to eight [specifications](../learn/research-and-specifications.md), with numbers.
+- [ ] Find three products that solve a similar problem. **Pick them up and use them** if you can. Write what's good and bad about each.
+- [ ] [Measure your person](../learn/research-and-specifications.md#measure-people), if your product has to fit them.
+- [ ] Write five to eight [specifications](../learn/research-and-specifications.md), with a number and a reason for each.
 - [ ] Do the [Sketching](../workshops/sketching.md) workshop.
 - [ ] Sketch at least six different [ideas](../learn/ideas.md) and score your best three.
+- [ ] Swap with a classmate. Give each other one thing that works, one question and one suggestion.
 - [ ] **Checkpoint 2.**
 
 ### 3. Safe to make (weeks 5 and 6)
 
-- [ ] Make a [card model](../workshops/card-models.md) at full size.
+- [ ] Make a [card model](../workshops/card-models.md) at full size. For something you hold, shape clay or foam in three sizes instead.
 - [ ] Draw the parts with sizes, by hand or on a computer.
 - [ ] Do the workshops for the machines you need: [laser cutting](../workshops/laser-cutting.md), [3D modelling](../workshops/3d-modelling.md) or [3D printing](../workshops/3d-printing.md).
 - [ ] Fill in the [risk assessment](../learn/safe-making.md).
@@ -70,7 +72,7 @@ Work through these in order. The weeks are a guide, not a limit.
 
 - [ ] Write your [evaluation](../learn/testing-and-evaluating.md).
 - [ ] Choose your own level on each rubric below, with one piece of evidence for each.
-- [ ] Show your work at the class gallery.
+- [ ] Show your work at the class gallery, with a poster or a one-minute video that explains who it helps and how.
 - [ ] **Checkpoint 6.**
 
 ## A worked example

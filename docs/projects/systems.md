@@ -71,3 +71,12 @@ Open an idea to see the brief. Change anything you like: the best projects start
     - **Good size for:** a major project
     - **Harder version:** make it succeed nine times out of ten, and show the data
     - **Watch out for:** moving parts. Keep fingers, hair and lanyards clear.
+
+??? example "Getting there"
+    **Brief:** Improve one real trip, such as moving people through the school gate or getting equipment to the oval.
+
+    - **Who it could be for:** students at the bus stop, bike riders, a canteen that delivers lunches
+    - **What you'll learn:** watching and counting, mapping, models, signs, testing with crowds
+    - **Good size for:** a term
+    - **Harder version:** model it with real numbers, make one change and measure the time saved
+    - **Watch out for:** traffic. Count from a safe place that your teacher has approved.

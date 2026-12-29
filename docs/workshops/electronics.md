@@ -2,7 +2,7 @@
 
 **An Arduino is a small computer that can sense something, decide, and then do something. By the end, you'll have built a light that turns on by itself in the dark.**
 
-**Practice piece:** a light controlled by a button, then by a light sensor. **Time:** three lessons. **You need:** an Arduino Uno and its USB cable, a breadboard, an LED, a 220 Ω resistor, a 10 kΩ resistor, a push button, a light sensor (LDR) and jumper wires.
+**Practice piece:** a light controlled by a button, then by a light sensor. **Time:** three lessons. **You need:** your laptop with the [Arduino IDE](../start/your-laptop.md) installed (and a USB adapter if it needs one), an Arduino Uno and its USB cable, a breadboard, an LED, a 220 Ω resistor, a 10 kΩ resistor, a push button, a light sensor (LDR) and jumper wires.
 
 !!! warning "Electronics rules"
     - **Batteries or USB only.** Never connect a project to a wall socket.

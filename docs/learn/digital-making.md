@@ -67,7 +67,7 @@ A **control system** has three parts.
 
     **What if it fails?** If the sensor falls out, it reads "dry" forever and floods the desk. So the program also stops after five waterings in a day.
 
-Build one in the [Electronics and Arduino](../workshops/electronics.md) workshop. You can test a circuit on a screen first with a simulator.
+Build one in the [Electronics and Arduino](../workshops/electronics.md) workshop. You can test a circuit on a screen first with a simulator, such as [Wokwi](https://wokwi.com/). It runs in a web browser.
 
 ## Should it be electronic?
 

@@ -93,15 +93,15 @@ Describe them without using their name (for example, "my neighbour, who is 70 an
 
 Each one needs a number or a test. "Strong" is too vague. "Holds 2 kg for one minute" can be tested.
 
-{rows 12}
+{rows 12: 6 34 32 28}
 
-| | The design must… | How I'll test it |
-| --- | --- | --- |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| | The design must… | Because I found out that… | How I'll test it |
+| --- | --- | --- | --- |
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
 
 {page}
 ## 3. Ideas

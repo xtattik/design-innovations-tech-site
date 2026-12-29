@@ -53,6 +53,7 @@ nav:
       - start/index.md
       - "The six checkpoints": start/checkpoints.md
       - "Your folio": start/folio.md
+      - "Your laptop and software": start/your-laptop.md
   - Projects:
       - projects/index.md
       - "Project 1: one person, one problem": projects/project-1.md

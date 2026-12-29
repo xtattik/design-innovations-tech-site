@@ -7,6 +7,17 @@
 
     Aboriginal and Torres Strait Islander readers should know that linked pages may name or show people who have died.
 
+## How to look at these designs
+
+Look for the **thinking**, not only the object. For each example, ask:
+
+1. What problem did it solve, and for whom?
+2. What did the place offer, and what did it limit?
+3. How did people know that it worked, and how did they keep improving it?
+4. How did it look after Country for the next people?
+
+Your job is to learn from the thinking. **It isn't to make a copy of the object.** Many objects belong to a People and carry meaning that an outsider can't see.
+
 ## Technologies designed for a place
 
 ### Baiame's Ngunnhu, the Brewarrina fish traps
@@ -28,9 +39,26 @@ Spinifex is a tough desert grass. The Indjalandji-Dhidhanu People, from the Camo
 
 Today they work with the University of Queensland on [new materials from spinifex fibres](https://about.uq.edu.au/sites/default/files/2024-11/stretch-rap-relationships-case-study.pdf), such as medical gels and packaging. A signed agreement covers who owns the new knowledge, and an Aboriginal-owned company now protects those rights.
 
-### One tool, many jobs
+### The woomera: a longer arm
 
-Researchers looked closely at 100 [boomerangs from across Australia](https://news.griffith.edu.au/2021/04/15/boomerangs-return-with-greater-insights-into-ample-uses/). Marks on them show that they were also used to shape stone tools. Other records describe boomerangs that were used for making fire, making music and digging. If you move often, one tool that does many jobs is a clever design.
+A [woomera](https://collections.sea.museum/objects/205226/woomera-spearthrower) is a spear-thrower. Peoples in different places have their own designs and names for it. The end of the spear rests on a small peg, so the thrower's arm is, in effect, longer. The far end of a longer arm moves faster, so the spear goes further for the same effort.
+
+You've seen the same principle in a plastic ball-thrower for dogs. Now look at the details:
+
+- **Grip:** on some woomeras, spinifex resin on the handle gives a firmer hold.
+- **More than one job:** some have a sharp stone set in the handle for cutting and shaping. Depending on the Community, woomeras were also used in making fire and preparing food.
+
+### Many jobs, many shapes
+
+Researchers looked closely at 100 [boomerangs from across Australia](https://news.griffith.edu.au/2021/04/15/boomerangs-return-with-greater-insights-into-ample-uses/). Marks on them show that they were also used to shape stone tools. Other records describe boomerangs that were used for making fire, making music and digging. If you move often, one tool that does many jobs is a clever design. Boomerangs also come in many shapes, because a small change in shape, balance or wood changes what they do.
+
+### Marlinja: power that the Community owns
+
+Marlinja is a remote Aboriginal Community in the Northern Territory. Families there pay for power in advance, and lose it when their credit runs out. Network faults have cut the power for weeks.
+
+The Community wrote its own energy plan. It worked for five years with Original Power, an organisation that supports Aboriginal and Torres Strait Islander Communities, and started with solar panels on one building. In 2024 it launched a [100 kW solar array and a 136 kWh battery](https://nit.com.au/30-05-2024/11701/first-indigenous-owned-clean-energy-grid-shines-on-marlinja-residents) that the Community owns.
+
+Look at it as a designer. The people with the problem **defined** the problem. They tried a small version first. And because they own the result, the benefits stay there.
 
 ## Using resources so that they last
 
@@ -74,11 +102,31 @@ A **protocol** is an agreed, respectful way to do something. The [Australian Ind
 6. **Share the benefits**, in a way that everyone agreed to.
 7. **Some things aren't for sharing.** Respect that, and don't ask again.
 
+### Whose data is it?
+
+**Indigenous Data Sovereignty** is the [right of Indigenous people to own the data about them](https://www.pc.gov.au/closing-the-gap-data/explain/perspectives). That covers how it's collected, stored, used and shared. In a design project, data includes interview notes, photos, recordings, maps and survey answers.
+
+So before you collect anything, agree on what you'll keep, who will see it and when you'll delete it. Don't put anyone's cultural knowledge into an AI tool. You can't control where it goes next.
+
+### Six questions to ask yourself
+
+Write the answers in your folio before you use any cultural knowledge.
+
+1. Whose knowledge or story is this?
+2. Do we have permission, from people who have the right to give it?
+3. Who decided what the problem is?
+4. Whose needs come first in our design?
+5. Who benefits from it, and could it harm anyone?
+6. What are we now responsible for, after the project ends?
+
+If you can't answer the first two, stop and talk to your teacher.
+
 ### What you can do in your project
 
 | You want to… | Do this |
 | --- | --- |
 | Use a dot pattern, symbol or story because it looks good | **Don't.** Those belong to people. Design your own pattern |
+| Make a copy of a tool, a cloak or a carrying dish | **Don't.** Study how it works, then use the principle in a design of your own |
 | Learn from an idea, such as walls that suit every water level | Go ahead. Name the source and the People, and explain what you learned |
 | Design something about a local place or for a local Community | Talk to your teacher first, so that the Community can be involved from the start |
 | Use the Aboriginal flag | It's [free to use respectfully](https://www.indigenous.gov.au/news-and-media/announcements/free-use-aboriginal-flag-secured-all-australians). Name its designer, Harold Thomas. The Torres Strait Islander flag has its own rules, so check first |
@@ -125,5 +173,6 @@ A **protocol** is an agreed, respectful way to do something. The [Australian Ind
 | Country | Land, water, plants, animals, stories and people, and the responsibilities that connect them. |
 | Protocol | An agreed, respectful way to do something. |
 | ICIP | Cultural heritage that belongs to Aboriginal and Torres Strait Islander Peoples. |
+| Indigenous Data Sovereignty | The right of Indigenous people to own and make decisions about data about them. |
 | Custodian | A person or group with the responsibility to look after a place or knowledge. |
 | Consent | Agreement given freely, before anything starts, by people who have all the information. |

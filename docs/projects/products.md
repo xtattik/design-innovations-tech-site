@@ -28,6 +28,7 @@ Open an idea to see the brief. Change anything you like: the best projects start
     - **What you'll learn:** card nets, vector drawing, comparing materials
     - **Good size for:** Project 1 or a term
     - **Harder version:** work out the mass of material saved in a year, and pitch it to the business
+    - **Watch out for:** food packaging. It has rules about materials and labels. For native foods, the knowledge about them may belong to a Community, so read [Aboriginal and Torres Strait Islander design](../learn/aboriginal-and-torres-strait-islander-design.md) first.
 
 ??? example "Better way to carry water"
     **Brief:** Design a product or system that helps one group of people drink enough water without single-use bottles.
@@ -81,5 +82,31 @@ Open an idea to see the brief. Change anything you like: the best projects start
     - **Good size for:** a term or a major project
     - **Harder version:** compare it with the material it could replace, using numbers
     - **Watch out for:** mould and heat. This is lab or workshop work, so nothing here is for eating.
+
+??? example "Jewellery with a job"
+    **Brief:** Design something to wear that also does something, such as fidgeting quietly, holding a medical note or showing a mood.
+
+    - **Who it could be for:** a friend with sensory needs, someone with an allergy, a club
+    - **What you'll learn:** fine laser cutting, small joins, finishing, working at a tiny scale
+    - **Good size for:** Project 1 or a term
+    - **Harder version:** add a light or a sensor, and keep it comfortable all day
+    - **Watch out for:** skin reactions to some metals, sharp edges, and necklaces that don't break open if they catch.
+
+??? example "Look that people recognise"
+    **Brief:** Design a set of graphics for a real group, such as a logo, a poster and one printed item, so that people know who it is.
+
+    - **Who it could be for:** a sports team, a school club, a small local business
+    - **What you'll learn:** Inkscape or Penpot, type, colour, designing as a set, printing
+    - **Good size for:** Project 1 or a term
+    - **Harder version:** write a one-page guide so that others can use it correctly, and test it with people who have low vision
+
+??? example "Equipment for a sport or hobby"
+    **Brief:** Design or change one piece of equipment so that a beginner, or a person with a different body, can take part.
+
+    - **Who it could be for:** a junior player, a gardener who can't kneel, a new climber
+    - **What you'll learn:** measuring people, materials testing, grips, 3D modelling
+    - **Good size for:** a term
+    - **Harder version:** make it adjust to three different people without tools
+    - **Watch out for:** anything that protects people, such as helmets. Those need certified products, so don't make your own.
 
 For five smaller product ideas, see [Project 1](project-1.md#pick-a-starting-point).

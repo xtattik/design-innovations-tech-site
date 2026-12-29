@@ -63,7 +63,7 @@ Settings, speeds and machine rules depend on your equipment. Fill in the **At ou
 
 ## Electronics and Arduino (three lessons, pairs)
 
-- **Before the day:** test every board and cable. Install the software, and check that student computers can upload to a board. Pack a kit for each pair, with a parts list to tick off at the end.
+- **Before the day:** test every board and cable. Ask students to install the Arduino IDE at home, and test one Windows laptop and one Mac with your boards. Some low-cost boards need an extra driver. Have a few USB-C adapters. Pack a kit for each pair, with a parts list to tick off at the end.
 - **Lesson 1:** breadboard and blink. Build the circuit once under a camera, then let them copy it.
 - **Lesson 2:** the button, then a planned fault. Loosen one wire in each circuit while they look away. They find it with the checklist.
 - **Lesson 3:** light sensor, Serial Monitor and choosing a limit.
