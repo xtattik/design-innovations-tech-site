@@ -20,6 +20,8 @@ Nearly every part is made the same way:
 
 ## Tools you'll use most
 
+![Five modelling tools. Revolve spins a flat shape into a round one. Fillet rounds a corner. Chamfer slopes a corner. Shell hollows out a block. Pattern copies one hole into a row.](../images/workshops/cad-tools.svg)
+
 | Tool | What it does | Example |
 | --- | --- | --- |
 | **Extrude** | Pulls a sketch into 3D, or cuts through | A block, a hole |

@@ -14,6 +14,8 @@
 
 A **slicer** is a program that cuts your model into layers and plans the path for the nozzle. We use **OrcaSlicer**, because it already has settings for our printers.
 
+![Five steps in a row: import the STL or 3MF file, turn it the best way up, add supports if it needs them, slice and fix warnings, then export the G-code.](../images/workshops/slicer-steps.svg)
+
 1. **Export** your model from your 3D modelling program as an **STL** or **3MF** file.
 2. Open OrcaSlicer. Choose your **printer** and the **plastic** (filament) that's loaded in it.
 3. **Import** your file, or drag it onto the plate.
@@ -52,6 +54,8 @@ Each layer needs something under it. Most printers can manage a slope of about *
 ### Supports
 
 Supports are thin towers that hold up an overhang while it prints. You snap them off afterwards. They use extra plastic and leave a rough surface, so only use them when you need them.
+
+![Three prints of the same shape, with an arm that sticks out. With no supports, the arm droops. Normal supports fill the space straight up under the arm. Tree supports branch out from one trunk.](../images/workshops/supports.svg)
 
 | Type in OrcaSlicer | What it does | Good for |
 | --- | --- | --- |

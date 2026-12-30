@@ -324,7 +324,90 @@ def circuits():
     save('workshops/circuit-ldr', 480, 365, b + _uno([(85, 'Pin 9'), (150, '5V'), (235, 'A0'), (330, 'GND')], 320))
 
 
+def slicer_steps():
+    save('workshops/slicer-steps', 900, 170, boxes(['Import|STL or 3MF', 'Turn it|best way up', 'Supports|if it needs them', 'Slice|fix warnings', 'Export|G-code'], 50, 136, 68, 46, 18))
+
+
+def supports():
+    b = ''
+    for k, (x, title, note) in enumerate(((30, 'No supports', 'The arm droops'), (330, 'Normal', 'Straight up under the arm'), (630, 'Tree', 'Branches from a trunk'))):
+        b += text(x + 110, 28, title, 18, weight='bold') + text(x + 110, 282, note, 15)
+        b += line(x - 10, 250, x + 230, 250, GR, 5)
+        arm = f'M{x},248 V60 H{x + 210} V95 H{x + 50} V248 Z' if k else f'M{x},248 V60 H{x + 120} C{x + 175},62 {x + 200},85 {x + 208},128 L{x + 180},136 C{x + 165},108 {x + 140},97 {x + 50},95 V248 Z'
+        b += f'<path d="{arm}" fill="{LT}" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round"/>'
+        if k == 0:
+            for i, y in ((70, 104), (105, 108), (140, 116)):
+                b += f'<path d="M{x + i},{y - 6} q8,{26} 16,2" fill="none" stroke="#d22" stroke-width="2.5"/>'
+        elif k == 1:
+            for i in range(10):
+                b += line(x + 66 + 15 * i, 98, x + 66 + 15 * i, 246, GN, 3)
+        else:
+            b += f'<path d="M{x + 135},246 V180 M{x + 135},205 L{x + 85},130 V98 M{x + 135},180 L{x + 120},135 V98 M{x + 135},180 L{x + 155},135 V98 M{x + 135},205 L{x + 195},130 V98" fill="none" stroke="{GN}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
+    save('workshops/supports', 890, 300, b)
+
+
+def card_strength():
+    names = ['Fold it', 'Turn the ridges', 'Layer it', 'Make triangles', 'Slot it']
+    b = ''.join(text((90, 270, 460, 645, 830)[i], 28, n, 17, weight='bold') for i, n in enumerate(names))
+    b += poly([(30, 160), (60, 100), (120, 70), (90, 130)], LT) + poly([(60, 100), (120, 70), (150, 130), (90, 160)], '#f1c9ae')
+    b += rect(220, 70, 100, 100) + ''.join(line(230 + 10 * i, 72, 230 + 10 * i, 168, '#d9702f', 1.6) for i in range(9))
+    b += line(270, 38, 270, 62, GN, 3.5, 'marker-end="url(#big)"')
+    b += rect(400, 95, 95, 75) + ''.join(line(410 + 11 * i, 97, 410 + 11 * i, 168, '#d9702f', 1.6) for i in range(8))
+    b += rect(425, 70, 95, 75, '#f1c9ae') + ''.join(line(427, 80 + 11 * i, 518, 80 + 11 * i, '#d9702f', 1.6) for i in range(6))
+    b += poly([(565, 170), (583, 90), (643, 90), (625, 170)], 'none', '#d22', 5) + poly([(655, 170), (690, 90), (725, 170)], 'none', GN, 5)
+    b += rect(750, 70, 60, 100) + rect(776, 118, 8, 53, '#fff')
+    b += rect(850, 70, 60, 100, '#f1c9ae') + rect(876, 69, 8, 53, '#fff')
+    b += line(816, 120, 834, 120, GN, 3.5, 'marker-end="url(#big)"')
+    for i, (a, c) in enumerate((('A fold makes', 'a stiff edge'), ('Ridges run up', 'and down'), ('Ridges cross', 'each other'), ('A square leans.', 'A triangle can\'t'), ('Half-way slots', 'slide together'))):
+        b += text((90, 270, 460, 645, 830)[i], 200, a, 15) + text((90, 270, 460, 645, 830)[i], 219, c, 15)
+    save('workshops/card-strength', 930, 235, b)
+
+
+def caliper():
+    b = ''
+    for x, t, n in ((30, 'Outside', 'Big jaws, around it'), (300, 'Inside', 'Small jaws, in the hole'), (570, 'Depth', 'Thin rod, down the hole')):
+        b += text(x + 110, 28, t, 18, weight='bold') + text(x + 110, 262, n, 15)
+    s = '#d8dde0'
+    # outside: the part sits between the jaws
+    b += rect(40, 70, 200, 24, s) + poly([(60, 94), (84, 94), (84, 190), (76, 190), (60, 130)], s) + poly([(156, 94), (180, 94), (180, 130), (164, 190), (156, 190)], s)
+    b += rect(86, 125, 68, 50, LT, OR, 2.5) + dim(86, 215, 154, 215, 'size')
+    # inside: the jaws push outwards on a hole
+    b += rect(310, 180, 200, 24, s) + poly([(360, 180), (360, 110), (368, 110), (384, 180)], s) + poly([(460, 180), (460, 110), (452, 110), (436, 180)], s)
+    b += rect(315, 85, 43, 60, LT, OR, 2.5) + rect(462, 85, 43, 60, LT, OR, 2.5) + dim(360, 75, 460, 75, 'size')
+    # depth: the end of the beam rests on the top
+    b += rect(655, 40, 50, 60, s) + rect(676, 100, 8, 88, s)
+    b += f'<path d="M600,102 H660 V190 H700 V102 H760 V225 H600 Z" fill="{LT}" stroke="{OR}" stroke-width="2.5"/>' + dim(775, 102, 775, 190, 'size')
+    save('workshops/caliper', 830, 280, b)
+
+
+def cad_tools():
+    b = ''
+    for i, (n, c) in enumerate((('Revolve', 'spin it round'), ('Fillet', 'round the edge'), ('Chamfer', 'slope the edge'), ('Shell', 'hollow it out'), ('Pattern', 'copy in a row'))):
+        b += text(90 + 180 * i, 28, n, 18, weight='bold') + text(90 + 180 * i, 200, c, 15)
+    b += line(35, 50, 35, 175, GN, 2.5, 'stroke-dasharray="7 5"') + poly([(35, 70), (52, 70), (52, 125), (68, 160), (35, 160)], '#f1c9ae', OR)
+    b += line(76, 115, 92, 115, GN, 3.5, 'marker-end="url(#big)"')
+    b += f'<path d="M112,70 V125 L96,160 A32,9 0 0 0 160,160 L146,125 V70" fill="{LT}" stroke="{INK}" stroke-width="2"/><ellipse cx="129" cy="70" rx="17" ry="5" fill="#f1c9ae" stroke="{INK}" stroke-width="2"/>'
+    b += f'<path d="M220,165 V65 H285 A35,35 0 0 1 320,100 V165 Z" fill="{LT}" stroke="{INK}" stroke-width="2"/><path d="M285,65 A35,35 0 0 1 320,100" fill="none" stroke="{OR}" stroke-width="5"/>'
+    b += poly([(400, 165), (400, 65), (465, 65), (500, 100), (500, 165)]) + line(465, 65, 500, 100, OR, 5)
+    b += f'<path d="M580,65 V165 H680 V65 H668 V153 H592 V65 Z" fill="{LT}" stroke="{INK}" stroke-width="2"/>'
+    b += rect(740, 85, 140, 60) + ''.join(f'<circle cx="{762 + 32 * k}" cy="115" r="10" fill="{"#fff" if k else "#f1c9ae"}" stroke="{INK if k else OR}" stroke-width="{2 if k else 4}"/>' for k in range(4))
+    save('workshops/cad-tools', 900, 215, b)
+
+
+def laser_modes():
+    b = ''
+    for x, n, c in ((30, 'Cut', 'All the way through'), (270, 'Score', 'A thin line on top'), (510, 'Engrave', 'A wide, shallow area')):
+        b += text(x + 90, 28, n, 18, weight='bold') + text(x + 90, 190, c, 15)
+    b += rect(30, 90, 86, 60) + rect(124, 90, 86, 60) + rect(270, 90, 180, 60) + poly([(356, 89), (360, 102), (364, 89)], '#fff', INK, 2)
+    b += line(357, 89, 363, 89, '#fff', 3)
+    b += f'<path d="M510,90 H555 V108 H645 V90 H690 V150 H510 Z" fill="{LT}" stroke="{INK}" stroke-width="2"/><path d="M556,108 H644" stroke="{DK}" stroke-width="5"/>'
+    b += line(120, 45, 120, 148, '#d22', 3) + line(360, 45, 360, 98, '#d22', 3) + ''.join(line(x, 45, x, 104, '#d22', 2) for x in range(565, 640, 14))
+    b += text(720, 125, 'Side view', 14, 'start', GR) + text(128, 58, 'laser', 14, 'start', '#d22')
+    save('workshops/laser-modes', 800, 205, b)
+
+
 if __name__ == '__main__':
     for draw in (checkpoints, thinking_guide, hierarchy, isometric, orthographic, kerf, extrude, layers,
-                 double_diamond, gantt, circular, cad_cam, control, breadboard, circuits):
+                 double_diamond, gantt, circular, cad_cam, control, breadboard, circuits,
+                 slicer_steps, supports, card_strength, caliper, cad_tools, laser_modes):
         draw()

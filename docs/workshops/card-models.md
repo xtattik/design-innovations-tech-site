@@ -23,9 +23,13 @@
 
 For small things and round things, use a **vernier or digital caliper**. It measures the outside, the inside and the depth.
 
+![Three ways to use a caliper. The big jaws close around the outside of a part. The small jaws open out inside a hole. The thin rod slides down to the bottom of a hole to measure its depth.](../images/workshops/caliper.svg)
+
 ## Make card strong
 
 Card bends easily when it's flat. Give it shape and it becomes surprisingly strong.
+
+![Five ways to make card stronger: a fold, ridges that run up and down, two layers with their ridges crossed, a triangle beside a square that leans over, and two pieces with half-way slots.](../images/workshops/card-strength.svg)
 
 | Trick | How |
 | --- | --- |
