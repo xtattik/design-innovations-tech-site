@@ -9,6 +9,7 @@ These notes are for whoever teaches the course. They aren't part of the website,
 | [safety-checklist.md](safety-checklist.md) | What to have in place before anyone uses a tool |
 | [coverage.md](coverage.md) | Where each NESA content point is taught, and what has been written so far |
 | [100-or-200-hours.md](100-or-200-hours.md) | Choosing projects and topics for a shorter course |
+| [year-9-and-10.md](year-9-and-10.md) | Running it as two 100-hour courses, with the focus areas for each year |
 | [pacing.md](pacing.md) | How our pace compares with NESA's sample program |
 | [january-meeting.md](january-meeting.md) | Decisions to make together, and what to test |
 

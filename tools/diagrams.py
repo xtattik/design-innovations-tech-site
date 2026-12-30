@@ -512,9 +512,33 @@ def sneaker_ip():
     save('learn/sneaker-ip', 735, 205, f'<g transform="translate(0,-68)">{b}</g>')
 
 
+
+def journey():
+    steps = [('Walk', 'Is it safe', 'and shady?'), ('Wait', 'Do I know', 'how long?'), ('Ride', 'Is there', 'room for me?'), ('Change', 'Which way', 'now?'), ('Walk', 'Am I nearly', 'there?')]
+    b = ''
+    for i, (name, q, r) in enumerate(steps):
+        x = 10 + i * 158
+        b += poly([(x, 15), (x + 128, 15), (x + 150, 50), (x + 128, 85), (x, 85), (x + 22, 50)], OR if name == 'Ride' else LT, DK, 2)
+        b += text(x + 75, 57, name, 20, fill='#fff' if name == 'Ride' else DK, weight='bold') + text(x + 70, 115, q, 16) + text(x + 70, 136, r, 16)
+    save('projects/journey', 800, 150, b)
+
+
+def event_plan():
+    b = rect(40, 30, 700, 370, '#fff', INK, 4)
+    b += poly([(40, 185), (740, 185), (740, 245), (40, 245)], '#eee', '#eee', 0) + poly([(180, 90), (225, 90), (225, 340), (180, 340)], '#eee', '#eee', 0)
+    b += line(40, 187, 40, 243, '#fff', 8) + line(740, 187, 740, 243, '#fff', 8)
+    b += line(5, 215, 100, 215, GN, 4, 'marker-end="url(#big)"') + text(70, 175, 'Entry', 17, weight='bold', fill=GN)
+    b += line(690, 215, 785, 215, GN, 4, 'marker-end="url(#big)"') + text(700, 175, 'Exit 2', 17, weight='bold', fill=GN)
+    for x, y, w, h, a, c in ((60, 260, 105, 60, 'Information', 'and help'), (60, 60, 105, 70, 'Quiet space', 'with seats'), (300, 50, 260, 120, 'Main activity', 'with spaces for wheelchairs'),
+                             (600, 50, 120, 90, 'Stage and', 'speakers'), (250, 275, 150, 80, 'Food', 'and water'), (425, 275, 130, 80, 'Toilets', 'step-free'), (580, 275, 140, 80, 'Bins', 'sorted, with signs')):
+        b += rect(x, y, w, h, LT, OR, 2, 'rx="6"') + text(x + w / 2, y + h / 2 - 3, a, 16, weight='bold') + text(x + w / 2, y + h / 2 + 17, c, 14 if w < 200 else 15)
+    b += text(390, 222, 'Wide, clear path with no steps', 17, fill='#444')
+    save('projects/event-plan', 800, 420, b)
+
+
 if __name__ == '__main__':
     for draw in (checkpoints, creative_cycle, hierarchy, isometric, orthographic, kerf, extrude, layers,
                  double_diamond, gantt, circular, cad_cam, control, breadboard, circuits,
                  slicer_steps, supports, card_strength, caliper, cad_tools, laser_modes,
-                 iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip):
+                 iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip, journey, event_plan):
         draw()

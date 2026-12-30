@@ -1,6 +1,6 @@
 # Design Innovation Technology
 
-**In this course you design and make things for real people.** There are four projects, and you choose more for yourself each time.
+**In this course you design and make things for real people.** There are four main projects, and you choose more for yourself each time.
 
 This site holds everything you need to work at your own pace: what to do, how to do it, and how to tell if it's good.
 

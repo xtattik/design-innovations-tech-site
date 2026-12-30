@@ -2,7 +2,7 @@
 
 **A system has parts that work together to do a job, often with sensors and code.**
 
-Open an idea to see the brief. Change anything you like: the best projects start with a real person, not with this list.
+Open an idea to see the brief. Change anything you like: the best projects start with a real person, not with this list. For anything that moves people or things, see [Transport and cities](transport-and-cities.md).
 
 ??? example "Plant waterer that runs itself"
     **Brief:** Design a system that waters a plant only when it needs it.

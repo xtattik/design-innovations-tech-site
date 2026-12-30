@@ -8,7 +8,7 @@ NESA publishes a sample scope and sequence for the 200-hour course, and a sample
 
 | NESA's 200-hour sample | Weeks | Closest thing here |
 | --- | --- | --- |
-| Research an Australian innovation | 10 | Topics 1, 14 and 17. We don't give it a term of its own |
+| Research an Australian innovation | 10 | The [research project](../docs/projects/research-project.md), in about four weeks |
 | Redesign a kitchen tool | 10 | Project 1 |
 | Safety wearable with a microcontroller | 10 | Project 2 |
 | Plan an event | 10 | Project 3 |
@@ -21,7 +21,7 @@ That's seven units over **two years**, Years 9 and 10.
 ## What this means for a one-year class
 
 - **100 hours is about 2.5 hours a week for 40 weeks.** NESA's sample gives seven units to 200 hours, so expect three or four in 100, not seven.
-- **A comfortable year:** Project 1 in Term 1, Project 2 in Term 2, and Project 4 across Terms 3 and 4.
+- **A comfortable year:** a product in Term 1, a short research project and a team project in the middle, then Project 4 to finish. See [Year 9 and Year 10](year-9-and-10.md).
 - **Don't squeeze the last project.** NESA gives the student's own project twice the time of the others. Students need it for testing and remaking.
 - **All 200 hours in one year** needs about 5 hours a week.
 
@@ -33,7 +33,7 @@ That's seven units over **two years**, Years 9 and 10.
 | The whole class does one theme | Each student picks a real person and problem | The course is built around choice and self-pacing |
 | Content is taught in order, by unit | Students read a page when their project needs it | Faster students can move on |
 
-If you'd like the research unit as well, a short version works in two weeks: small groups each explain one Australian innovation, then the class puts them in order on a wall or a shared slide show.
+For a shorter research unit, two weeks is enough: small groups each explain one Australian innovation, then the class puts them in order on a wall or a shared slide show.
 
 ## What we borrowed
 
