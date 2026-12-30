@@ -48,6 +48,21 @@ Together, the two years cover all 18 topics, so a student who takes both meets a
 | Team project | 2 Design processes and teamwork, 10 Materials, tools and processes, 12 Digital making | 6 Drawing, folios and presenting, 8 Running a project, 17 Innovation and enterprise |
 | My project | 6 Drawing, folios and presenting, and what the project needs | 13 Testing and evaluating, and what the project needs |
 
+### The first year (2027)
+
+The course is new, so **nobody in Year 10 has done Year 9 of it**. In 2027, teach Year 10 the skills topics that Year 9 gets, and move two topics later:
+
+| Project | Year 10 topics in 2027 |
+| --- | --- |
+| Weeks 1 to 10 | 3 Finding a need, 4 Research and specifications, 5 Ideas, 7 Models and prototypes, 9 Safe making, 13 Testing and evaluating |
+| Research | 11 Sustainable design, 18 Technology past, present and future |
+| Team project | 6 Drawing, folios and presenting, 8 Running a project, 16 Inclusive design, 17 Innovation and enterprise |
+| My project | 10 Materials, tools and processes, 12 Digital making, and what the project needs |
+
+This is the same first term as Year 9, so one set of lessons works for both classes. It still touches all nine outcomes. These students finish with 100 hours, so they don't need the other topics.
+
+### From 2028
+
 **New students in Year 10** haven't met topics 3, 4, 5 and 7. Everybody still uses them in every project, so ask new students to read those pages during weeks 1 to 5. Students who did Year 9 can go straight to a harder brief, or help to run a workshop.
 
 Topic 15 needs a check with your local Aboriginal Community or AECG before a class uses it.

@@ -3,7 +3,7 @@
 ## Decide together
 
 1. **Does the plan for each year work?** It's a 100-hour course in Year 9 and another in Year 10. [This page](year-9-and-10.md) puts the focus areas from the elective booklet into a year. Each 100-hour course needs at least two projects with folios, a group activity and all nine outcomes.
-2. **What have the students already done?** Some may have done Design and Technology in Year 9. A student can't count both the 2019 Design and Technology course and this course for the same number of hours, so check each student's record with whoever enters courses.
+2. **What do the students already know?** The course is new at the school in 2027, so neither year has done it before. Some will have useful skills from other electives, such as coding, food or STEM projects. Ask them in week 1, and use them as helpers.
 3. **How many lessons a week, how long, and which rooms?**
 4. **Who runs what?** Teacher A and Teacher B can swap between leading workshops and doing checkpoints.
 5. **How will we report grades without students focusing on them?** The site talks about strengths and next steps, never marks. Which projects are formal assessments, and what do students have to be told?
