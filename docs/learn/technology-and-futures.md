@@ -49,6 +49,8 @@ Ask three questions about any part of life, such as how you get to school:
 - **Possible futures:** what else could happen?
 - **Preferred future:** what do we **want** to happen?
 
+![A cone that opens out from now. The whole cone is possible futures. One narrow band is the probable future, and a different band is the preferred future. An arrow points back from the future to now.](../images/learn/futures.svg)
+
 Then work backwards. If we want streets where children can ride safely, what has to exist in ten years? In five? What could you design **this term**?
 
 People don't all want the same future. Ask **whose** preferred future it is, and who wasn't asked. The [Sustainable Development Goals](https://sdgs.un.org/goals) are one list that countries agreed on, and a good place to find a big problem.

@@ -4,6 +4,8 @@
 
 ## Choose the right picture
 
+![The same box with a lid, drawn four ways: a quick thumbnail, an isometric drawing that looks 3D, front and side views with sizes, and an exploded view with the lid lifted off.](../images/learn/drawing-types.svg)
+
 | Technique | Use it to… |
 | --- | --- |
 | **Thumbnail sketch** | Get lots of ideas down fast |

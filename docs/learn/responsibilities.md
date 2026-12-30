@@ -59,6 +59,8 @@ Source: [IP Australia](https://www.ipaustralia.gov.au/design-rights/what-are-des
 
 *Think of a sneaker:* the logo is a trade mark, the shape could be a registered design, a new cushioning system could have a patent, and the advertisement has copyright.
 
+![A sneaker with four labels. The logo is a trade mark. The way the cushion works could have a patent. The way the shoe looks could be a registered design. The words and photos in the advertisement have copyright.](../images/learn/sneaker-ip.svg)
+
 Indigenous Cultural and Intellectual Property (ICIP) is different, and these laws don't fully protect it. Read [Aboriginal and Torres Strait Islander design](aboriginal-and-torres-strait-islander-design.md).
 
 ## In your own project

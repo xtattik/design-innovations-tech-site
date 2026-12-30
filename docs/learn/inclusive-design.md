@@ -34,6 +34,8 @@ So a design that works for a person with one arm also helps the parent with a ba
 | **6. Low physical effort** | Easy on the body | A lever instead of a round door knob |
 | **7. Size and space** | Room for every body | A gate that's wide enough for a wheelchair or a pram |
 
+![Two door handles. A round knob has to be gripped and twisted, so it needs a strong, dry hand. A lever only has to be pushed down, so a fist or an elbow works.](../images/learn/handles.svg)
+
 ## Safety by design
 
 **Safety by design** means planning for harm **before** it happens. It's used for apps and websites, where people can be bullied or tracked. The [eSafety Commissioner](https://www.esafety.gov.au/industry/safety-by-design) has three principles:

@@ -50,6 +50,8 @@ Measurements of people's bodies are called **anthropometric data**. For a hand, 
 - **palm width**, across the knuckles without the thumb
 - **grip diameter:** the thickest tube they can hold with thumb and finger just touching.
 
+![A flat hand with its length marked from the wrist crease to the tip of the middle finger, and its palm width marked across the knuckles. Beside it, a hand wraps around a tube so that the thumb and finger just touch.](../images/learn/hand-sizes.svg)
+
 Compare your numbers with a published guide. For example, one [guide to tool handles](https://www.ccohs.ca/oshanswers/ergonomics/handtools/tooldesign.html) suggests about 40 mm across for a strong grip, and about 12 mm for careful work, such as holding a pen. Your user may need something different, so test it.
 
 Ask before you measure someone, and let them measure themselves if they'd prefer. Record the sizes, not the name.

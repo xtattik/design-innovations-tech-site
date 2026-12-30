@@ -49,6 +49,8 @@ Think about sustainability as well: Where did it come from? How long does it hav
 
 There are four families of process.
 
+![Four pictures. Cutting away removes part of a block. Adding builds up layers. Forming bends a flat strip. Joining fixes two pieces together with screws.](../images/learn/process-families.svg)
+
 | Family | What happens | Examples |
 | --- | --- | --- |
 | **Cutting away** | Start big and remove material | Sawing, drilling, laser cutting, CNC routing |

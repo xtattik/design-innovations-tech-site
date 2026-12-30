@@ -63,6 +63,8 @@ An **entrepreneur** finds an opportunity, takes a risk and makes it happen. The 
     - Break-even = $30 ÷ $2.50 = **12 key rings**.
     - If they sell 40, the profit is 28 × $2.50 = **$70**.
 
+    ![A graph of money against key rings sold. Costs start at $30 and rise slowly to $90 at 40 key rings. Money in starts at zero and rises faster, to $160. The lines cross at 12 key rings, and the space between them after that is profit.](../images/learn/break-even.svg)
+
     Did you count your time? Forty key rings took five hours. That's $14 an hour for the whole team.
 
 ### A one-page business plan

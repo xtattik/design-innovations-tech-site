@@ -45,6 +45,8 @@ Each time around the loop is called an **iteration**.
 
 Change only one or two things at a time. If you change five, you won't know which one helped.
 
+![Three versions of a bag hook that clips onto a desk. The gap in the card one is too small. The plywood one snaps at the inside corner. The one with two layers holds, and has felt on top.](../images/learn/iterations.svg)
+
 ???+ example "Worked example: three iterations of a bag hook"
     | Version | Made from | Question | Result | Change |
     | --- | --- | --- | --- | --- |
