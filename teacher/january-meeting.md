@@ -13,12 +13,13 @@
 ## Already settled
 
 - **Laptops:** students bring their own (Windows 11 with Intel or AMD and at least 8 GB, or a MacBook Neo, Air or better) and can install programs.
-- **Software:** open source first, next to Office 365 and any other licences.
+- **Software:** Office 365 and Adobe (if licensed) for most training, because they're industry standards. Open source is taught beside them. OrcaSlicer for the current small printers.
 - **Safety training:** OnGuard for the record, plus a demonstration and a practical test in class.
 
 ## Find out
 
 - [ ] The make and model of each laser cutter, 3D printer and router
+- [ ] Which slicer the two larger 3D printers will need
 - [ ] Whether the school has Adobe licences for students, and which programs
 - [ ] Which OnGuard modules the school has, and whether last year's results carry over
 - [ ] Which of the download sites on the [laptop page](../docs/start/your-laptop.md) are blocked at school

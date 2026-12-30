@@ -21,10 +21,10 @@
 
 | By the start of week | Students do this at home |
 | --- | --- |
-| 2 | OnGuard: general workshop safety. Install Inkscape |
+| 2 | OnGuard: general workshop safety. Set up Illustrator or Inkscape |
 | 3 | OnGuard: hand tools and knives |
 | 5 | Install or open a 3D modelling program |
-| 7 | OnGuard: laser cutter and 3D printer. Install the slicer |
+| 7 | OnGuard: laser cutter and 3D printer. Install OrcaSlicer |
 
 Check the installs with a show of hands the lesson before. Some students need a parent to approve them.
 

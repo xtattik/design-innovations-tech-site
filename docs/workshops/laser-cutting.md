@@ -2,7 +2,7 @@
 
 **A laser cutter follows the lines in your drawing with a very hot beam of light. If the drawing is accurate, the part is accurate.**
 
-**Practice piece:** two pieces that press together at a right angle, without glue. **Time:** three lessons. **You need:** your laptop with [Inkscape](../start/your-laptop.md) installed, a caliper, and 3 mm laser-safe plywood or MDF.
+**Practice piece:** two pieces that press together at a right angle, without glue. **Time:** three lessons. **You need:** your laptop with [Adobe Illustrator or Inkscape](../start/your-laptop.md), a caliper, and 3 mm laser-safe plywood or MDF.
 
 !!! warning "Laser cutter rules"
     - **Never leave it while it's cutting.** Stay and watch. Small flames can grow in seconds.
@@ -53,11 +53,13 @@ If you draw a 3.0 mm slot for 3.0 mm plywood, it will be loose. For a tight fit,
 
 ## Drawing your file
 
+These steps work in both Illustrator and Inkscape.
+
 1. Set the page to **millimetres**, and to the size of your sheet.
 2. Draw the shapes. Type exact sizes. Don't drag them by eye.
 3. Use **snapping** so that lines join. A gap means the part won't come free.
 4. Delete doubled lines, or the laser will cut the same path twice and burn it.
-5. Turn text into **paths**, so that the letters don't change on another computer.
+5. Turn text into **paths** (Illustrator calls this **Create Outlines**), so that the letters don't change on another computer.
 6. Pack your parts close together to save material, but leave a few millimetres between them.
 7. Save it with a version number.
 

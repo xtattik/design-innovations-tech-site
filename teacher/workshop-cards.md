@@ -54,7 +54,7 @@ Settings, speeds and machine rules depend on your equipment. Fill in the **At ou
 ## 3D printing (three lessons plus printing time, groups of up to 8)
 
 - **Before the day:** print a clearance test with gaps of 0.2, 0.3 and 0.4 mm on each printer, and pin it to the wall.
-- **Lesson 1:** the slicer: direction, supports, infill, preview. Start short prints.
+- **Lesson 1:** OrcaSlicer: import, direction, supports, slice, fix warnings, preview, export G-code. Start short prints.
 - **Lesson 2:** try the clip, change one number, print again.
 - **Lesson 3:** finish and explain the change.
 - **Say:** "The first print is a question, not an answer."
