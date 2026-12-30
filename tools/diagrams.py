@@ -406,8 +406,116 @@ def laser_modes():
     save('workshops/laser-modes', 800, 205, b)
 
 
+def iterations():
+    b = ''
+    for n, (t, r) in enumerate((('Version 1: card', 'The gap is too small'), ('Version 2: plywood', 'It snaps at the corner'), ('Version 3: two layers', 'It holds. Felt on top'))):
+        x, y, g = 30 + 270 * n, 70, 40 if n else 24
+        b += text(x + 100, 26, t, 17, weight='bold') + text(x + 100, 255, r, 15, fill=GN if n == 2 else '#b3261e', weight='bold')
+        desk = x + 22 if n else x + 122
+        b += rect(desk, 88, x + 200 - desk, 36, '#e3d3c2', GR, 2) + text(x + 160, 111, 'desk', 14)
+        # A clip that grips the edge of the desk, with a hook for the bag below it
+        d = 'M{x},{y} h110 v16 h-92 v{g} h72 v16 h-72 v46 h36 v-18 h16 v34 h-70 Z'
+        if n == 2:
+            b += f'<path d="{d.format(x=x + 7, y=y - 7, g=g)}" fill="#f1c9ae" stroke="{OR}" stroke-width="2.5" stroke-linejoin="round"/>'
+        b += f'<path d="{d.format(x=x, y=y, g=g)}" fill="{LT}" stroke="{OR}" stroke-width="2.5" stroke-linejoin="round"/>'
+        if n == 1:
+            b += f'<path d="M{x - 4},{y - 6} l9,9 l-2,6 l9,2 l7,7" fill="none" stroke="#d22" stroke-width="4"/>'
+        if n == 2:
+            b += line(x + 20, y + 17, x + 108, y + 17, GN, 5)
+        if n < 2:
+            b += line(x + 212, 165, x + 242, 165, GN, 3.5, 'marker-end="url(#big)"')
+    save('learn/iterations', 800, 272, b)
+
+
+def drawing_types():
+    b = ''
+    for i, (n, c) in enumerate((('Thumbnail', 'fast ideas'), ('Isometric', 'looks 3D'), ('Orthographic', 'exact sizes'), ('Exploded', 'how it fits together'))):
+        b += text(100 + 200 * i, 28, n, 18, weight='bold') + text(100 + 200 * i, 250, c, 15)
+    b += f'<path d="M58,120 C80,116 112,122 140,117 C143,140 138,170 141,196 C112,199 84,193 59,197 C61,170 55,146 58,120 M50,102 C85,97 118,103 150,98 C150,106 151,112 149,118 C118,122 82,116 51,121 Z M92,99 C92,84 110,84 110,99" fill="none" stroke="{INK}" stroke-width="2.2"/>'
+
+    def box(x, y, h, s=46, fills=(LT, '#f1c9ae', '#fff')):
+        t = s * .5
+        return (poly([(x - s * .87, y), (x, y + t), (x, y + t + h), (x - s * .87, y + h)], fills[0]) + poly([(x + s * .87, y), (x, y + t), (x, y + t + h), (x + s * .87, y + h)], fills[1])
+                + poly([(x, y - t), (x + s * .87, y), (x, y + t), (x - s * .87, y)], fills[2]))
+    b += box(300, 125, 60) + box(300, 104, 14, 52)
+    b += rect(425, 90, 66, 12) + rect(430, 102, 56, 56) + text(458, 78, 'front', 14, fill=GR) + rect(510, 90, 66, 12) + rect(515, 102, 56, 56) + text(543, 78, 'side', 14, fill=GR)
+    b += dim(430, 185, 486, 185, '56') + dim(585, 90, 585, 158, '68')
+    b += line(700, 105, 700, 160, GR, 2, 'stroke-dasharray="6 5"') + box(700, 160, 50) + line(700, 95, 700, 150, GR, 2, 'stroke-dasharray="6 5"') + box(700, 78, 14, 52)
+    save('learn/drawing-types', 800, 265, b)
+
+
+def process_families():
+    b = ''
+    for i, (n, c) in enumerate((('Cutting away', 'remove what you don\'t need'), ('Adding', 'build it up'), ('Forming', 'change the shape'), ('Joining', 'put parts together'))):
+        b += text(110 + 215 * i, 28, n, 18, weight='bold') + text(110 + 215 * i, 205, c, 15)
+    b += rect(45, 70, 130, 90, '#fff', GR, 2, 'stroke-dasharray="6 5"') + poly([(45, 160), (45, 105), (100, 105), (100, 135), (175, 135), (175, 160)])
+    b += ''.join(rect(275 + (i // 3) * 14, 146 - 15 * i, 100 - (i // 3) * 28, 15, LT if i % 2 else '#f1c9ae', INK, 1.6) for i in range(6)) + line(325, 38, 325, 60, GN, 3.5, 'marker-end="url(#big)"')
+    b += rect(480, 78, 120, 14, '#fff', GR, 2, 'stroke-dasharray="6 5"') + f'<path d="M480,158 V144 H540 Q556,144 556,128 V92 H570 V134 Q570,158 546,158 Z" fill="{LT}" stroke="{INK}" stroke-width="2"/>'
+    b += rect(690, 105, 85, 30) + rect(745, 75, 30, 90, '#f1c9ae') + ''.join(f'<circle cx="760" cy="{y}" r="4.5" fill="{INK}"/>' for y in (112, 128))
+    save('learn/process-families', 865, 222, b)
+
+
+def handles():
+    b = text(130, 28, 'Round knob', 18, weight='bold') + text(420, 28, 'Lever', 18, weight='bold')
+    for x in (60, 350):
+        b += rect(x, 45, 140, 170, '#f4ece4', GR, 2)
+    b += f'<circle cx="165" cy="130" r="22" fill="{OR}"/><path d="M137,112 A34,34 0 0 1 193,112" fill="none" stroke="{GN}" stroke-width="3" marker-end="url(#big)"/>'
+    b += f'<circle cx="460" cy="130" r="13" fill="{OR}"/>' + rect(385, 123, 78, 14, OR, 'none', 0, 'rx="7"') + line(398, 88, 398, 112, GN, 3.5, 'marker-end="url(#big)"')
+    b += text(130, 243, 'Grip it and twist it.', 15) + text(130, 262, 'Needs a strong, dry hand', 15) + text(420, 243, 'Push it down.', 15) + text(420, 262, 'A fist or an elbow works', 15)
+    save('learn/handles', 560, 280, b)
+
+
+def break_even():
+    X, Y = (lambda n: 70 + 12 * n), (lambda d: 290 - 1.5 * d)
+    b = poly([(X(12), Y(48)), (X(40), Y(160)), (X(40), Y(90))], '#dcebe3', 'none', 0) + poly([(X(0), Y(0)), (X(0), Y(30)), (X(12), Y(48))], '#f8d9d4', 'none', 0)
+    for d in range(0, 161, 40):
+        b += line(X(0), Y(d), X(40), Y(d), '#ddd', 1) + text(62, Y(d) + 5, f'${d}', 14, 'end')
+    b += line(X(0), Y(0), X(40), Y(0)) + line(X(0), Y(0), X(0), Y(160)) + ''.join(text(X(n), 310, n, 14) for n in range(0, 41, 10)) + text(X(20), 333, 'Key rings sold', 15)
+    b += line(X(0), Y(30), X(40), Y(90), '#b3261e', 3.5) + line(X(0), Y(0), X(40), Y(160), GN, 3.5)
+    b += text(X(40) + 8, Y(160) + 5, 'Money in', 15, 'start', GN, 'bold') + text(X(40) + 8, Y(90) + 5, 'Costs', 15, 'start', '#b3261e', 'bold')
+    b += f'<circle cx="{X(12)}" cy="{Y(48)}" r="7" fill="{OR}"/>' + text(X(12) - 42, Y(48) - 34, 'Break-even:', 15, weight='bold') + text(X(12) - 42, Y(48) - 16, '12 key rings', 15, weight='bold')
+    b += text(X(32), Y(98) + 5, 'profit', 15, fill=GN, weight='bold')
+    save('learn/break-even', 640, 345, b)
+
+
+def futures():
+    b = poly([(80, 140), (560, 20), (560, 260)], '#f7efe8', GR, 2) + poly([(80, 140), (560, 145), (560, 205)], '#e6e6e6', GR, 2) + poly([(80, 140), (560, 60), (560, 110)], '#dcebe3', GN, 2.5)
+    b += f'<circle cx="80" cy="140" r="9" fill="{OR}"/>' + text(66, 145, 'Now', 16, 'end', weight='bold')
+    b += text(572, 38, 'Possible: what else could happen?', 15, 'start') + text(572, 90, 'Preferred: what do we want?', 15, 'start', GN, 'bold') + text(572, 180, 'Probable: if nothing changes', 15, 'start')
+    b += line(560, 278, 100, 278, GN, 3, 'marker-end="url(#big)" stroke-dasharray="7 5"') + text(330, 302, 'Work backwards from the future you want', 15, fill=GN)
+    save('learn/futures', 815, 315, b)
+
+
+def hand_sizes():
+    s = lambda pts, w: f'<path d="{pts}" fill="none" stroke="{INK}" stroke-width="{w + 4}" stroke-linecap="round" stroke-linejoin="round"/>'
+    f = lambda pts, w: f'<path d="{pts}" fill="none" stroke="{LT}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+    parts = [('M118,190 L108,88', 22), ('M144,185 L142,62', 23), ('M171,185 L174,76', 22), ('M196,192 L206,112', 19), ('M118,250 L62,186', 24)]
+    palm = 'M107,185 H206 L200,262 Q196,285 186,300 V330 H128 V300 Q110,280 107,250 Z'
+    b = ''.join(s(*p) for p in parts) + f'<path d="{palm}" fill="{LT}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>' + ''.join(f(*p) for p in parts)
+    b += f'<path d="{palm}" fill="{LT}"/>' + line(128, 304, 186, 304, GR, 2)
+    b += dim(255, 50, 255, 304, 'hand length', 10) + line(150, 50, 250, 50, OR, 1, 'stroke-dasharray="4 4"') + line(190, 304, 250, 304, OR, 1, 'stroke-dasharray="4 4"')
+    b += dim(106, 205, 207, 205, 'palm width')
+    b += f'<circle cx="480" cy="180" r="52" fill="#f1c9ae" stroke="{OR}" stroke-width="2.5"/>' + dim(428, 180, 532, 180, 'grip')
+    b += f'<path d="M520,262 C430,275 392,215 408,160 C418,122 446,108 474,110" fill="none" stroke="{INK}" stroke-width="28" stroke-linecap="round"/><path d="M520,262 C430,275 392,215 408,160 C418,122 446,108 474,110" fill="none" stroke="{LT}" stroke-width="24" stroke-linecap="round"/>'
+    b += f'<path d="M520,262 C566,240 570,150 545,128 C532,114 518,110 504,110" fill="none" stroke="{INK}" stroke-width="28" stroke-linecap="round"/><path d="M522,262 C566,240 570,150 545,128 C532,114 518,110 504,110" fill="none" stroke="{LT}" stroke-width="24" stroke-linecap="round"/>'
+    b += text(485, 320, 'Thumb and finger just touch', 15) + text(160, 28, 'Flat hand', 17, weight='bold') + text(485, 28, 'Around a tube', 17, weight='bold')
+    save('learn/hand-sizes', 640, 345, b)
+
+
+def sneaker_ip():
+    b = f'<path d="M210,205 C205,160 208,120 222,92 C250,108 280,106 300,92 C330,135 370,160 430,170 C462,176 474,190 472,208 Z" fill="{LT}" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>'
+    b += f'<path d="M204,206 H474 Q482,236 460,238 H222 Q200,238 204,206 Z" fill="#fff" stroke="{INK}" stroke-width="3"/>' + rect(222, 214, 70, 17, '#f1c9ae', OR, 2, 'rx="8"')
+    b += ''.join(line(300 + 22 * i, 116 + 17 * i, 322 + 22 * i, 100 + 19 * i, INK, 3) for i in range(4)) + f'<circle cx="262" cy="160" r="19" fill="{OR}"/>' + text(262, 166, 'Z', 18, fill='#fff', weight='bold')
+    for x1, y1, x2, y2, a, c, t in ((178, 150, 240, 158, 'Trade mark', 'the logo', 170), (178, 240, 220, 226, 'Patent', 'how the cushion works', 170)):
+        b += line(x1, y1, x2, y2, GR, 2) + text(t, y1 - 2, a, 16, 'end', weight='bold') + text(t, y1 + 17, c, 15, 'end')
+    b += line(500, 150, 425, 166, GR, 2) + text(508, 148, 'Registered design', 16, 'start', weight='bold') + text(508, 167, 'how the shoe looks', 15, 'start')
+    b += rect(500, 205, 90, 52, '#fff', INK, 2) + text(545, 236, 'Advert', 15) + text(602, 226, 'Copyright', 16, 'start', weight='bold') + text(602, 245, 'words and photos', 15, 'start')
+    save('learn/sneaker-ip', 735, 205, f'<g transform="translate(0,-68)">{b}</g>')
+
+
 if __name__ == '__main__':
     for draw in (checkpoints, thinking_guide, hierarchy, isometric, orthographic, kerf, extrude, layers,
                  double_diamond, gantt, circular, cad_cam, control, breadboard, circuits,
-                 slicer_steps, supports, card_strength, caliper, cad_tools, laser_modes):
+                 slicer_steps, supports, card_strength, caliper, cad_tools, laser_modes,
+                 iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip):
         draw()

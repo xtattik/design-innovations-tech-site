@@ -1,5 +1,15 @@
 # 3D modelling
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Idea generation and development | Modelling function and form | DIT5-DEP-01 |
+    | Applying technology | Computer-aided design | DIT5-DEP-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **A 3D model is a set of sizes that you can change. Build it well and you can fix a mistake by typing one new number.** This is called computer-aided design (CAD).
 
 **Practice piece:** a digital copy of a real part, from your own measurements. **Time:** three lessons. **You need:** a computer, a 3D modelling program such as [Onshape](https://www.onshape.com/en/blog/education-plans-overview-student-educator-enterprise) (free for students, and runs in a web browser) or [FreeCAD](https://www.freecad.org/downloads.php) (open source, and installed on your laptop), and a caliper. See [Your laptop and software](../start/your-laptop.md).

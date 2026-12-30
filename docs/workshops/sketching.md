@@ -1,5 +1,15 @@
 # Sketching
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Idea generation and development | Graphical communication | DIT5-COM-01 |
+    | Idea generation and development | Generating ideas | DIT5-EVL-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Designers sketch to think, not to make art. A wobbly drawing that shows your idea is better than a beautiful one that doesn't.**
 
 **Practice piece:** one object drawn three ways. **Time:** two lessons. **You need:** paper, a pencil, a fine black pen, a ruler.

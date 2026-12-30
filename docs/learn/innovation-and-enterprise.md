@@ -1,5 +1,19 @@
 # Innovation and enterprise
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design innovation, inclusion and entrepreneurship | What innovation is | DIT5-WOR-01 |
+    | Design innovation, inclusion and entrepreneurship | Types of innovation | DIT5-WOR-01 |
+    | Design innovation, inclusion and entrepreneurship | Impacts of innovation | DIT5-WOR-01 |
+    | Design innovation, inclusion and entrepreneurship | Entrepreneurial skills | DIT5-WOR-01 |
+    | Design innovation, inclusion and entrepreneurship | Business plans and pitching | DIT5-COM-01 |
+    | Design innovation, inclusion and entrepreneurship | Writing about enterprise and innovation | DIT5-COM-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **An invention is something new. An innovation is something new that people actually use. Enterprise is how you get it to them.**
 
 ## What is innovation?
@@ -62,6 +76,8 @@ An **entrepreneur** finds an opportunity, takes a risk and makes it happen. The 
     - Each sale leaves $4 − $1.50 = $2.50.
     - Break-even = $30 ÷ $2.50 = **12 key rings**.
     - If they sell 40, the profit is 28 × $2.50 = **$70**.
+
+    ![A graph of money against key rings sold. Costs start at $30 and rise slowly to $90 at 40 key rings. Money in starts at zero and rises faster, to $160. The lines cross at 12 key rings, and the space between them after that is profit.](../images/learn/break-even.svg)
 
     Did you count your time? Forty key rings took five hours. That's $14 an hour for the whole team.
 

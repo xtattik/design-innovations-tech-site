@@ -1,5 +1,17 @@
 # Sustainable design
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design | Why sustainability matters | DIT5-WOR-01 |
+    | Investigation | Sustainable materials and strategies | DIT5-MAT-01 |
+    | Idea generation and development | Applying sustainable strategies | DIT5-EVL-01 |
+    | Understanding technology | Technologies that support sustainability | DIT5-IVT-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Most of the harm that a product does is decided before it's made. That gives designers a lot of power.**
 
 ## Why it matters

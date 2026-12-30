@@ -1,5 +1,15 @@
 # Running a project
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Investigation | Managing time, money and resources | DIT5-DEP-01 |
+    | Investigation | Managing data safely | DIT5-SAF-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Most projects don't fail because the idea was bad. They run out of time, money or material. A simple plan, checked each week, fixes that.**
 
 ## Plan your time

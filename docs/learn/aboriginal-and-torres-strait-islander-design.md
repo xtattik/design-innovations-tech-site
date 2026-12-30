@@ -1,5 +1,18 @@
 # Aboriginal and Torres Strait Islander design
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design | Protocols and ICIP | DIT5-WOR-01 |
+    | Design | Sustainable use of resources | DIT5-WOR-01 |
+    | Designers and their practices | Aboriginal and Torres Strait Islander designers | DIT5-WOR-01 |
+    | Investigation | Materials, technologies and Practices | DIT5-MAT-01 |
+    | Understanding technology | Technologies that inform innovation | DIT5-IVT-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Aboriginal and Torres Strait Islander Peoples have designed for this continent and its islands for tens of thousands of years, and they're designing now. This page is about learning from that work, and doing it the right way.**
 
 !!! note "Before you read"

@@ -1,5 +1,15 @@
 # Testing with people
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Investigation | Managing data safely | DIT5-SAF-01 |
+    | Evaluation | Suitability and end-user testing | DIT5-EVL-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Give somebody your prototype, say as little as possible, and watch what they do.** It's the fastest way to find out what's wrong with a design.
 
 **Practice piece:** test a classmate's prototype. **Time:** one lesson. **You need:** a prototype, a notebook, and a timer or phone.

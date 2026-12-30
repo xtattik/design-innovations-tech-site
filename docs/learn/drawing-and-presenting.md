@@ -1,8 +1,22 @@
 # Drawing, folios and presenting
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Idea generation and development | Graphical communication | DIT5-COM-01 |
+    | Idea generation and development | Annotating folios | DIT5-COM-01 |
+    | Evaluation | Writing about design processes | DIT5-COM-01 |
+    | Applying technology | Digital presentation | DIT5-COM-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **An idea in your head can't be improved. Once it's on paper or on a screen, you can fix it, share it and prove what you did.**
 
 ## Choose the right picture
+
+![The same box with a lid, drawn four ways: a quick thumbnail, an isometric drawing that looks 3D, front and side views with sizes, and an exploded view with the lid lifted off.](../images/learn/drawing-types.svg)
 
 | Technique | Use it to… |
 | --- | --- |

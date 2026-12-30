@@ -1,5 +1,17 @@
 # Responsibilities and ownership
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design | Intellectual property | DIT5-WOR-01 |
+    | Designers and their practices | Ethical perspectives | DIT5-WOR-01 |
+    | Designers and their practices | Past and contemporary designers | DIT5-WOR-01 |
+    | Designers and their practices | Responsibilities of a designer | DIT5-WOR-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Designers have power, because their choices affect people they'll never meet. This page is about using that power well, and about who owns an idea.**
 
 ## Five responsibilities
@@ -58,6 +70,8 @@ Find one more, from the field that your project is in.
 Source: [IP Australia](https://www.ipaustralia.gov.au/design-rights/what-are-design-rights). This is a simple guide, not legal advice.
 
 *Think of a sneaker:* the logo is a trade mark, the shape could be a registered design, a new cushioning system could have a patent, and the advertisement has copyright.
+
+![A sneaker with four labels. The logo is a trade mark. The way the cushion works could have a patent. The way the shoe looks could be a registered design. The words and photos in the advertisement have copyright.](../images/learn/sneaker-ip.svg)
 
 Indigenous Cultural and Intellectual Property (ICIP) is different, and these laws don't fully protect it. Read [Aboriginal and Torres Strait Islander design](aboriginal-and-torres-strait-islander-design.md).
 

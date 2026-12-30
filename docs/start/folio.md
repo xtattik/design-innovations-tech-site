@@ -1,5 +1,16 @@
 # Your folio
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Idea generation and development | Annotating folios | DIT5-COM-01 |
+    | Evaluation | Ongoing evaluation | DIT5-EVL-01 |
+    | Evaluation | Writing about design processes | DIT5-COM-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Your folio is the story of your design: what you decided, why, and what changed.** It's where you can most clearly show what you understand about design, because the finished product can't show how you got there.
 
 [Print the Project 1 folio (PDF)](../files/project-1-folio.pdf){ .md-button .md-button--primary }

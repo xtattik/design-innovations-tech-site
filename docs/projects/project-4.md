@@ -1,5 +1,16 @@
 # Project 4: my project
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    **Outcomes that the rubrics for this project cover:** DIT5-WOR-01, DIT5-USR-01, DIT5-COM-01, DIT5-SAF-01, DIT5-DEP-01, DIT5-MAT-01, DIT5-USE-01, DIT5-EVL-01, DIT5-IVT-01
+
+    | Topic linked from this page | Content points | Outcomes |
+    | --- | --- | --- |
+    | [Innovation and enterprise](../learn/innovation-and-enterprise.md) | What innovation is; Types of innovation; Impacts of innovation; Entrepreneurial skills; Business plans and pitching; Writing about enterprise and innovation | DIT5-COM-01, DIT5-WOR-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **You choose the person, the problem and what you'll make. First, you have to convince somebody that it's worth doing.**
 
 [Print the folio (PDF)](../files/any-project-folio.pdf){ .md-button .md-button--primary }

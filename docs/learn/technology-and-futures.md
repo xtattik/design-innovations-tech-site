@@ -1,5 +1,17 @@
 # Technology past, present and future
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Designers and their practices | Preferred futures | DIT5-IVT-01 |
+    | Understanding technology | Impact of technologies over time | DIT5-IVT-01 |
+    | Understanding technology | Writing critiques of technologies | DIT5-COM-01 |
+    | Applying technology | Using AI critically and ethically | DIT5-IVT-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Every technology solves one problem and creates others. If you know that, you can choose the future you want to design for.**
 
 ## How making has changed
@@ -48,6 +60,8 @@ Ask three questions about any part of life, such as how you get to school:
 - **Probable future:** what will happen if nothing changes?
 - **Possible futures:** what else could happen?
 - **Preferred future:** what do we **want** to happen?
+
+![A cone that opens out from now. The whole cone is possible futures. One narrow band is the probable future, and a different band is the preferred future. An arrow points back from the future to now.](../images/learn/futures.svg)
 
 Then work backwards. If we want streets where children can ride safely, what has to exist in ten years? In five? What could you design **this term**?
 
