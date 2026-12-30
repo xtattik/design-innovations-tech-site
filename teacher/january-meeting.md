@@ -6,7 +6,7 @@
 2. **What have the students already done?** Some may have done Design and Technology in Year 9. A student can't count both the 2019 Design and Technology course and this course for the same number of hours, so check each student's record with whoever enters courses.
 3. **How many lessons a week, how long, and which rooms?**
 4. **Who runs what?** Teacher A and Teacher B can swap between leading workshops and doing checkpoints.
-5. **How will rubric levels become grades?** Which projects are formal assessments?
+5. **How will we report grades without students focusing on them?** The site talks about strengths and next steps, never marks. Which projects are formal assessments, and what do students have to be told?
 6. **Digital or paper folio?** The PDF works for either.
 7. **Material budget** for each student and project.
 

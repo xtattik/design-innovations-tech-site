@@ -85,6 +85,6 @@ Everybody reads [Innovation and enterprise](../learn/innovation-and-enterprise.m
 - [ ] Compare your rubric levels with Project 1. What changed?
 - [ ] **Checkpoint 6.**
 
-## How it's marked
+## Show what you've learned
 
-Choose your level on **every** [rubric](../resources/rubrics.md), using your best evidence from the whole course.
+Look at **every** [rubric](../resources/rubrics.md), and find your best evidence from the whole course. Compare it with Project 1. What can you do now that you couldn't do then?

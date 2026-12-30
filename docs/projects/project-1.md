@@ -100,9 +100,9 @@ This is a made-up example, to show how the parts join up.
 === "Evaluation"
     "It meets four of my five specifications. It came off the key in two of the five drop tests, so specification 2 failed. Next time I would add a screw to clamp the key. My grandfather now uses it each day, which tells me that the length and the bump were the right changes."
 
-## How it's marked
+## Show what you've learned
 
-Choose your level on each of these [rubrics](../resources/rubrics.md) before you hand it in:
+Use these [rubrics](../resources/rubrics.md) to find what you do well now. Then choose one next step to work on in Project 2:
 
 - End users
 - Developing and evaluating solutions

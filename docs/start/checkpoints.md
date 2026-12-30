@@ -25,7 +25,7 @@ Your teacher will ask three questions:
 2. Why did you decide that?
 3. What are you doing next?
 
-You'll get one of two answers: **go**, or **fix this first**. "Fix this first" is common and never affects your marks.
+You'll get one of two answers: **go**, or **fix this first**. "Fix this first" is common. It's how designs get better.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** I should make my checkpoint look perfect before I show anyone.

@@ -24,6 +24,8 @@ On GitHub, open the file, select the pencil, make your change and commit it. The
 
 To add a page, make a new `.md` file and add it to `nav:` in `mkdocs.yml`.
 
+On student pages, write about strengths, understanding and next steps, never marks, grades or how students compare with each other. A test checks for the most common slips.
+
 ## See it on your computer
 
 Needs Python 3.10 or newer. In the project folder:

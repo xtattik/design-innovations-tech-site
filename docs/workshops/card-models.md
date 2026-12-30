@@ -54,6 +54,6 @@ Card bends easily when it's flat. Give it shape and it becomes surprisingly stro
 ## Sign-off
 
 - [ ] I used the knife, mat and ruler safely the whole time.
-- [ ] My cuts are straight, and within 1 mm of my marks.
+- [ ] My cuts are straight, and within 1 mm of the lines I drew.
 - [ ] My stand held the bottle for one minute.
 - [ ] I can say what I changed after the first test, and why.

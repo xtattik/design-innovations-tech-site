@@ -1,6 +1,6 @@
 # Your folio
 
-**Your folio is the story of your design: what you decided, why, and what changed.** It's where most of the evidence for your marks comes from, because the finished product can't show how you got there.
+**Your folio is the story of your design: what you decided, why, and what changed.** It's where you can most clearly show what you understand about design, because the finished product can't show how you got there.
 
 [Print the Project 1 folio (PDF)](../files/project-1-folio.pdf){ .md-button .md-button--primary }
 [Print the folio for any other project (PDF)](../files/any-project-folio.pdf){ .md-button }
@@ -50,4 +50,4 @@ Take a photo at the end of every lesson, even when nothing looks finished.
 !!! misconception "Common mix-up"
     **Wrong idea:** I'll do the folio at the end.
 
-    **Actually:** By then you'll have forgotten why you made each decision, and the prototypes will be gone. Two minutes each lesson is less work, and it gets better marks.
+    **Actually:** By then you'll have forgotten why you made each decision, and the prototypes will be gone. Two minutes each lesson is less work, and you can look back to see how your thinking has grown.

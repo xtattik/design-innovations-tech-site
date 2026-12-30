@@ -55,6 +55,14 @@ def test_terminology():
         assert not bad.search(read(p)), (p.name, bad.search(read(p)))
 
 
+def test_student_pages_talk_about_learning_not_marks():
+    # Students see strengths and next steps, not marks. "Mark the line" and "trade marks" are fine.
+    bad = re.compile(r"(your|my|better|lose|losing|more|full|extra|good|for|get|gets) marks\b|\bmarker\b|\bmarked with\b|how it's marked|"
+                     r'marks? (yourself|themselves)|\b(your|final|better|good) grades?\b|not a mark\b', re.I)
+    for p in [*DOCS.rglob('*.md'), *(ROOT / 'tools' / 'folio').glob('*.md')]:
+        assert not bad.search(read(p)), (p.name, bad.search(read(p)))
+
+
 def test_site_builds_with_no_broken_links(tmp_path):
     r = subprocess.run([sys.executable, '-m', 'mkdocs', 'build', '--strict', '--site-dir', str(tmp_path / 'site')],
                        cwd=ROOT, capture_output=True, text=True)

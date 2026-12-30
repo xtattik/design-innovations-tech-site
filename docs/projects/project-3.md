@@ -89,9 +89,9 @@ At a scale of **1:20**, 1 mm on the model is 20 mm in real life.
 
 Add a person to your model. At 1:20, somebody who is 1700 mm tall is 85 mm.
 
-## How it's marked
+## Show what you've learned
 
-Choose your level on each of these [rubrics](../resources/rubrics.md):
+Use these [rubrics](../resources/rubrics.md) to find what you do well now. Where have you grown since your last project?
 
 - End users
 - Communication

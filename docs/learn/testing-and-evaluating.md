@@ -72,9 +72,9 @@ This part is about **how you worked**, not what you made.
 - What will you do differently in your next project?
 
 !!! misconception "Common mix-up"
-    **Wrong idea:** If I admit that something failed, I'll lose marks.
+    **Wrong idea:** If I admit that something failed, my project looks bad.
 
-    **Actually:** Honest evidence about what failed, and why, is what a strong evaluation is made of. Saying that everything was perfect tells the marker that you didn't test it.
+    **Actually:** Honest evidence about what failed, and why, is what a strong evaluation is made of. It shows what you learned. If everything seems perfect, you probably haven't tested it hard enough yet.
 
 ## Test yourself
 
