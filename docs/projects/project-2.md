@@ -1,5 +1,21 @@
 # Project 2: team system
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    **Outcomes that the rubrics for this project cover:** DIT5-WOR-01, DIT5-COM-01, DIT5-SAF-01, DIT5-DEP-01, DIT5-MAT-01, DIT5-IVT-01
+
+    | Topic linked from this page | Content points | Outcomes |
+    | --- | --- | --- |
+    | [Design processes and teamwork](../learn/design-processes.md) | Design processes; Working across disciplines; Collaborating in design and production; Digital tools for group work | DIT5-COM-01, DIT5-WOR-01 |
+    | [Running a project](../learn/running-a-project.md) | Managing time, money and resources; Managing data safely | DIT5-DEP-01, DIT5-SAF-01 |
+    | [Sustainable design](../learn/sustainable-design.md) | Why sustainability matters; Sustainable materials and strategies; Applying sustainable strategies; Technologies that support sustainability | DIT5-EVL-01, DIT5-IVT-01, DIT5-MAT-01, DIT5-WOR-01 |
+    | [Digital making](../learn/digital-making.md) | Computer-aided design; Computer-aided manufacturing; Digital control technologies | DIT5-DEP-01 |
+    | [Responsibilities and ownership](../learn/responsibilities.md) | Ethical perspectives; Past and contemporary designers; Responsibilities of a designer; Intellectual property | DIT5-WOR-01 |
+    | [Inclusive design](../learn/inclusive-design.md) | Designs that improve inclusion; Universal design and safety by design in briefs; Assistive and adaptive technologies | DIT5-IVT-01, DIT5-USR-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **In a team of three or four, design a system that senses something and reacts, and that makes a real task easier or safer.**
 
 [Print the team and folio pages (PDF)](../files/any-project-folio.pdf){ .md-button .md-button--primary }

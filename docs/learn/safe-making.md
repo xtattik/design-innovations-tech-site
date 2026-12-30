@@ -1,5 +1,17 @@
 # Safe and legal making
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design | Industrial practices and workplace law | DIT5-WOR-01 |
+    | Idea generation and development | Regulations, standards and codes | DIT5-SAF-01 |
+    | Production and realisation | Safe work practices | DIT5-SAF-01 |
+    | Applying technology | Using tools and technologies safely | DIT5-SAF-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Working safely means finding what could hurt somebody before it does, then changing the job so that it can't.** Safety glasses are the last step, not the first.
 
 !!! warning "Before you use any tool"

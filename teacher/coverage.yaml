@@ -1,4 +1,5 @@
 # Which topic page teaches each Stage 5 content point. Edit this file, then run: python tools/build_coverage.py
+# That also rewrites the "Syllabus mapping" box on each student page.
 # Codes match syllabus/dit-5.yaml in the DIT rubrics. The labels are short summaries, not NESA's wording.
 # page: the topic page in docs/learn, once it's written.
 topics:
@@ -56,3 +57,28 @@ topics:
 - name: Technology past, present and future
   page: technology-and-futures.md
   points: {ut-02: impact of technologies over time, ut-04: writing critiques of technologies, dp-08: preferred futures, at-06: using AI critically and ethically}
+
+# The home outcome of each content point, as in the DIT rubrics.
+outcomes:
+  DIT5-WOR-01: [de-01, de-02, de-03, de-04, de-05, de-06, de-07, dp-01, dp-02, dp-03, dp-04, dp-05, dp-06, dp-07, dp-09, ie-01, ie-02, ie-04, ie-10, ie-11]
+  DIT5-USR-01: [ie-05, ie-06, ie-07, inv-04, inv-05, inv-06]
+  DIT5-COM-01: [ie-09, ie-12, ie-13, idg-01, idg-02, ev-05, ut-04, at-05, at-07]
+  DIT5-SAF-01: [inv-03, idg-08, pr-04, at-01]
+  DIT5-DEP-01: [inv-02, idg-07, pr-01, at-02, at-03, at-04]
+  DIT5-MAT-01: [inv-01, inv-08, pr-02]
+  DIT5-USE-01: [pr-03]
+  DIT5-EVL-01: [ie-03, ie-08, inv-07, inv-09, inv-10, idg-03, idg-04, idg-05, idg-06, idg-09, ev-01, ev-02, ev-03, ev-04]
+  DIT5-IVT-01: [dp-08, ut-01, ut-02, ut-03, ut-05, at-06]
+
+# Other pages that practise content points. The point's home is still its topic page above.
+practice:
+  start/folio.md: [idg-02, ev-01, ev-05]
+  start/thinking-guide.md: [dp-04, ie-08, idg-03, idg-06, ev-01]
+  workshops/workshop-safety.md: [pr-04, at-01]
+  workshops/sketching.md: [idg-01, idg-03]
+  workshops/card-models.md: [idg-07, pr-01, pr-03]
+  workshops/laser-cutting.md: [pr-03, at-01, at-03, at-04]
+  workshops/3d-modelling.md: [idg-07, at-03]
+  workshops/3d-printing.md: [idg-09, pr-01, pr-03, at-04]
+  workshops/electronics.md: [pr-01, at-01, at-02]
+  workshops/testing-with-people.md: [inv-03, ev-02]

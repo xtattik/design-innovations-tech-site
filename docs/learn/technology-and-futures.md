@@ -1,5 +1,17 @@
 # Technology past, present and future
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Designers and their practices | Preferred futures | DIT5-IVT-01 |
+    | Understanding technology | Impact of technologies over time | DIT5-IVT-01 |
+    | Understanding technology | Writing critiques of technologies | DIT5-COM-01 |
+    | Applying technology | Using AI critically and ethically | DIT5-IVT-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Every technology solves one problem and creates others. If you know that, you can choose the future you want to design for.**
 
 ## How making has changed

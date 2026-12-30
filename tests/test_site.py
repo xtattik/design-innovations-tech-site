@@ -34,6 +34,17 @@ def test_coverage_matches_the_pages():
     assert read(ROOT / 'teacher' / 'coverage.md') == build_coverage.render(), 'run tools/build_coverage.py'
 
 
+def test_syllabus_boxes_match_the_coverage_file():
+    data = build_coverage.load()
+    homes = [c for t in data['topics'] for c in t['points']]
+    assert sorted(c for points in data['outcomes'].values() for c in points) == sorted(homes)
+    pages = build_coverage.boxes()
+    for page, box in pages.items():
+        assert box in read(DOCS / page), (page, 'run tools/build_coverage.py')
+    with_box = {p.relative_to(DOCS).as_posix() for p in DOCS.rglob('*.md') if build_coverage.START in read(p)}
+    assert with_box == set(pages) and len([p for p in pages if p.startswith('workshops/')]) == len(WORKSHOPS)
+
+
 def test_topic_pages_have_a_question_for_each_level_and_key_words():
     for p in TOPICS:
         text = read(p)

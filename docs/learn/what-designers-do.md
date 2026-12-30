@@ -1,5 +1,17 @@
 # What designers do
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design | Purposes of design | DIT5-WOR-01 |
+    | Design | Design disciplines | DIT5-WOR-01 |
+    | Designers and their practices | Careers | DIT5-WOR-01 |
+    | Design innovation, inclusion and entrepreneurship | Skills used in design industries | DIT5-WOR-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Designers solve problems for people on purpose. Almost everything around you was somebody's decision.**
 
 ## Why we design

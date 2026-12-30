@@ -1,5 +1,15 @@
 # Workshop safety
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Production and realisation | Safe work practices | DIT5-SAF-01 |
+    | Applying technology | Using tools and technologies safely | DIT5-SAF-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **You'll work in a room where other people are cutting, heating and drilling. These habits keep all of you safe.**
 
 **Practice piece:** a hazard hunt and a safety quiz. **Time:** two lessons.

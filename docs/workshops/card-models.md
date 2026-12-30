@@ -1,5 +1,16 @@
 # Measuring, card and quick models
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Idea generation and development | Modelling function and form | DIT5-DEP-01 |
+    | Production and realisation | Building and testing prototypes | DIT5-DEP-01 |
+    | Production and realisation | Choosing and using tools | DIT5-USE-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Card is the fastest way to find out if your idea is the right size and shape.** You can go from a sketch to something in your hand in ten minutes.
 
 **Practice piece:** a card stand that holds a full 600 mL drink bottle at least 100 mm above the table. **Time:** two lessons.

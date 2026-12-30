@@ -1,5 +1,16 @@
 # Electronics and Arduino
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Production and realisation | Building and testing prototypes | DIT5-DEP-01 |
+    | Applying technology | Using tools and technologies safely | DIT5-SAF-01 |
+    | Applying technology | Digital control technologies | DIT5-DEP-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **An Arduino is a small computer that can sense something, decide, and then do something. By the end, you'll have built a light that turns on by itself in the dark.**
 
 **Practice piece:** a light controlled by a button, then by a light sensor. **Time:** three lessons. **You need:** your laptop with the [Arduino IDE](../start/your-laptop.md) installed (and a USB adapter if it needs one), an Arduino Uno and its USB cable, a breadboard, an LED, a 220 Ω resistor, a 10 kΩ resistor, a push button, a light sensor (LDR) and jumper wires.

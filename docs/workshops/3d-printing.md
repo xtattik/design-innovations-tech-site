@@ -1,5 +1,17 @@
 # 3D printing
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Idea generation and development | Refining through iteration | DIT5-EVL-01 |
+    | Production and realisation | Building and testing prototypes | DIT5-DEP-01 |
+    | Production and realisation | Choosing and using tools | DIT5-USE-01 |
+    | Applying technology | Computer-aided manufacturing | DIT5-DEP-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **A 3D printer builds a part from thin layers of melted plastic, from the bottom up. Good prints come from good choices before you press start.**
 
 **Practice piece:** a clip that fits a real part, improved once. **Time:** three lessons, plus printing time. **You need:** a 3D model (see [3D modelling](3d-modelling.md)), a slicer program (we use [OrcaSlicer](../start/your-laptop.md)), and a 3D printer.

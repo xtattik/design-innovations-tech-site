@@ -1,5 +1,17 @@
 # Research and specifications
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design innovation, inclusion and entrepreneurship | Learning from innovative designers | DIT5-EVL-01 |
+    | Investigation | Using research in decisions | DIT5-EVL-01 |
+    | Investigation | Evaluating existing products | DIT5-EVL-01 |
+    | Investigation | Writing specifications | DIT5-EVL-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Research tells you what the answer has to do. Specifications write that down so clearly that anyone could check it.**
 
 !!! info "Before you start"

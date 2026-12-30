@@ -1,5 +1,17 @@
 # Responsibilities and ownership
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design | Intellectual property | DIT5-WOR-01 |
+    | Designers and their practices | Ethical perspectives | DIT5-WOR-01 |
+    | Designers and their practices | Past and contemporary designers | DIT5-WOR-01 |
+    | Designers and their practices | Responsibilities of a designer | DIT5-WOR-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Designers have power, because their choices affect people they'll never meet. This page is about using that power well, and about who owns an idea.**
 
 ## Five responsibilities

@@ -1,5 +1,15 @@
 # Materials, tools and processes
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Production and realisation | Justifying materials | DIT5-MAT-01 |
+    | Production and realisation | Choosing and using tools | DIT5-USE-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Choose a material for what it has to do, not because it's what's on the shelf. Then choose the tool that suits the material.**
 
 ## Properties: what a material is like

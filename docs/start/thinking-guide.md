@@ -1,5 +1,18 @@
 # Thinking guide
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Designers and their practices | Design processes | DIT5-WOR-01 |
+    | Design innovation, inclusion and entrepreneurship | Innovative design methods | DIT5-EVL-01 |
+    | Idea generation and development | Generating ideas | DIT5-EVL-01 |
+    | Idea generation and development | Critiquing ideas | DIT5-EVL-01 |
+    | Evaluation | Ongoing evaluation | DIT5-EVL-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Checkpoints tell you what to show. This guide helps with the thinking in between.** Use it when you're planning, or when you're stuck and don't know why.
 
 [Print the thinking planner (PDF)](../files/thinking-planner-folio.pdf){ .md-button .md-button--primary }

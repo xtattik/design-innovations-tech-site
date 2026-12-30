@@ -1,5 +1,17 @@
 # Testing and evaluating
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Evaluation | Ongoing evaluation | DIT5-EVL-01 |
+    | Evaluation | Suitability and end-user testing | DIT5-EVL-01 |
+    | Evaluation | Evaluating against specifications | DIT5-EVL-01 |
+    | Evaluation | Evaluating the process | DIT5-EVL-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Evaluating means judging your design with evidence. "It turned out well" is an opinion. "It held 3 kg for five minutes" is evidence.**
 
 !!! info "Before you start"

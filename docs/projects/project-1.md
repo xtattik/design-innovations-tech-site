@@ -1,5 +1,20 @@
 # Project 1: one person, one problem
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    **Outcomes that the rubrics for this project cover:** DIT5-WOR-01, DIT5-USR-01, DIT5-COM-01, DIT5-SAF-01, DIT5-USE-01, DIT5-EVL-01
+
+    | Topic linked from this page | Content points | Outcomes |
+    | --- | --- | --- |
+    | [Finding a need and writing a brief](../learn/finding-a-need.md) | Finding needs and opportunities; Writing design briefs; Factors when analysing a brief; Factors that affect design; Finding opportunities in own projects | DIT5-USR-01, DIT5-WOR-01 |
+    | [Research and specifications](../learn/research-and-specifications.md) | Using research in decisions; Evaluating existing products; Writing specifications; Learning from innovative designers | DIT5-EVL-01 |
+    | [Getting and choosing ideas](../learn/ideas.md) | Generating ideas; Choosing against specifications; Critiquing ideas; Innovative design methods | DIT5-EVL-01 |
+    | [Safe and legal making](../learn/safe-making.md) | Safe work practices; Using tools and technologies safely; Regulations, standards and codes; Industrial practices and workplace law | DIT5-SAF-01, DIT5-WOR-01 |
+    | [Testing and evaluating](../learn/testing-and-evaluating.md) | Ongoing evaluation; Suitability and end-user testing; Evaluating against specifications; Evaluating the process | DIT5-EVL-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Find someone with a small everyday problem, then design and make something that fixes it.** The person must be real, and they must be able to test it.
 
 [Print the Project 1 folio (PDF)](../files/project-1-folio.pdf){ .md-button .md-button--primary }

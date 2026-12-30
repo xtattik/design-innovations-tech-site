@@ -1,5 +1,18 @@
 # Finding a need and writing a brief
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Designers and their practices | Factors that affect design | DIT5-WOR-01 |
+    | Design innovation, inclusion and entrepreneurship | Finding opportunities in own projects | DIT5-USR-01 |
+    | Investigation | Finding needs and opportunities | DIT5-USR-01 |
+    | Investigation | Writing design briefs | DIT5-USR-01 |
+    | Investigation | Factors when analysing a brief | DIT5-USR-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Good design starts with a person and a problem, not with an idea for a product.** A design brief turns that problem into a clear job for you to do.
 
 ## Needs, wants and opportunities

@@ -1,5 +1,16 @@
 # Digital making
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Applying technology | Digital control technologies | DIT5-DEP-01 |
+    | Applying technology | Computer-aided design | DIT5-DEP-01 |
+    | Applying technology | Computer-aided manufacturing | DIT5-DEP-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **You can design on a screen, have a machine make the part, and give the finished product a small computer to control it. Those are three different skills: CAD, CAM and control.**
 
 ## CAD: design it on a computer

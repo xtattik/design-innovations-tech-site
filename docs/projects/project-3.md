@@ -1,5 +1,20 @@
 # Project 3: a place or an event
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    **Outcomes that the rubrics for this project cover:** DIT5-WOR-01, DIT5-USR-01, DIT5-COM-01, DIT5-EVL-01
+
+    | Topic linked from this page | Content points | Outcomes |
+    | --- | --- | --- |
+    | [What designers do](../learn/what-designers-do.md) | Purposes of design; Design disciplines; Careers; Skills used in design industries | DIT5-WOR-01 |
+    | [Drawing, folios and presenting](../learn/drawing-and-presenting.md) | Graphical communication; Annotating folios; Digital presentation; Writing about design processes | DIT5-COM-01 |
+    | [Aboriginal and Torres Strait Islander design](../learn/aboriginal-and-torres-strait-islander-design.md) | Protocols and ICIP; Sustainable use of resources; Aboriginal and Torres Strait Islander designers; Materials, technologies and Practices; Technologies that inform innovation | DIT5-IVT-01, DIT5-MAT-01, DIT5-WOR-01 |
+    | [Inclusive design](../learn/inclusive-design.md) | Designs that improve inclusion; Universal design and safety by design in briefs; Assistive and adaptive technologies | DIT5-IVT-01, DIT5-USR-01 |
+    | [Technology past, present and future](../learn/technology-and-futures.md) | Impact of technologies over time; Writing critiques of technologies; Preferred futures; Using AI critically and ethically | DIT5-COM-01, DIT5-IVT-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Design a space that people will use, or an event that people will come to. Work alone, or in a group of up to four.**
 
 [Print the folio (PDF)](../files/any-project-folio.pdf){ .md-button .md-button--primary }

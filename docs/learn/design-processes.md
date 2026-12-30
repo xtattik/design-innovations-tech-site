@@ -1,5 +1,17 @@
 # Design processes and teamwork
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Designers and their practices | Design processes | DIT5-WOR-01 |
+    | Designers and their practices | Working across disciplines | DIT5-WOR-01 |
+    | Design innovation, inclusion and entrepreneurship | Collaborating in design and production | DIT5-COM-01 |
+    | Applying technology | Digital tools for group work | DIT5-COM-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Designers don't wait for a brilliant idea. They follow a process that finds one, and they go back and repeat steps whenever they learn something new.**
 
 ## A process, not a recipe

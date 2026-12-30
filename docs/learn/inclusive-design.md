@@ -1,5 +1,16 @@
 # Inclusive design
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design innovation, inclusion and entrepreneurship | Designs that improve inclusion | DIT5-USR-01 |
+    | Design innovation, inclusion and entrepreneurship | Universal design and safety by design in briefs | DIT5-USR-01 |
+    | Understanding technology | Assistive and adaptive technologies | DIT5-IVT-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **If a design doesn't work for somebody, the problem is in the design, not in the person. Better designs let more people join in.**
 
 ## Who might be left out?

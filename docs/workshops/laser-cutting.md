@@ -1,5 +1,17 @@
 # Vector drawing and laser cutting
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Production and realisation | Choosing and using tools | DIT5-USE-01 |
+    | Applying technology | Using tools and technologies safely | DIT5-SAF-01 |
+    | Applying technology | Computer-aided design | DIT5-DEP-01 |
+    | Applying technology | Computer-aided manufacturing | DIT5-DEP-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **A laser cutter follows the lines in your drawing with a very hot beam of light. If the drawing is accurate, the part is accurate.**
 
 **Practice piece:** two pieces that press together at a right angle, without glue. **Time:** three lessons. **You need:** your laptop with [Adobe Illustrator or Inkscape](../start/your-laptop.md), a caliper, and 3 mm laser-safe plywood or MDF.

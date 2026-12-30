@@ -1,5 +1,17 @@
 # Getting and choosing ideas
 
+<!-- syllabus-box: made by tools/build_coverage.py -->
+??? note "Syllabus mapping"
+    | Syllabus heading | Content on this page | Outcome |
+    | --- | --- | --- |
+    | Design innovation, inclusion and entrepreneurship | Innovative design methods | DIT5-EVL-01 |
+    | Idea generation and development | Generating ideas | DIT5-EVL-01 |
+    | Idea generation and development | Choosing against specifications | DIT5-EVL-01 |
+    | Idea generation and development | Critiquing ideas | DIT5-EVL-01 |
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/tas/design-innovation-technology-7-10-2025/overview) when you write a program.
+<!-- /syllabus-box -->
+
 **Your first idea is usually everyone's first idea. Make lots of quick ones, then use your specifications to choose.**
 
 !!! info "Before you start"
