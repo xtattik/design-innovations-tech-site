@@ -50,6 +50,15 @@
   border-radius: 0.4rem;
   padding: 0.4rem;
 }
+/* On a phone, keep diagrams at full size so the labels are readable, and swipe sideways to see the rest. */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset p:has(> img[src$=".svg"]) {
+    overflow-x: auto;
+  }
+  .md-typeset p > img[src$=".svg"] {
+    max-width: none;
+  }
+}
 
 /* Site colour: burnt orange (Stage 4 science is teal, Stage 5 green, Stage 6 blue). */
 [data-md-color-primary="custom"] {

@@ -22,6 +22,8 @@ The laser needs **vectors** to cut, because it needs a path to follow. It can en
 
 ## Cut, score, engrave
 
+![A sheet seen from the side. A cut goes all the way through. A score is a thin line on the top. An engraving is a wide, shallow area.](../images/workshops/laser-modes.svg)
+
 | Setting | What it does | Use it for |
 | --- | --- | --- |
 | **Cut** | Goes all the way through | The outline and holes |
