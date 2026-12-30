@@ -11,6 +11,8 @@
 
 So it isn't only fewer topics and projects. **A 100-hour course still has to address all nine outcomes**, and most of the time has to be practical.
 
+**Running 100 hours in Year 9 and 100 in Year 10?** Use [Year 9 and Year 10](year-9-and-10.md) instead of the path below. It has a focus area for each term.
+
 ## Suggested 100-hour path
 
 **Projects:** 1 (one person), 2 (team system, which is the collaborative one) and 4 (my project). Project 3 is there for students who finish early, or swap it with Project 2 if you don't have enough electronics kits.

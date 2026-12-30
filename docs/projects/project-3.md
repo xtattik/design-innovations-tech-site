@@ -32,7 +32,7 @@
 
 ## Pick a starting point
 
-Choose from the [spaces and events ideas](spaces-and-events.md). These three work well at school.
+Choose from the [spaces and events ideas](spaces-and-events.md). These three work well at school. If you're planning an event, use [Events and merchandise](events-and-merchandise.md) as well.
 
 | Idea | The full-size part | Harder version |
 | --- | --- | --- |

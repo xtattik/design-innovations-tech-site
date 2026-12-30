@@ -2,7 +2,7 @@
 
 ## Decide together
 
-1. **100 or 200 hours?** The site is built for 200, and [this page](100-or-200-hours.md) shows what to leave out for 100. The 100-hour course needs at least two projects with folios, including at least one done as a group, and all nine outcomes. The 200-hour course needs all the content and at least four projects.
+1. **Does the plan for each year work?** It's a 100-hour course in Year 9 and another in Year 10. [This page](year-9-and-10.md) puts the focus areas from the elective booklet into a year. Each 100-hour course needs at least two projects with folios, a group activity and all nine outcomes.
 2. **What have the students already done?** Some may have done Design and Technology in Year 9. A student can't count both the 2019 Design and Technology course and this course for the same number of hours, so check each student's record with whoever enters courses.
 3. **How many lessons a week, how long, and which rooms?**
 4. **Who runs what?** Teacher A and Teacher B can swap between leading workshops and doing checkpoints.
@@ -12,6 +12,7 @@
 
 ## Already settled
 
+- **Hours:** 100 hours a year. Students who take both years can meet the 200-hour course.
 - **Laptops:** students bring their own (Windows 11 with Intel or AMD and at least 8 GB, or a MacBook Neo, Air or better) and can install programs.
 - **Software:** Office 365 and Adobe (if licensed) for most training, because they're industry standards. Open source is taught beside them. OrcaSlicer for the current small printers.
 - **Safety training:** OnGuard for the record, plus a demonstration and a practical test in class.

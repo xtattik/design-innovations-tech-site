@@ -45,6 +45,7 @@ Check everything with `venv\Scripts\python -m pytest`.
 | Change | Run |
 | --- | --- |
 | Folio: `tools/folio/project-1.md` | `python tools/build_folio.py project-1` |
+| Project portfolio (PDF, Word and slides): `tools/portfolio/creative-cycle.yaml` | `python tools/build_portfolio.py` |
 | Diagrams: `tools/diagrams.py` | `python tools/diagrams.py` |
 | Coverage and the syllabus mapping boxes: `teacher/coverage.yaml` | `python tools/build_coverage.py` |
 | Rubrics (from the separate rubrics repository) | `python tools/build_rubrics.py <DIT_Rubrics folder> <Rubric_Generator folder>` |

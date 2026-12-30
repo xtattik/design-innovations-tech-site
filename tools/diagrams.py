@@ -57,21 +57,20 @@ def checkpoints():
     save('start/checkpoints', 800, 200, b)
 
 
-def thinking_guide():
-    names = [('Consider', 'What needs', 'to change?'), ('Collect', 'What do I have', 'to work with?'), ('Combine', 'What could', 'work together?'),
-             ('Craft', 'How will I', 'make it happen?'), ('Critique', 'Did it', 'work?')]
-    b = text(12, 122, 'How', 16, 'start', GR, 'bold') + text(12, 142, 'things are', 16, 'start', GR, 'bold')
-    b += text(988, 122, 'How they', 16, 'end', GR, 'bold') + text(988, 142, 'should be', 16, 'end', GR, 'bold')
-    b += line(92, 128, 112, 128, GR, 3, 'marker-end="url(#grey)"') + line(882, 128, 902, 128, GR, 3, 'marker-end="url(#grey)"')
-    for i, (a, q, r) in enumerate(names):
-        x = 122 + 154 * i
-        b += rect(x, 78, 132, 100, OR, 'none', 0, 'rx="12"')
-        b += text(x + 66, 109, a, 20, fill='#fff', weight='bold') + text(x + 66, 136, q, 15, fill='#fff') + text(x + 66, 156, r, 15, fill='#fff')
-        if i < 4:
-            b += line(x + 134, 128, x + 149, 128, GR, 3, 'marker-end="url(#grey)"')
-    b += f'<path d="M804,74 C780,20 210,20 190,70" fill="none" stroke="{GN}" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#big)"/>'
-    b += text(497, 22, 'Something still missing? Ask what the gap is now.', 16, fill=GN)
-    save('start/thinking-guide', 1000, 195, b)
+def creative_cycle():
+    """The Creative Cycle. Each part has the colour that it has in the project portfolio."""
+    parts = [('Consider', 'What is the problem,', 'and why is it one?', '#1f5f8b', 60, 50), ('Combine', 'Could this work? Do I', 'have what I need?', '#2d6a4f', 540, 50),
+             ('Craft', 'How will I make the', 'solution happen?', OR, 540, 270), ('Critique', 'How well has the', 'solution worked?', '#6a3d8f', 60, 270)]
+    b = ''
+    for i, (name, q, r, col, x, y) in enumerate(parts):
+        b += rect(x, y, 230, 120, col, 'none', 0, 'rx="16"') + text(x + 115, y + 40, f'{i + 1}. {name}', 24, fill='#fff', weight='bold')
+        b += text(x + 115, y + 72, q, 17, fill='#fff') + text(x + 115, y + 95, r, 17, fill='#fff')
+    big = 'marker-end="url(#grey)"'
+    b += line(300, 110, 522, 110, GR, 5, big) + line(655, 180, 655, 252, GR, 5, big) + line(530, 330, 308, 330, GR, 5, big) + line(175, 260, 175, 188, GR, 5, big)
+    dash = 'stroke-dasharray="7 5" marker-end="url(#big)"'
+    b += line(296, 278, 526, 172, GN, 3, dash) + f'<path d="M200,396 C240,440 590,440 630,400" fill="none" stroke="{GN}" stroke-width="3" {dash}/>'
+    b += text(190, 232, 'Go around again', 17, 'start', fill=GR, weight='bold') + text(415, 452, 'Or go straight back to the part that can help', 17, fill=GN, weight='bold')
+    save('start/creative-cycle', 830, 465, b)
 
 
 def hierarchy():
@@ -513,9 +512,33 @@ def sneaker_ip():
     save('learn/sneaker-ip', 735, 205, f'<g transform="translate(0,-68)">{b}</g>')
 
 
+
+def journey():
+    steps = [('Walk', 'Is it safe', 'and shady?'), ('Wait', 'Do I know', 'how long?'), ('Ride', 'Is there', 'room for me?'), ('Change', 'Which way', 'now?'), ('Walk', 'Am I nearly', 'there?')]
+    b = ''
+    for i, (name, q, r) in enumerate(steps):
+        x = 10 + i * 158
+        b += poly([(x, 15), (x + 128, 15), (x + 150, 50), (x + 128, 85), (x, 85), (x + 22, 50)], OR if name == 'Ride' else LT, DK, 2)
+        b += text(x + 75, 57, name, 20, fill='#fff' if name == 'Ride' else DK, weight='bold') + text(x + 70, 115, q, 16) + text(x + 70, 136, r, 16)
+    save('projects/journey', 800, 150, b)
+
+
+def event_plan():
+    b = rect(40, 30, 700, 370, '#fff', INK, 4)
+    b += poly([(40, 185), (740, 185), (740, 245), (40, 245)], '#eee', '#eee', 0) + poly([(180, 90), (225, 90), (225, 340), (180, 340)], '#eee', '#eee', 0)
+    b += line(40, 187, 40, 243, '#fff', 8) + line(740, 187, 740, 243, '#fff', 8)
+    b += line(5, 215, 100, 215, GN, 4, 'marker-end="url(#big)"') + text(70, 175, 'Entry', 17, weight='bold', fill=GN)
+    b += line(690, 215, 785, 215, GN, 4, 'marker-end="url(#big)"') + text(700, 175, 'Exit 2', 17, weight='bold', fill=GN)
+    for x, y, w, h, a, c in ((60, 260, 105, 60, 'Information', 'and help'), (60, 60, 105, 70, 'Quiet space', 'with seats'), (300, 50, 260, 120, 'Main activity', 'with spaces for wheelchairs'),
+                             (600, 50, 120, 90, 'Stage and', 'speakers'), (250, 275, 150, 80, 'Food', 'and water'), (425, 275, 130, 80, 'Toilets', 'step-free'), (580, 275, 140, 80, 'Bins', 'sorted, with signs')):
+        b += rect(x, y, w, h, LT, OR, 2, 'rx="6"') + text(x + w / 2, y + h / 2 - 3, a, 16, weight='bold') + text(x + w / 2, y + h / 2 + 17, c, 14 if w < 200 else 15)
+    b += text(390, 222, 'Wide, clear path with no steps', 17, fill='#444')
+    save('projects/event-plan', 800, 420, b)
+
+
 if __name__ == '__main__':
-    for draw in (checkpoints, thinking_guide, hierarchy, isometric, orthographic, kerf, extrude, layers,
+    for draw in (checkpoints, creative_cycle, hierarchy, isometric, orthographic, kerf, extrude, layers,
                  double_diamond, gantt, circular, cad_cam, control, breadboard, circuits,
                  slicer_steps, supports, card_strength, caliper, cad_tools, laser_modes,
-                 iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip):
+                 iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip, journey, event_plan):
         draw()

@@ -28,7 +28,7 @@ Work alone, or in a small group.
 
 ## Not sure what to do?
 
-Print the [thinking planner](../files/thinking-planner-folio.pdf) and start with these:
+Open the [project portfolio](../start/thinking-guide.md#record-your-thinking) and start with these:
 
 - What annoyed somebody at home this week?
 - What did you wish you'd had time for in the last three projects?

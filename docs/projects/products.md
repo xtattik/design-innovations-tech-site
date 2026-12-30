@@ -2,7 +2,25 @@
 
 **A product is an object that someone uses.**
 
-Open an idea to see the brief. Change anything you like: the best projects start with a real person, not with this list.
+Open an idea to see the brief. Change anything you like: the best projects start with a real person, not with this list. For toys, camping, sports equipment and logos, there's more help in [Sport and leisure](sport-and-leisure.md).
+
+??? example "Home gadget that fixes one annoying job"
+    **Brief:** Design a small gadget that makes one job at home quicker, safer or less annoying.
+
+    - **Who it could be for:** somebody who cooks with one hand, a family that loses its keys, a student who shares a room
+    - **What you'll learn:** watching people, levers and grips, laser cutting or 3D printing
+    - **Good size for:** Project 1 or a term
+    - **Harder version:** make it do the job of two things they already own, so that they can get rid of one
+    - **Watch out for:** nothing that plugs into the wall, gets hot or touches food without your teacher's approval. Most 3D prints can't be cleaned well enough for food.
+
+??? example "Garden tool that's easier to use"
+    **Brief:** Design or change a hand tool for one gardening job, such as planting seeds evenly, pulling weeds or carrying clippings.
+
+    - **Who it could be for:** a gardener who can't kneel, a child with small hands, a school garden
+    - **What you'll learn:** levers, handles, timber and metal, testing outdoors
+    - **Good size for:** a term
+    - **Harder version:** measure the force or the time it saves, and make the handle fit three different people
+    - **Watch out for:** blades and points. Change the handle, not the cutting part. Wear gloves and closed shoes, and don't breathe in dust from potting mix.
 
 ??? example "Toy that teaches a skill"
     **Brief:** Design a toy that helps a child practise one skill, such as matching, counting or using their hands.

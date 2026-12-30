@@ -28,7 +28,7 @@ Fold a sheet of A4 paper into eight boxes. Set a timer for eight minutes. Draw o
 
 ### Your backpack
 
-New ideas are old things, combined in a new way. List what you can **do**, what you **know about** and what you **have**. Pick one from each list and ask what they could make together. See [Collect and Combine](../start/thinking-guide.md#collect) in the thinking guide.
+New ideas are old things, combined in a new way. List what you can **do**, what you **know about** and what you **have**. Pick one from each list and ask what they could make together. See [Combine](../start/thinking-guide.md#combine) in the thinking guide.
 
 ### SCAMPER
 

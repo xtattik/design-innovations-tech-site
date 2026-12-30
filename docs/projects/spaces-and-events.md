@@ -2,7 +2,7 @@
 
 **A space is somewhere people go. An event is something they take part in.**
 
-Open an idea to see the brief. Change anything you like: the best projects start with a real person, not with this list.
+Open an idea to see the brief. Change anything you like: the best projects start with a real person, not with this list. To plan and promote an event, see [Events and merchandise](events-and-merchandise.md).
 
 ??? example "Calm corner"
     **Brief:** Design a small space where a person can settle down when things feel too much.
