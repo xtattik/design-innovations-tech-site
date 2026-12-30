@@ -16,6 +16,8 @@
 [Print the Project 1 folio (PDF)](../files/project-1-folio.pdf){ .md-button .md-button--primary }
 [Print the folio for any other project (PDF)](../files/any-project-folio.pdf){ .md-button }
 
+Want more help with the thinking? The [Creative Cycle project portfolio](thinking-guide.md#record-your-thinking) takes you through a project with questions and space to answer them.
+
 You can use the printed folio, a slide deck or a document. The sections are the same in each one.
 
 ## What goes in it

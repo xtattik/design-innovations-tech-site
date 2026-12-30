@@ -4,6 +4,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -70,7 +71,7 @@ def test_student_pages_talk_about_learning_not_marks():
     # Students see strengths and next steps, not marks. "Mark the line" and "trade marks" are fine.
     bad = re.compile(r"(your|my|better|lose|losing|more|full|extra|good|for|get|gets) marks\b|\bmarker\b|\bmarked with\b|how it's marked|"
                      r'marks? (yourself|themselves)|\b(your|final|better|good) grades?\b|not a mark\b', re.I)
-    for p in [*DOCS.rglob('*.md'), *(ROOT / 'tools' / 'folio').glob('*.md')]:
+    for p in [*DOCS.rglob('*.md'), *(ROOT / 'tools' / 'folio').glob('*.md'), *(ROOT / 'tools' / 'portfolio').glob('*.yaml')]:
         assert not bad.search(read(p)), (p.name, bad.search(read(p)))
 
 
@@ -84,3 +85,21 @@ def test_teacher_links():
     for p in [*(ROOT / 'teacher').glob('*.md'), ROOT / 'README.md']:
         for link in re.findall(r'\]\((?!https?:|#)([^)#]+)', read(p)):
             assert (p.parent / link).exists(), (p.name, link)
+
+
+def test_portfolio_files_are_up_to_date():
+    # Every question has to be in every Word document and slide deck. If this fails, run: python tools/build_portfolio.py
+    docx, pptx = pytest.importorskip('docx'), pytest.importorskip('pptx')
+    data = yaml.safe_load(read(ROOT / 'tools' / 'portfolio' / 'creative-cycle.yaml'))
+    parts = [p for s in data['sections'] for p in s['parts']]
+    folder = DOCS / 'files' / 'portfolio'
+    for version in ('full', 'short'):
+        assert (folder / f'creative-cycle-{version}.pdf').stat().st_size > 50_000
+        word = docx.Document(folder / f'creative-cycle-{version}.docx')
+        deck = pptx.Presentation(folder / f'creative-cycle-{version}.pptx')
+        texts = {'Word': [p.text for p in word.paragraphs],
+                 'slides': [p.text for s in deck.slides for shape in s.shapes if shape.has_text_frame for p in shape.text_frame.paragraphs]}
+        for kind, found in texts.items():
+            for part in [*parts, data['reflection']]:
+                assert set(part['think']) <= set(found), (kind, version, part['name'])
+                assert (set(part['why']) <= set(found)) == (version == 'full'), (kind, version, part['name'])

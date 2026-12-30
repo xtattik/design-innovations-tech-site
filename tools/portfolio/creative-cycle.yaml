@@ -1,0 +1,487 @@
+# The Creative Cycle project portfolio. One source for the printable PDFs, the Word documents and the slide decks.
+# After a change here, run: python tools/build_portfolio.py
+#
+# why      explains the idea        only in the full versions
+# example  Tom's homework board     only in the full versions
+# think    questions                in every version
+# do       spaces to answer in, in order:
+#   lines: label    writing space (n = fewest ruled lines, grow = fill the rest of the page)
+#   draw: label     blank space for sketches, photos and diagrams (mm = smallest height, grow)
+#   draws: [a, b]   blank spaces side by side
+#   finish: [..]    sentences to finish (n = ruled lines each)
+#   table: [heads]  a table (widths in per cent, rows, mm = row height, fill = first column already filled in)
+#   page: new      start a new printed page here (spaces that don't fit move to a new page by themselves)
+#   ask: heading    more questions, with their own think list
+#   guide: [heads]  a finished table to read
+
+title: Creative Cycle project portfolio
+short: Creative Cycle
+
+howto:
+  - This portfolio is a guide to creative thinking. It isn't a test, and it isn't a form that you have to fill in from top to bottom.
+  - Use whatever shows your thinking best. Write, sketch, stick in photos, draw diagrams, add samples, or note where to find a video or a recording.
+  - Go back to earlier pages whenever your thinking changes. Cross things out and add to them. Changes are good evidence of thinking.
+  - You don't need to write an answer to every question. Answer the ones that matter to your project, and give those plenty of detail.
+  - Your teacher will tell you what your project has to include. If you run out of space, add more pages.
+credit: The four parts, and many of the questions, are adapted from Using Creativity (sites.google.com/mamre.nsw.edu.au/using-creativity), a website made by a teacher.
+example_note: The examples follow one student, Tom. His younger sister keeps crushing her homework sheets in her bag.
+
+cycle:
+  why:
+    - Creative work goes around in a cycle. When you critique your solution, you might find that it needs a little more work, a different approach, or a new look at the problem. Then you go back to the part of the cycle that can help.
+    - You can move between the four parts at any time. Going back isn't failing. It's how ideas get better.
+
+sections:
+  - name: Consider
+    colour: '1F5F8B'
+    question: What is the problem, and why is it a problem?
+    sum: Context + Values = The problem + Criteria
+    summary: Understand the situation, what matters, what the problem is and what good would look like.
+    why:
+      - Considering means giving yourself time to think, instead of going with your first reaction. We slow down, so that we can make the best decision possible.
+      - Look closely at two things, the way things are now and the way you'd like them to be. Comparing them shows you what needs to change, and what a solution has to do.
+    parts:
+      - name: 'Context: the way things are'
+        why:
+          - The context is everything about the time and place where a solution is needed. It explains why something needs to change.
+          - It includes the challenges and limits that people face. It also includes what might happen next, what's possible and what isn't.
+        think:
+          - What is happening? Where, when and for whom?
+          - What opportunities or possibilities does this situation offer?
+          - What limits do you have to work within? Think about time, money, tools, rules, space and skills.
+          - What have you already learned that could help here?
+        example: Tom's sister packs her bag in the dark, in a hurry, before an early bus. The sheets go in loose, under her lunch box. Tom can use a laser cutter at school, but only for two lessons.
+        do:
+          - draw: Show the situation. Sketch it, map it or stick in photos, and add notes.
+            mm: 80
+            grow: true
+          - page: new
+          - lines: Possibilities and opportunities
+            n: 7
+            grow: true
+          - lines: Limits and boundaries
+            n: 7
+            grow: true
+          - lines: Things I've already learned that could help
+            n: 5
+            grow: true
+      - name: 'Values: the way I want things to be'
+        why:
+          - Values are the things that are important to us, or that have meaning for us. We could survive without them, but they're what make life enjoyable and worthwhile.
+          - Doing the job isn't enough. If we forget about what matters to people, we end up with solutions that work but that nobody loves. So look for the solution that suits the most values.
+          - Everyone's values are different, because we've all had different experiences. When you say that something is "good", or that it "should" or "ought to" be a certain way, you're talking about your values.
+        think:
+          - What do you care about? What shapes your decisions and actions?
+          - What matters most to the people who will use your work, or be affected by it?
+          - How could your decisions show those values?
+        example: Tom cares about being a brother who helps without being bossy. His sister cares about looking grown-up. She'd hate anything with cartoons on it, even if it kept her sheets flat.
+        do:
+          - draw: What matters? Make a mind map of your values and the values of the people you're designing for.
+            mm: 95
+            grow: true
+          - lines: The values that matter most here, and why
+            n: 6
+            grow: true
+          - page: new
+          - ask: 'Now think about this project:'
+            think:
+              - How does it connect to your everyday life?
+              - Why does it matter? How do you feel about it?
+              - Why are you doing it, and what do you want from the experience?
+              - How much effort are you ready to put in?
+          - lines: What this project means to me
+            n: 8
+            grow: true
+          - lines: How I want to work, and what I want to get out of it
+            n: 6
+            grow: true
+      - name: 'The problem: what needs to change?'
+        why:
+          - A problem is a gap between what we want and what's really happening. You can imagine how things should be, but they aren't like that yet.
+          - To close the gap, we need to understand why it's there and why it matters. Other people might see the problem differently from you, so ask them.
+          - A question that starts with "How" is a good way to describe a problem, because it doesn't choose the answer for you.
+        think:
+          - What is the difference between the way things are and the way you want them to be?
+          - What change do you hope to make?
+          - Why is this change needed? What did you learn from the context and the values that makes it worthwhile?
+          - Would somebody else describe this problem differently?
+        example: '"How can I keep my sister''s sheets flat, so that she can hand them in without a fuss?" Tom didn''t write "How can I make a folder?", because a folder is already an answer.'
+        do:
+          - draws: [The way things are now, The way I want them to be]
+            mm: 85
+            grow: true
+          - lines: 'My "How" question: How can I … so that …?'
+            n: 3
+          - lines: Why this problem matters
+            n: 6
+            grow: true
+      - name: 'Criteria: what does good look like?'
+        why:
+          - Criteria describe what "good" means in this situation. Without them, you can't tell how good your solution is, or which idea is the best fit.
+          - A problem and its solution belong together, like a lock and its key. When you can describe the problem clearly, you can start to see what the solution has to do, even if you don't know how to do it yet.
+          - Choose your criteria before you choose an idea. Otherwise it's easy to pick the idea that you like and find reasons for it later.
+        think:
+          - What did you decide was important for the solution?
+          - What do you need? What do you want?
+          - If the solution works, what will it do?
+          - What exactly will you check, or compare the solution against?
+        example: '"Holds ten sheets flat" is a need, and Tom can check it with ten sheets. "Looks grown-up" is a want, and he can check it by asking his sister and two of her friends.'
+        do:
+          - table: [My criterion, 'Need or want?', 'Why does it matter?', 'How will I know it worked?']
+            widths: [30, 14, 28, 28]
+            rows: 7
+            mm: 24
+            grow: true
+
+  - name: Combine
+    colour: '2D6A4F'
+    question: Could this work? Do I have what I need?
+    sum: Content + Resources + Research + Experiment
+    summary: Connect what you know, what you have, what you find out and what you try.
+    why:
+      - Nobody makes an idea from nothing. Whenever we solve a problem, we put things together. We use things we know, things we can do, tools, materials, places and people.
+      - Understanding is seeing how those things connect. Creativity is choosing which ones to put together, and judging whether that mix could solve the problem.
+      - So if you have no ideas yet, you don't need more talent. You need more things to combine.
+    parts:
+      - name: 'Content: what do I know?'
+        why:
+          - Content is everything you've learned from your experiences. The things you know about are called concepts. The things you know how to do are called skills.
+          - It's like a backpack. You've been filling it all your life, and you carry it everywhere. When you meet a problem, you open it up and take out whatever might help.
+          - Look for connections. An idea from sport, cooking, music or a game can solve a design problem.
+        think:
+          - What have you learned in this project so far?
+          - What did you already know, from school or from outside it?
+          - Is each one a skill (something you can do) or a concept (something you know about)?
+          - How could it help you?
+        example: Tom knows that a curved slice of pizza doesn't droop. That's a concept. It might help him make a thin board that stays stiff.
+        do:
+          - table: ['Something I know, or can do', 'Skill or concept?', 'How might it help?']
+            widths: [40, 18, 42]
+            rows: 8
+            mm: 19
+            grow: true
+      - name: 'Resources: what do I have?'
+        why:
+          - A resource is anything that you can use. It could be a material, a tool, an app, a place, a method or somebody's advice.
+          - Being resourceful means finding a way with what you've got. Limits can help, because they push you to use things in new ways.
+        think:
+          - What materials, tools and equipment can you use?
+          - What apps, machines and methods do you know?
+          - Who could give you advice, feedback or help?
+          - What would you like to use, but can't get?
+        example: Tom has thin plywood, some elastic and two lessons on the laser cutter. His aunt sews, so he can ask her how to attach the elastic.
+        do:
+          - table: [Type, What I have, What I could use it for]
+            widths: [24, 38, 38]
+            fill: [Materials, Tools and equipment, 'Apps, machines and methods', People who can help]
+            rows: 4
+            mm: 32
+            grow: true
+          - lines: The resources I chose, why I chose them, and anything I couldn't get
+            n: 6
+      - name: 'Research: what else do I need to know?'
+        why:
+          - Sometimes you open your backpack and something is missing. Research is finding it on purpose.
+          - Searching online is one way. You can also ask people, watch what they do, measure things, take something apart or run a test. If you're doing it to find something out, it's research.
+        think:
+          - What questions do you still have?
+          - What did you ask, look up, read, watch or measure?
+          - What did you find out?
+          - Which parts helped you to understand the problem, or find a solution?
+        example: 'Tom asked, "How big can it be?" He measured his sister''s bag and an A4 sheet. He found that the board can be 32 cm long, but no longer.'
+        do:
+          - table: [My question, How I found out, What I found, What it means for my project]
+            widths: [24, 22, 27, 27]
+            rows: 5
+            mm: 30
+            grow: true
+          - lines: 'Where my information came from: websites, books, people and videos'
+            n: 3
+      - name: 'Experiment: what could I try?'
+        why:
+          - You're experimenting whenever you try something to see what will happen. Every idea is an experiment until you see the result.
+          - Try one thing at a time, and think about why it happened as well as what happened. That's how you learn something that you can use.
+          - When you know what you want to do next, you're starting to have a plan.
+        think:
+          - What did you try, and why?
+          - What happened? Why did it happen?
+          - Was it what you expected?
+          - What did you learn? What should you do next?
+        example: Tom bent a cereal box around ten sheets. They stayed flat, but one corner poked out and got crushed. So the board has to be bigger than the paper.
+        do:
+          - draw: 'Quick ideas: sketch as many as you can, even the strange ones'
+            mm: 100
+            grow: true
+          - page: new
+          - draw: 'Experiment 1: sketch or photo of what I tried'
+            mm: 75
+            grow: true
+          - finish: [I tried this because, What happened and why, 'What I learned, and what I''ll do next']
+            n: 3
+          - page: new
+          - draw: 'Experiment 2: sketch or photo of what I tried'
+            mm: 75
+            grow: true
+          - finish: [I tried this because, What happened and why, 'What I learned, and what I''ll do next']
+            n: 3
+          - page: new
+          - ask: 'Before you start to craft:'
+            think:
+              - Which idea looks the most promising? Why?
+              - How does it match your criteria?
+              - What are you still not sure about?
+          - lines: The idea I'm going ahead with for now, and why
+            n: 9
+            grow: true
+          - lines: What I'm still not sure about
+            n: 6
+            grow: true
+
+  - name: Craft
+    colour: 'A8480F'
+    question: How will I make the solution happen?
+    sum: Plan + Produce + Perform + Play
+    summary: Plan and carry out your solution, by making, performing and playing.
+    why:
+      - To craft something is to make it with skill, care and attention to detail. Crafting is about the actions that bring your idea into the world.
+      - Sometimes you know the goal and can plan each step, like assembling a kit. At other times you experiment, and let the process show you where to go.
+      - Plan, produce, perform and play aren't four equal tasks. Use the ones that your project needs, in any order.
+    parts:
+      - name: 'Plan: what have I decided, and how will I do it?'
+        why:
+          - Once you've decided what to do, you have the start of a plan. Some plans are quick and simple. Others need a lot of detail.
+          - A plan needs at least two things, the reason for your choice and a rough idea of the steps. The more detail you add, the better your chance of getting the result you want.
+          - Drawings, lists, storyboards and flow charts all help, because you can see your plan and spot what's missing.
+        think:
+          - What have you decided to do?
+          - Why did you choose this solution?
+          - How does it connect to your criteria, your research and your experiments?
+          - What will you do first?
+        example: Tom will make a card model first, then one laser-cut board. He's starting with card because plywood costs more, and he only has two lessons on the machine.
+        do:
+          - lines: What I've decided to do
+            n: 7
+            grow: true
+          - lines: Why I chose it, and how it meets my criteria
+            n: 8
+            grow: true
+          - page: new
+          - draw: 'My plan: drawings with sizes, diagrams, storyboards or flow charts'
+            mm: 200
+            grow: true
+          - page: new
+          - table: [Step, What I'll do, What I need, 'By when?']
+            widths: [10, 44, 30, 16]
+            fill: ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+            rows: 9
+            mm: 22
+            grow: true
+      - name: 'Produce: what am I making, and how?'
+        why:
+          - To produce something is to bring it into existence. It could be an object, a report, an app, a model or a new way of doing things.
+          - Work with purpose. The aim is to make something that works well and meets your criteria, and that takes more than just getting it finished.
+          - Record how you worked, as well as the finished result. You don't need to write down every small step. Choose the ones where you decided something, solved a problem or changed your mind.
+        think:
+          - What are the important steps? How did you do each one?
+          - What went wrong or was difficult? What did you do about it?
+          - What did you change from your plan, and why?
+        example: Tom's first board was too stiff to curve. He cut a row of thin slots so that it could bend, and took a photo of both versions.
+        do:
+          - draws: ['Step: photo or sketch', 'Step: photo or sketch']
+            mm: 75
+            grow: true
+          - lines: What I did, how I did it and what I decided
+            n: 7
+            grow: true
+          - page: new
+          - draws: ['Step: photo or sketch', 'Step: photo or sketch']
+            mm: 75
+            grow: true
+          - lines: What I did, how I did it and what I decided
+            n: 7
+            grow: true
+          - page: new
+          - lines: Problems I had, and how I solved them
+            n: 9
+            grow: true
+          - lines: What I changed from my plan, and why
+            n: 9
+            grow: true
+      - name: 'Perform: is my action the solution?'
+        why:
+          - Sometimes the solution is something you do. It could be a speech, a dance, a lesson, an event or a service. There might be no object at all.
+          - A performance works when it has the effect that you wanted on people. Skill, style and feeling all matter.
+          - If your solution is an object, this part might be short. You could use it for a pitch or a demonstration, or skip it.
+        think:
+          - What are the important parts of the performance? How did you do each one?
+          - What effect did you want to have on people?
+          - What happened?
+        example: Tom showed his sister how to load the board with one hand. He wanted her to feel that it was easy, so he let her try it before he explained anything.
+        do:
+          - draw: 'Show it: photos, a script, a floor plan or a sequence of sketches'
+            mm: 82
+            grow: true
+          - lines: What I did, and the effect that I wanted
+            n: 6
+            grow: true
+          - lines: What happened, and how people reacted
+            n: 6
+            grow: true
+      - name: 'Play: how can I move freely within limits?'
+        why:
+          - When you play, you explore without needing to know what will happen. You improvise, try odd combinations and find out what's possible.
+          - An experiment answers a question. Play helps you to find questions that you hadn't thought of.
+          - Play still has limits, such as time, materials and safety. Play with ideas, card, clay, code and settings on a screen. Machines and sharp tools always need a plan, and your teacher's approval.
+        think:
+          - What did you play with? What moves did you make?
+          - What freedom did you have? What limits shaped your choices?
+          - What did you discover? Did anything surprise you, or suggest a new direction?
+        example: Tom spent ten minutes bending scraps of card. He wasn't trying to make a board, but he found a curve that sprang back by itself.
+        do:
+          - draw: 'What I tried: sketches, photos and samples, with notes'
+            mm: 110
+            grow: true
+          - lines: What I discovered, and where it might lead
+            n: 8
+            grow: true
+
+  - name: Critique
+    colour: '6A3D8F'
+    question: How well has the solution worked?
+    sum: Solution + Questions + Qualities + Completion
+    summary: Judge how well the solution worked, decide what's left to do and choose your next step.
+    why:
+      - You've probably been testing and improving things all the way through. When you think you've finished, look at the solution as a whole.
+      - To critique something is to judge it carefully. Look at what's good about it and what isn't, and compare it with the criteria that you chose at the start.
+      - Critique isn't about being negative, and it isn't about you. You're looking for evidence of what works, so that you know what to do next.
+    parts:
+      - name: 'The solution: is there still a problem?'
+        why:
+          - A solution changes a situation that wasn't how we wanted it to be. There are usually several possible solutions. The best one makes the most of the changes that matter to people.
+          - Now that yours exists, check it honestly. Does it fix the problem? Is it practical? Does it fit your values?
+        think:
+          - Does it fix the problem that you described in Consider?
+          - Is it practical? Does it work well?
+          - Does it fit your values, and the values of the people it's for?
+        example: Tom's board fixes the problem by keeping ten sheets flat. It's practical because it takes one hand. It respects his sister's values because she packs it herself.
+        do:
+          - draw: 'My solution: a photo, a sketch or a description'
+            mm: 95
+            grow: true
+          - finish: [It fixes the problem by, 'It''s practical, and works well, because', It fits our values by]
+            n: 3
+      - name: 'Questions: how good is it?'
+        why:
+          - To evaluate something is to work out its value. You compare what you have with what you decided you wanted.
+          - That's why you wrote criteria. Go back to them now, and use evidence. A test result, a photo or a comment from a user is stronger than "I think it's good".
+        think:
+          - Which of your criteria does the solution meet?
+          - What does it do that you didn't want?
+          - Which of your values does it satisfy?
+          - What isn't done yet? Is each missing thing a need or a want?
+          - What new questions do you have?
+        example: '"Holds ten sheets flat: yes. I carried it in a full bag for three days, and no sheet was creased." Tom also found something that he didn''t want. The elastic catches on her pencil case.'
+        do:
+          - table: ['My criterion (from Consider)', 'Yes, partly or no?', My evidence]
+            widths: [36, 17, 47]
+            rows: 7
+            mm: 18
+            grow: true
+          - lines: Effects I didn't expect, and new questions I have
+            n: 5
+      - name: 'Qualities: how is it good?'
+        why:
+          - Qualities are the strengths and weaknesses of your solution. Your criteria tell you what it does. The qualities tell you how it does it.
+          - Be exact. "The handle is good" doesn't tell anyone much. "The rounded edge stops it digging into your hand" shows which part works, and why.
+        think:
+          - What does your solution do well? What could it do better?
+          - How does it do that? Which exact part makes it happen?
+          - What are its best and weakest features?
+        example: 'Best part: the row of slots, because it lets a stiff board bend without breaking. Weakest part: the bare plywood edge, because it looks like a school project.'
+        do:
+          - draw: 'The best parts: photos or sketches, with arrows and notes'
+            mm: 55
+            grow: true
+          - lines: Why these are the best parts
+            n: 4
+          - draw: 'The weakest parts: photos or sketches, with arrows and notes'
+            mm: 55
+            grow: true
+          - lines: Why these parts let it down
+            n: 4
+      - name: 'Completion: are we there yet?'
+        why:
+          - The last step is to work out whether you've finished. Have you done what you planned? Is the situation now the way you wanted it to be?
+          - A solution can get the job done and still not be as good as it could be. Look for what it does, and for how well it does it.
+          - If something is missing, that's useful to know. It tells you where to go next.
+        think:
+          - Is there anything else?
+          - Does the solution do what you need it to do? Does it also do what you want it to do?
+          - Is it as good as it could be, with the time and resources that you have?
+        example: All of Tom's needs are met. One want is missing, because it doesn't look grown-up yet.
+        do:
+          - lines: Needs that I've met
+            n: 5
+            grow: true
+          - lines: Wants that I've met
+            n: 5
+            grow: true
+          - lines: What's still missing
+            n: 4
+            grow: true
+          - lines: 'My problem is solved, or not solved yet, because'
+            n: 5
+            grow: true
+      - name: 'Reconsider: what needs to change now?'
+        why:
+          - To reconsider is to look again at the situation, now that you've tried something. Your solution may have changed things without fixing everything.
+          - Sometimes a small fix is enough. Sometimes you need another idea, or you realise that the problem isn't what you thought. Go back to the part of the cycle that can help. You don't have to start again.
+        think:
+          - What have you discovered? What needs to change?
+          - Where will you go back to, and why?
+          - What will you do next?
+          - What do you understand now that you didn't before?
+        example: Tom moved the elastic to the other edge, because it only took five minutes. That was a trip back to Craft. He explained the look of the edge in his evaluation.
+        do:
+          - guide: [What I've discovered, Go back to, What I could do next]
+            rows:
+              - ['The idea is good, but it needs to be made or done better', Craft, 'Improve the plan, the product, the performance or the process']
+              - ['The idea isn''t working, or I want to try others', Combine, 'Research, find new resources or experiment']
+              - ['It solves the wrong problem, or my priorities have changed', Consider, 'Look again at the context, values, problem or criteria']
+              - [The problem is solved well enough, 'Nowhere. It''s complete', Explain how the evidence shows that I can stop]
+          - lines: What I've discovered, and what needs to change
+            n: 5
+            grow: true
+          - lines: 'Where I''m going back to, and why: Consider, Combine, Craft or complete'
+            n: 4
+            grow: true
+          - lines: What I'll do next
+            n: 4
+            grow: true
+          - lines: What I understand now that I didn't before
+            n: 4
+            grow: true
+
+reflection:
+  name: Looking back
+  colour: '444444'
+  why:
+    - Take a few minutes to think about how you worked, as well as what you made. This is what you'll take with you into your next project.
+  think:
+    - Which part of the cycle changed your thinking the most?
+    - Which decisions can you explain with evidence?
+    - Where did you go back to an earlier part? What got better because you did?
+    - What will you do differently in your next project?
+  do:
+    - lines: What changed my thinking the most
+      n: 4
+      grow: true
+    - lines: 'A decision I can explain with evidence'
+      n: 4
+      grow: true
+    - lines: Where I went back, and what got better
+      n: 4
+      grow: true
+    - lines: What I'll do differently next time
+      n: 4
+      grow: true

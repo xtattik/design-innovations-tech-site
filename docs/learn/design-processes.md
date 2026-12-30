@@ -22,7 +22,7 @@ There are many design processes. They use different names, but the same thinking
 | --- | --- | --- | --- | --- |
 | Understand the people | 1. Brief approved | Consider | Empathise | Discover |
 | Decide what the real problem is | 1. Brief approved | Consider | Define | Define |
-| Get ideas, and choose | 2. Idea chosen | Collect, combine | Ideate | Develop |
+| Get ideas, and choose | 2. Idea chosen | Combine | Ideate | Develop |
 | Make and try | 3 and 4. Safe to make, prototype tested | Craft | Prototype, test | Develop |
 | Finish and judge | 5 and 6. Finished, evaluated | Critique | | Deliver |
 

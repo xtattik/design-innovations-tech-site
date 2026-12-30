@@ -4,7 +4,7 @@
 
 ![Six numbered checkpoints on a path: brief approved, idea chosen, safe to make, prototype tested, finished, evaluated. An arrow loops back from prototype tested to idea chosen.](../images/start/checkpoints.svg)
 
-Not sure how to get to the next one? The [thinking guide](thinking-guide.md) has questions for each stage.
+Not sure how to get to the next one? The [thinking guide](thinking-guide.md) has questions for each part of a project.
 
 Most projects loop back at least once. If your test shows a problem, you go back and change the design. That's the process working, not a mistake.
 

@@ -67,10 +67,15 @@ def render(text):
     return re.sub(r'<div class="rows" data-row="(\d+)"></div>(<colgroup>.*?</colgroup>)\s*<table>', r'<table style="--row:\1mm">\2', body)
 
 
-def main(name):
+def find_browser():
     browser = os.environ.get('CHROME') or next((p for p in PLACES if Path(p).exists()), None) or shutil.which('chromium') or shutil.which('google-chrome')
     if not browser:
         sys.exit('No browser found. Set CHROME to the path of Chrome or Edge.')
+    return browser
+
+
+def main(name):
+    browser = find_browser()
     body = render((ROOT / 'tools' / 'folio' / f'{name}.md').read_text(encoding='utf-8'))
     pdf = ROOT / 'docs' / 'files' / f'{name}-folio.pdf'
     pdf.parent.mkdir(parents=True, exist_ok=True)
