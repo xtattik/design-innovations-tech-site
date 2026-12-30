@@ -96,7 +96,7 @@ Open an idea to see the brief. Change anything you like: the best projects start
     **Brief:** Design a set of graphics for a real group, such as a logo, a poster and one printed item, so that people know who it is.
 
     - **Who it could be for:** a sports team, a school club, a small local business
-    - **What you'll learn:** Inkscape or Penpot, type, colour, designing as a set, printing
+    - **What you'll learn:** Illustrator, Inkscape or Penpot, type, colour, designing as a set, printing
     - **Good size for:** Project 1 or a term
     - **Harder version:** write a one-page guide so that others can use it correctly, and test it with people who have low vision
 

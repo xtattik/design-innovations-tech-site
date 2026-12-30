@@ -83,9 +83,9 @@ You also need [Inclusive design](../learn/inclusive-design.md) if your system is
 !!! warning "Join it early"
     Most teams leave it until the last week to put the parts together, and then nothing fits. Join them in the middle of the project, even if they're ugly.
 
-## How it's marked
+## Show what you've learned
 
-The team hands in one system. Each person hands in their own evaluation, and marks themselves on these [rubrics](../resources/rubrics.md):
+The team hands in one system. Each person hands in their own evaluation, and uses these [rubrics](../resources/rubrics.md) to find what they do well now and what to work on next:
 
 - Technical and practical skills
 - Communication

@@ -21,10 +21,10 @@
 
 | By the start of week | Students do this at home |
 | --- | --- |
-| 2 | OnGuard: general workshop safety. Install Inkscape |
+| 2 | OnGuard: general workshop safety. Set up Illustrator or Inkscape |
 | 3 | OnGuard: hand tools and knives |
 | 5 | Install or open a 3D modelling program |
-| 7 | OnGuard: laser cutter and 3D printer. Install the slicer |
+| 7 | OnGuard: laser cutter and 3D printer. Install OrcaSlicer |
 
 Check the installs with a show of hands the lesson before. Some students need a parent to approve them.
 
@@ -45,6 +45,8 @@ After Checkpoint 4, they can take the "Harder version" of their idea, become a s
 - Ask for three ideas, then three more tomorrow.
 - Work through one checkpoint at a time. Fold the rest of the folio away.
 
-## Evidence for marking
+## Evidence for the rubrics
 
-The folio and the finished product give evidence for these rubrics: End users; Developing and evaluating solutions; Communication; Risk management and safe work; Tools, equipment and processes; Designers and design practice. Leave the rest for later projects. A tick on a rubric isn't a mark, so agree on how you'll turn levels into grades before Project 1 starts.
+The folio and the finished product give evidence for these rubrics: End users; Developing and evaluating solutions; Communication; Risk management and safe work; Tools, equipment and processes; Designers and design practice. Leave the rest for later projects.
+
+**Keep marks out of the conversation.** Students see what they've done well and their next step, not a score or how they compare with the class. The student pages never mention marks. If your school needs grades for reports, agree on how you'll work them out before Project 1 starts, and keep that between teachers unless you have to share it.

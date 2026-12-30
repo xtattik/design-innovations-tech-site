@@ -9,7 +9,7 @@
 
 ## Software
 
-[Your laptop and software](../start/your-laptop.md) lists what to install, what runs in a browser, and what to do if a download is blocked. Everything on it is free, and most of it is open source.
+[Your laptop and software](../start/your-laptop.md) lists what to install, what runs in a browser, and what to do if a download is blocked. It covers the industry-standard programs and the free ones, most of which are open source.
 
 ## Ideas and how-to
 

@@ -41,7 +41,7 @@ def main(rubrics, generator):
     out = ['# Rubrics', '',
            'These rubrics describe what you can do across all of your design projects, not in one task.', '',
            'Open a rubric and read the levels from left to right, starting at Emerging. The level where most of the statements '
-           'are true for you is where you are now, and the next level is your next step. A tick on a rubric is not a mark.', '',
+           'are true for you is where you are now, and the next level is your next step. Compare it with your own earlier work, not with anyone else\'s.', '',
            f'[All rubrics to print (PDF)](../files/rubrics/{pdf}){{ .md-button }}', '']
     for name, ids in GROUPS.items():
         out += [f'## {name}', '', site.render_sheets_markdown([sheets[i] for i in ids], course.ladder).rstrip('\n'), '']

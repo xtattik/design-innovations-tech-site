@@ -36,8 +36,10 @@ Everybody gets stuck. When it happens:
 !!! tip "Picture it: a kitchen, not an assembly line"
     In a busy restaurant kitchen, people do different jobs at the same time, and they share the stove. They plan ahead, clean as they go and call out when they need help. Our workshop runs the same way.
 
-## How your work is judged
+## How you'll see yourself improve
 
-Your work is marked with the same [rubrics](../resources/rubrics.md) in every project, so you can see yourself improve. There are no surprises: read the rubric before you start, not after you finish.
+You'll use the same [rubrics](../resources/rubrics.md) in every project. They show what you can do well now, and what your next step is. Read them before you start, not only when you finish.
 
-A project that fails can still show excellent design work. What counts is what you tried, what you found out and what you changed.
+Compare your work with your own last project, not with anyone else's. Everyone starts from a different place.
+
+A project that fails can still show excellent design thinking. What matters is what you tried, what you found out and what you changed.

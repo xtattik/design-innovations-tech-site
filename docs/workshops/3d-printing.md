@@ -2,7 +2,7 @@
 
 **A 3D printer builds a part from thin layers of melted plastic, from the bottom up. Good prints come from good choices before you press start.**
 
-**Practice piece:** a clip that fits a real part, improved once. **Time:** three lessons, plus printing time. **You need:** a 3D model (see [3D modelling](3d-modelling.md)), a slicer program, and a 3D printer.
+**Practice piece:** a clip that fits a real part, improved once. **Time:** three lessons, plus printing time. **You need:** a 3D model (see [3D modelling](3d-modelling.md)), a slicer program (we use [OrcaSlicer](../start/your-laptop.md)), and a 3D printer.
 
 !!! warning "Printer rules"
     - The nozzle is hot enough to burn you badly, often over 200 °C. The bed is hot too.
@@ -12,14 +12,32 @@
 
 ## From model to part
 
-1. **Export** your model as an STL or 3MF file.
-2. Open it in the **slicer**, which cuts it into layers and plans the path.
-3. Choose which way up it goes.
-4. Set the layer height, infill and supports.
-5. Check the **preview**, the time and the plastic used.
-6. Print it, and watch the first layer.
+A **slicer** is a program that cuts your model into layers and plans the path for the nozzle. We use **OrcaSlicer**, because it already has settings for our printers.
 
-## Four choices that matter
+1. **Export** your model from your 3D modelling program as an **STL** or **3MF** file.
+2. Open OrcaSlicer. Choose your **printer** and the **plastic** (filament) that's loaded in it.
+3. **Import** your file, or drag it onto the plate.
+4. Turn the part the right way up (see [Which way up?](#which-way-up)).
+5. If it has overhangs, tick **Enable support**, then choose a **type**. See [Supports](#supports).
+6. Click **Slice plate**. Read any warnings, fix the problem, then slice again.
+7. Check the **preview**, the time and the plastic used. Drag the slider to see each layer.
+8. If there are no errors, **export the G-code**. This is the file of instructions that the printer follows.
+9. Print it, and watch the first layer.
+
+The ready-made settings suit most parts, so you don't need to change much.
+
+!!! tip "Using a different slicer?"
+    [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/) is a free alternative. The steps are the same, but some buttons have other names. Some printers need their own slicer, so check with your teacher before you use a new machine.
+
+??? question "What if there's a warning?"
+    | Problem | Try this |
+    | --- | --- |
+    | Part of the model is floating or has nothing under it | Turn the part over, or turn on supports |
+    | The model is off the plate, or too big for it | Move it, turn it or make it smaller |
+    | The model has errors, such as holes in its surface | Fix it in your 3D modelling program, then export it again |
+    | The first layer barely touches the plate | Turn a flat side down, or add a **brim** (a thin border that helps it stick) |
+
+## Choices that matter
 
 ### Which way up?
 
@@ -29,7 +47,18 @@ Prints are strong along the layers and weak between them, like a stack of paper 
 
 ### Overhangs
 
-Each layer needs something under it. Most printers can manage a slope of about **45°** or steeper. Flatter than that, and the plastic droops. You can add **supports**, but they waste plastic and leave a rough surface. It's better to turn the part over, or change the shape.
+Each layer needs something under it. Most printers can manage a slope of about **45°** or steeper. Flatter than that, and the plastic droops. It's best to turn the part over, or change the shape. If you can't, add supports.
+
+### Supports
+
+Supports are thin towers that hold up an overhang while it prints. You snap them off afterwards. They use extra plastic and leave a rough surface, so only use them when you need them.
+
+| Type in OrcaSlicer | What it does | Good for |
+| --- | --- | --- |
+| **Normal (auto)** | Builds straight up under the overhang | Wide, flat overhangs |
+| **Tree (auto)** | Grows branches from a trunk, and often uses less plastic | Curved or detailed shapes |
+
+**Auto** means that the slicer decides where supports go. Slice it both ways, and compare the time and the plastic.
 
 ### Infill
 
