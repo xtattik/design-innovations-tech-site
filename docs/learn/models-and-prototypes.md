@@ -31,6 +31,17 @@
 !!! tip "Picture it: building a sandcastle before a house"
     You wouldn't pour concrete to find out if a room is big enough. You'd mark it out with chalk first. Card is your chalk.
 
+### Scale models
+
+Some things are too big to build, such as a room or a market stall. So make a **scale model**, where everything is smaller by the same amount.
+
+At **1:20**, every 20 mm in real life is 1 mm on the model. Divide each real size by 20:
+
+- a wall that's 2400 mm high becomes **120 mm**
+- a person who's 1700 mm tall becomes **85 mm**.
+
+Always add a person. Without one, nobody can tell if it's a doghouse or a stadium. A scale model shows you space and movement. It can't show you strength, because a small model is always stronger for its size than the real thing.
+
 ## Start with a question
 
 Before you build, finish this sentence: "**I'm making this to find out if…**"
@@ -72,6 +83,19 @@ Change only one or two things at a time. If you change five, you won't know whic
 
     **Actually:** It's cheaper to break a prototype than a finished product. If none of your prototypes ever fail, you're probably not testing hard enough.
 
+### Loop on the screen
+
+You can go around the loop on a computer too, before you use any material.
+
+???+ example "Worked example: a case for a room sensor"
+    | Version | What the screen showed | Change |
+    | --- | --- | --- |
+    | 1 | The circuit board fits, but the cable plug hits the wall of the case | Cut a slot for the plug |
+    | 2 | The lid fits, but the slicer says 5 hours and a lot of supports | Turn the lid over and make the corners slope |
+    | 3 | 3 hours, and no supports | Print it |
+
+    That's two mistakes fixed with no plastic wasted. But the screen couldn't show that the lid was too tight to open with cold fingers. Only the real print did. Use the screen for **fit and time**, and real models for **feel and strength**.
+
 ## Record it
 
 For each version, put four things in your folio: a photo, your question, the result and your next change. That's all, and it's some of the best evidence you'll have.
@@ -112,6 +136,7 @@ Not sure what a word such as *analyse* is asking for? See [Writing verbs](../sta
 | Prototype | A test version of a design. |
 | Mock-up | A model that looks real but doesn't work. |
 | Working model | A model that works but doesn't look finished. |
+| Scale model | A model where every size is smaller (or bigger) by the same amount. |
 | Fidelity | How close a model is to the finished product. |
 | Iteration | One trip around the build, test, change loop. |
 | Simulation | A computer model that shows how something would behave. |

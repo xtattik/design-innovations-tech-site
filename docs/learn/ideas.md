@@ -22,6 +22,12 @@
 
 Making ideas and judging ideas use different kinds of thinking. If you judge too early, you stop having ideas. So do them at different times.
 
+Start from a good question. "How can I stop her keys from getting lost?" opens up more ideas than "Design a key hook". [Finding a need](finding-a-need.md) shows you how to write one.
+
+### Mind map
+
+Write the problem in the middle of a page. Draw branches for the big parts, such as *who, where, when* and *why*. Then branch off each of those. Use single words and small pictures. When two words on different branches seem to belong together, join them with a line. That's often where a new idea is hiding.
+
 ### Crazy eights
 
 Fold a sheet of A4 paper into eight boxes. Set a timer for eight minutes. Draw one idea in each box, one minute each. Bad drawings are fine. The last three are often the most interesting, because you've used up the obvious ones.
@@ -43,6 +49,19 @@ Take any idea, or a product that exists, and ask:
 | **P**ut to another use | Who else could use it? | Holding headphones on a desk |
 | **E**liminate | What can I take away? | No screws |
 | **R**everse | What if it was upside down or inside out? | The bag has the hook, not the wall |
+
+### Ask nature
+
+Living things have been solving problems for millions of years. Copying **how** they do it is called **biomimicry**.
+
+| Nature | What a designer noticed | What they made |
+| --- | --- | --- |
+| Burrs stuck to a dog's fur | Tiny hooks catch on loops | Velcro |
+| A kingfisher diving | Its long beak cuts into the water with hardly any splash | The nose of a Japanese bullet train, which is quieter and uses 10 to 15% less energy |
+
+Source: [Science Friday](https://www.sciencefriday.com/articles/biomimicry-in-action/).
+
+Ask: "What in nature **grips, floats, folds, keeps cool** or does whatever my design has to do?" Copy how it works, not only how it looks. A lamp shaped like a leaf is decoration. A roof that sheds water the way a leaf does is biomimicry.
 
 ### Worst idea first
 
@@ -120,6 +139,8 @@ Not sure what a word such as *analyse* is asking for? See [Writing verbs](../sta
 | Term | Meaning |
 | --- | --- |
 | SCAMPER | Seven questions that help you to change an idea into new ones. |
+| Mind map | A drawing with the problem in the middle and ideas on branches. |
+| Biomimicry | Solving a problem by copying how nature does it. |
 | Decision matrix | A table that scores ideas against specifications. |
 | Critique | Specific feedback that helps to improve the work. |
 | Refine | To improve an idea step by step. |

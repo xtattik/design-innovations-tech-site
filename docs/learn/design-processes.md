@@ -81,7 +81,7 @@ Is it more than a choice between ideas? Use the strategies in [When your team di
 | --- | --- | --- |
 | Write together | Shared document or slides | The folio, notes |
 | Get ideas together | Online whiteboard | Sorting ideas, votes |
-| Track jobs | Shared task board or spreadsheet | Who does what, by when |
+| Track jobs | Task board (also called a **Kanban board**) or a spreadsheet | Who does what, by when |
 | Share drawings | Shared folder or online 3D modelling | One latest version |
 
 Choose with three questions: Can everybody open it? Does it show who changed what? Does the school allow it? One simple tool that everybody uses is better than four that nobody checks.
@@ -92,6 +92,8 @@ Choose with three questions: Can everybody open it? Does it show who changed wha
     **Why:** The jobs were in one person's head, not written down.
 
     **The fix:** They made a list with three columns: to do, doing and done. Each person always has one job in "doing". At the start of each lesson, everyone says their job for the day in ten seconds.
+
+    Workplaces use the same two ideas. The list is a **Kanban board**, and the ten-second talk is a **stand-up**. Software teams often work in **sprints** too: one or two weeks to finish something small that they can show to users.
 
 ## Test yourself
 
@@ -131,4 +133,6 @@ Not sure what a word such as *analyse* is asking for? See [Writing verbs](../sta
 | Iterative | Repeating steps, and improving each time. |
 | Collaborative | Working together and sharing decisions. |
 | Interdisciplinary | Using people or ideas from different fields. |
+| Kanban board | A list of jobs in columns, such as to do, doing and done. |
+| Stand-up | A very short meeting where everyone says what they're working on. |
 | Double diamond | A process that goes wide then narrow, first for the problem and then for the answer. |

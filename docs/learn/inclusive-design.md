@@ -26,6 +26,17 @@ A barrier can be permanent, temporary or caused by the situation.
 
 So a design that works for a person with one arm also helps the parent with a baby. Captions were made for people who are deaf or hard of hearing, and now many people use them on the bus.
 
+Here are four more things that designers often forget.
+
+| Think about… | What can get in the way | What can help |
+| --- | --- | --- |
+| **Neurodiversity:** brains work in different ways, such as autism, ADHD and dyslexia | Noise, flashing, long blocks of text, surprises | Quiet spaces, short steps, clear pictures, a choice of settings |
+| **Ageing** | Small print, stiff lids, steps | Big type, strong contrast, easy grips, somewhere to sit |
+| **Language** | Instructions in English only | Pictures, symbols, plain words |
+| **Body size** | One size of chair, glove or uniform | Adjustable parts, and more sizes |
+
+Nobody is only one of these things, and two people with the same condition can need opposite things. So ask.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Inclusive design means a special version for people with disability.
 
@@ -72,6 +83,8 @@ A brief shapes everything after it. Add one line about access or safety.
 
 - **Assistive technology** helps a person to do something that would be hard or impossible without it. Examples are a wheelchair, a hearing aid, a screen reader and a pencil grip.
 - **Adaptive technology** is changed, or changes itself, to suit one person. An example is a game controller with big buttons that can be moved around.
+
+They overlap. That controller is **both**: it can be adapted, and it helps somebody to play a game that they couldn't play before. So don't worry about finding the one right word. Say what it does, and who it helps.
 
 The **cochlear implant** is an Australian example. Professor Graeme Clark's team at the University of Melbourne [implanted their prototype in 1978](https://www.nma.gov.au/explore/collection/highlights/bionic-ear-prototype). It turns sound into electrical signals that the hearing nerve can use. By 2008, about 125,000 people had received one.
 
@@ -123,4 +136,5 @@ Not sure what a word such as *analyse* is asking for? See [Writing verbs](../sta
 | Safety by design | Planning to prevent harm before a product is used. |
 | Assistive technology | Something that helps a person to do a task that is hard for them. |
 | Adaptive technology | Technology that is changed, or changes itself, to suit a person. |
+| Neurodiversity | The idea that people's brains work in different ways, and that this is normal. |
 | Barrier | Something that stops a person from taking part. |

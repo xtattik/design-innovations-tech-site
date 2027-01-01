@@ -78,10 +78,12 @@ Use a simple table: **industry, society, environment**. Look for good and bad in
 
 A critique isn't only complaints. Use this order:
 
-1. **What it is**, and what it was meant to do.
-2. **What it does well**, with evidence.
-3. **What it harms**, and who is affected.
-4. **Your judgement**, and one change that would make it better.
+| Step | A way to start |
+| --- | --- |
+| **1. What it is**, and what it was meant to do | "… was designed to…" |
+| **2. What it does well**, with evidence | "It helps… to… For example, …" |
+| **3. What it harms**, and who is affected | "**However**, it also… This affects… most, **because**…" |
+| **4. Your judgement**, and one change | "**Overall**, … It would be better if…" |
 
 ## Preferred futures
 
@@ -101,6 +103,11 @@ People don't all want the same future. Ask **whose** preferred future it is, and
 
 AI tools can write, draw, code and summarise by finding patterns in huge amounts of existing work.
 
+There are two main kinds:
+
+- **Generative AI** makes something new, such as text, a picture or code. Chatbots do this.
+- **Predictive AI** works out what's likely, such as tomorrow's traffic, or which email is spam. You use it every day, often without noticing.
+
 | Use it to… | Don't use it to… |
 | --- | --- |
 | Get more ideas after you've had your own | Replace talking to your user |
@@ -110,7 +117,7 @@ AI tools can write, draw, code and summarise by finding patterns in huge amounts
 
 ### Check it with five questions
 
-1. **Is it true?** AI can be wrong and sound certain. Check facts in another source.
+1. **Is it true?** AI can be wrong and sound certain. It can even invent a book, a quote or a website that doesn't exist. That's called a **hallucination**. It isn't lying. It makes sentences that **sound** likely, and doesn't know if they're true. Check facts in another source.
 2. **Is it fair?** It learned from old data, so it can repeat stereotypes. Ask it to draw "a designer" ten times, and look at who appears.
 3. **Whose work is it?** It learned from other people's work, and some of them didn't agree. In Australia, it's [unclear whether copyright protects](https://artslaw.com.au/information-sheet/artificial-intelligence-ai-and-copyright/) something made mostly by AI. Never use it to imitate Aboriginal and Torres Strait Islander art.
 4. **What did it cost?** Large AI systems use a lot of electricity, and water for cooling.
@@ -159,4 +166,6 @@ Not sure what a word such as *analyse* is asking for? See [Writing verbs](../sta
 | Critique | A careful judgement of the good and bad points. |
 | Preferred future | The future that people want, and can work towards. |
 | Artificial intelligence (AI) | Software that finds patterns in data to make text, images or decisions. |
+| Generative AI | AI that makes new text, pictures, sound or code. |
+| Hallucination | Something that an AI tool made up, but that sounds true. |
 | Bias | Unfairly leaning towards some people or answers. |

@@ -39,7 +39,7 @@ Small loops are best. Repairing a chair keeps nearly all of the work that went i
 
 ## Look at the whole life
 
-A **life-cycle assessment** (LCA) adds up the effects of a product at every stage.
+A **life-cycle assessment** (LCA) adds up the effects of a product at every stage. Looking from the materials to the rubbish is called **cradle to grave**. If the old product becomes the material for a new one, that's **cradle to cradle**.
 
 | Stage | Ask |
 | --- | --- |
@@ -78,7 +78,43 @@ You can't use them all. They sometimes pull against each other: a thinner part u
 - **Recycled:** made from waste, such as recycled card, plastic or metal.
 - **Biodegradable:** broken down by living things. Check the conditions. PLA usually needs the heat of an industrial composter.
 
+### Plastic codes: can it be recycled near us?
+
+Many plastic things have a number from 1 to 7 inside a triangle. **The number tells you which plastic it is.** It isn't a promise that it can be recycled, but it's how you look up the answer.
+
+| Code | Plastic | Where you see it | Household recycling bin? |
+| --- | --- | --- | --- |
+| **1** | PET | Drink bottles | Usually yes |
+| **2** | HDPE | Milk and shampoo bottles | Usually yes, if it's hard |
+| **3** | PVC | Pipes, vinyl | Usually no |
+| **4** | LDPE | Bags, bubble wrap | No. Look for a [soft plastics collection point](https://www.spsa.au/collection-locations) at a supermarket |
+| **5** | PP | Takeaway and ice cream containers | Usually yes |
+| **6** | PS | Foam packaging, foam cups | Usually no |
+| **7** | Everything else, such as acrylic, nylon and PLA | Sunglasses, 3D prints | No |
+
+Every council has its own rules, so **check yours** at [Recycling Near You](https://recyclingnearyou.com.au/material/home/plastic-containers).
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** My 3D print or my acrylic offcut is plastic, so it goes in the recycling bin.
+
+    **Actually:** Household bins are mostly for **packaging**: clean bottles, tubs and containers. Prints and offcuts [usually go in the general waste](https://www.onkaparingacity.com/Services/Waste-and-recycling/Recycling-and-disposal-guide/3D-prints-and-filament), whatever they're made from. So save them for the next project, and plan to make fewer.
+
+**Use it in your design:** choose a plastic that's collected near your user, use only one kind, and mark the code on the part. Then say so: "I chose PP (5), because our council collects it."
+
+To find out more, read about [what each code is used for](https://www.biogone.com.au/news/recycling-codes-1-7/) (from a company that sells plastic products, so ask the [four trust questions](research-and-specifications.md#can-you-trust-it), and its advice about REDcycle is out of date) and the [NSW EPA's fact sheet](https://www.epa.nsw.gov.au/sites/default/files/120355-plastics-id1-7.pdf) for businesses, from 2012.
+
+### Labels that you can check
+
 A label like "eco" or "green" doesn't prove anything. When a company makes something sound better for the planet than it is, that's called **greenwashing**. Look for numbers, or a certificate from an outside group.
+
+| Label | Found on | What it's for |
+| --- | --- | --- |
+| **FSC** | Timber, plywood, paper | Wood from forests that are looked after |
+| **GOTS** | Fabric | Organic fibre, with rules about workers and pollution |
+| **GECA** | Building products | An Australian label that's checked by outside auditors |
+| **Energy rating stars** | Fridges, TVs, washing machines | More stars means that it uses less electricity |
+
+Source: [CHOICE](https://www.choice.com.au/shopping/everyday-shopping/ethical-buying-and-giving/articles/tools-and-certifications-for-ethical-shopping).
 
 ## Technology that helps
 
@@ -90,7 +126,7 @@ Don't just list them. **Judge** them. Ask five questions:
 2. What does it save, and when?
 3. What does it cost to make, in materials and energy?
 4. What happens when it breaks?
-5. Will people change what they do because of it? They might use more, because it's cheaper to run.
+5. Will people change what they do because of it? They might use more, because it's cheaper to run. That's called the **rebound effect**: you buy an efficient light, then leave it on all night.
 
 ???+ example "Worked example: a phone that you can repair"
     Fairphone makes a phone with parts that the owner can swap. These numbers are for the [Fairphone 5](https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/gsma_study/fairphone-designed-for-circularity-and-built-to-last/).
@@ -147,4 +183,7 @@ Not sure what a word such as *analyse* is asking for? See [Writing verbs](../sta
 | Life-cycle assessment | A study of a product's effects at every stage of its life. |
 | Lightweighting | Doing the same job with less material. |
 | Design for disassembly | Making a product easy to take apart. |
+| Plastic code | A number from 1 to 7 that tells you which plastic something is made from. |
+| Rebound effect | When people use something more because it's cheaper to run, so less is saved. |
+| Cradle to cradle | Designing so that an old product becomes the material for a new one. |
 | Greenwashing | Making something sound better for the environment than it is. |
