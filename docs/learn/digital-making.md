@@ -26,7 +26,17 @@ It's good for:
 
 It isn't always the best start. A pencil is faster for the first ten ideas. CAD can also make a weak idea look finished.
 
-Learn it in [Vector drawing and laser cutting](../workshops/laser-cutting.md) and [3D modelling](../workshops/3d-modelling.md).
+There are three kinds. Choose the one that suits the job.
+
+| Kind | How it works | Good for |
+| --- | --- | --- |
+| **2D vector drawing** | Flat lines and curves | Laser cutting, labels, logos |
+| **Parametric modelling** | You build a 3D part from sizes. Change a number and the part changes | Parts that have to fit |
+| **Sculpting** | You push and pull a shape, like clay | Characters, handles, natural shapes |
+
+*Parametric* sounds hard, but it's like a recipe. If you change "serves 4" to "serves 6", everything else changes with it.
+
+[Your laptop](../start/your-laptop.md) lists programs for each one. Learn it in [Vector drawing and laser cutting](../workshops/laser-cutting.md) and [3D modelling](../workshops/3d-modelling.md).
 
 ## CAM: let a machine make it
 
@@ -43,6 +53,18 @@ Learn it in [Vector drawing and laser cutting](../workshops/laser-cutting.md) an
 **CNC** means computer numerical control: numbers tell the machine where to go.
 
 A round cutting bit can't make a sharp inside corner. If a square part has to fit in there, designers add a small extra circle at each corner.
+
+### Which file goes to which machine?
+
+| Machine | The file you make | What happens next |
+| --- | --- | --- |
+| **Laser cutter** | A 2D vector file: **SVG** or **DXF** | The laser's software sets the speed and the power |
+| **3D printer** | A 3D model: **STL** or **3MF** | A **slicer** cuts it into layers and writes **G-code** |
+| **CNC router** | A 2D vector or a 3D model | CAM software plans the path of the bit and writes **G-code** |
+
+**G-code** is the list of moves that the machine follows. Each machine needs its own, so don't borrow somebody else's. Always keep your original design file as well, because an STL is very hard to change later.
+
+Check which file types our machines accept before you start drawing.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The machine does the work, so there's no skill.
@@ -61,7 +83,27 @@ A **control system** has three parts.
 | **Process** | Decides, using a program | Arduino, ESP32 |
 | **Output** | Does something | Light, buzzer, motor, screen |
 
+An output that **moves** something is called an **actuator**, such as a motor, a servo or a pump.
+
 *Think of it like this:* you touch a hot pan (input), your nervous system decides (process) and your hand pulls away (output).
+
+### Two kinds of signal
+
+- **Digital** is on or off, like a light switch. A button is digital.
+- **Analogue** can be anything in between, like a volume knob. A light sensor is analogue: an Arduino Uno reads it as a number from 0 to 1023.
+
+This decides how you write the program. "IF the button is pressed" is enough for a digital signal. For an analogue one you need a cut-off, such as "IF the light is below 300".
+
+### Two kinds of small computer
+
+| | Microcontroller | Single-board computer |
+| --- | --- | --- |
+| **Examples** | Arduino Uno, ESP32 | Raspberry Pi 5 |
+| **What it does** | Runs one program, again and again | Runs a whole operating system, like a tiny laptop |
+| **Good for** | Sensors, lights and motors | Cameras, screens, and storing a lot of data |
+| **Watch out for** | Not much memory | Costs more, uses more power, and has to be shut down properly |
+
+Nearly every school project only needs a microcontroller.
 
 ### With or without feedback
 
@@ -125,6 +167,11 @@ Adding a computer isn't always an improvement. Ask:
 | CAD | Computer-aided design: drawing or modelling with software. |
 | CAM | Computer-aided manufacturing: machines that follow a digital design. |
 | CNC | Computer numerical control: using numbers to move a machine. |
+| Parametric | A model that's built from sizes, so you can change a number and the part changes. |
+| G-code | The list of moves that a machine follows. |
 | Input | A signal that goes into a system, such as a button press. |
 | Output | What a system does, such as light, sound or movement. |
+| Actuator | An output that moves something, such as a motor. |
+| Analogue | A signal that can have any value in a range. |
+| Digital | A signal that's either on or off. |
 | Feedback | Checking the result, and using it to adjust. |

@@ -48,15 +48,44 @@ Some safety controls work better than others. This order is called the **hierarc
 
 Fill in one row for each hazard in your plan. Do it **before** you make anything.
 
+1. **Name the hazard**, and say what could happen.
+2. **Rate the risk** as if you did nothing about it. Use the grid.
+3. **Choose controls**, starting from the top of the hierarchy.
+4. **Rate it again** with the controls in place. What's left is called the **residual risk**.
+
+![A risk grid. Almost certain: medium, high, high, extreme, extreme, from level 1 to level 5. Likely: medium, medium, high, high, extreme. Possible: low, medium, medium, high, high. Unlikely: low, low, medium, medium, high. Rare: low, low, low, medium, medium. An arrow goes down the level 4 column, from likely to rare.](../images/learn/risk-grid.svg)
+
+Find the row for how likely it is, then the column for how bad it could be. They meet at the rating. Your teacher can show you what each level means at your school. Other schools and workplaces use different grids, so always check which one you're using.
+
+If a job is still **High** or **Extreme** with your controls in place, don't start it. Change the plan, and talk to your teacher.
+
 ???+ example "Worked example: drilling a hole in a small piece of timber"
-    | Hazard | What could happen | How likely? | How bad? | What I will do |
-    | --- | --- | --- | --- | --- |
-    | The work spins with the drill bit | Cut or broken fingers | Likely if I hold it by hand | Serious | Clamp it. Never hold it by hand |
-    | Hair, sleeves or a lanyard gets caught | Serious injury | Possible | Serious | Tie hair back, roll up sleeves, take the lanyard off |
-    | Chips fly up | Eye injury | Likely | Medium | Safety glasses for me and for anyone nearby |
-    | The bit breaks | Cuts | Unlikely | Medium | Check the bit and the speed with a teacher first |
+    The levels here are only to show how the grid works.
+
+    | Hazard, and what could happen | Before | What I will do | After |
+    | --- | --- | --- | --- |
+    | The work spins with the drill bit. Cut or broken fingers | Likely, level 4: **High** | Clamp it. Never hold it by hand | Rare, level 4: **Medium** |
+    | Hair, sleeves or a lanyard gets caught | Possible, level 4: **High** | Tie hair back, roll up sleeves, take the lanyard off | Rare, level 4: **Medium** |
+    | Chips fly up and hit an eye | Likely, level 3: **High** | Keep the guard down. Safety glasses for me and for anyone nearby | Unlikely, level 3: **Medium** |
+    | The bit breaks. Small cuts | Possible, level 2: **Medium** | Check the bit and the speed with a teacher first | Unlikely, level 2: **Low** |
+
+    Look at the arrow on the grid. The clamp makes an injury much **less likely**, but the drill could still do just as much harm. That's why it doesn't drop to Low. To change **how bad** it could be, you'd have to eliminate or substitute something, such as using a hand drill.
 
 Your plan will change, so your risk assessment should too. If you add a tool or a material, add a row.
+
+### Glues, paints and other chemicals
+
+Before you use one, read its **safety data sheet** (SDS). The company that makes or imports it has to write one if it's hazardous. Search for the product's name and "SDS". Every sheet has [the same 16 sections](https://www.safeworkaustralia.gov.au/sites/default/files/2021-11/understanding_sds_fact_sheet.pdf), so you only need to know where to look.
+
+| Section | It answers |
+| --- | --- |
+| **2** Hazards | How could it hurt me? |
+| **4** First aid | What do we do if it gets on skin, or in eyes? |
+| **7** Handling and storage | Does it need open windows? Can it be near heat? |
+| **8** Personal protection | Which gloves or glasses? |
+| **13** Disposal | Where does the leftover go? Never down the sink unless it says so |
+
+Check the date too. It should be less than five years old. Then copy what matters into your risk assessment. If section 2 worries you, go back to the top of the hierarchy: is there a water-based one?
 
 ## Digital safety
 
@@ -75,6 +104,19 @@ Laws and standards exist because somebody got hurt.
 - **Work health and safety law:** in NSW, the *Work Health and Safety Act 2011* says that workplaces must keep people safe, as far as is reasonably practicable. Workers must also take care of themselves and others. It changes how things are made: which machines are guarded, who is trained and how dust is removed.
 - **Mandatory safety standards:** some products must pass certain tests before they can be sold. Two examples are [toys for children up to 36 months](https://www.productsafety.gov.au/business/search-mandatory-standards/toys-for-children-up-to-and-including-36-months-of-age-mandatory-standard) and [products with button batteries](https://www.productsafety.gov.au/business/search-mandatory-standards/button-and-coin-batteries-mandatory-standards/products-containing-button-and-coin-batteries-mandatory-safety-standard).
 - **Codes of practice:** practical guides that explain how to meet the law for one kind of work.
+
+### Who writes the standards?
+
+A **standard** is an agreed set of rules for making something safe, or making it fit. [Standards Australia](https://standards.org.au/standards-development/what-is-standard) isn't part of the government. It brings together groups of experts, businesses and community members to write them. That's how a plug from one company fits a socket from another.
+
+A standard isn't a law by itself. It becomes one when a law says that you must follow it.
+
+| Code | What it's about | You'd use it for |
+| --- | --- | --- |
+| **AS 1428.1** | [Access for people with disability](https://www.standards.org.au/blog/spotlight-on-as-14281-1-2021): ramps, doorways, handrails, signs | Spaces and events |
+| **AS/NZS ISO 8124.1** | [Toy safety](https://www.productsafety.gov.au/business/search-mandatory-standards/toys-for-children-up-to-and-including-36-months-of-age-mandatory-standard), such as small parts | Toys and games |
+
+AS means Australian Standard, NZS means New Zealand Standard, and ISO means that other countries use it too.
 
 Even if you'll never sell your design, ask: "**If this was in a shop, which rules would it have to meet?**" Then write the answer in your folio.
 
@@ -135,6 +177,9 @@ Even if you'll never sell your design, ask: "**If this was in a shop, which rule
 | PPE | Personal protective equipment, such as safety glasses. |
 | Risk assessment | A plan that lists the hazards and what you'll do about each one. |
 | Mandatory standard | A set of safety rules that a product must meet by law before it's sold. |
+| Residual risk | The risk that's left after your controls are in place. |
+| Safety data sheet (SDS) | A document that says how a chemical could hurt you, and how to use it safely. |
+| Standard | An agreed set of rules for making something safe, or making it fit. |
 | Code of practice | A practical guide to meeting the law. |
 | Industrial practices | The ways that factories and professional workshops make things. |
 | Mass production | Making very large numbers of the same thing. |
