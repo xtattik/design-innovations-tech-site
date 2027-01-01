@@ -12,7 +12,7 @@ Most projects loop back at least once. If your test shows a problem, you go back
 | --- | --- | --- |
 | **1. Brief approved** | Who it's for, what they need, and your design brief | [Finding a need and writing a brief](../learn/finding-a-need.md) |
 | **2. Idea chosen** | Your specifications, at least six different ideas, and a reason for your pick | [Research and specifications](../learn/research-and-specifications.md), [Getting and choosing ideas](../learn/ideas.md) |
-| **3. Safe to make** | A drawing with sizes, a materials list, a risk assessment, and sign-offs for the tools you need | [Safe and legal making](../learn/safe-making.md), [Workshops](../workshops/index.md) |
+| **3. Safe to make** | A drawing with sizes, a materials list, a risk assessment, and sign-offs for the tools you need | [Safe making](../learn/safe-making.md), [Workshops](../workshops/index.md) |
 | **4. Prototype tested** | A prototype that someone else has tried, and what you'll change | [Models and prototypes](../learn/models-and-prototypes.md), [Testing with people](../workshops/testing-with-people.md) |
 | **5. Finished** | The finished design. It works, or you can explain why it doesn't | [Workshops](../workshops/index.md) |
 | **6. Evaluated** | A complete folio, with your evaluation and your own rubric levels | [Testing and evaluating](../learn/testing-and-evaluating.md), [Rubrics](../resources/rubrics.md) |

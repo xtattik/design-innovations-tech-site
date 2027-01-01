@@ -21,7 +21,7 @@ So it isn't only fewer topics and projects. **A 100-hour course still has to add
 
 | Topic | Outcomes it covers | When |
 | --- | --- | --- |
-| 9. Safe and legal making | SAF, WOR | Before Project 1 |
+| 9. Safe making | SAF | Before Project 1 |
 | 3. Finding a need and writing a brief | USR, WOR | Project 1 |
 | 4. Research and specifications | EVL | Project 1 |
 | 5. Getting and choosing ideas | EVL | Project 1 |
@@ -40,7 +40,7 @@ These ten touch all nine outcomes.
 | --- | --- |
 | A person who finds something hard to do | 16. Inclusive design |
 | Waste, repair or materials | 11. Sustainable design |
-| Selling, or running an event | 17. Innovation and enterprise; 8. Running a project |
+| Selling, or running an event | 17. Innovation and enterprise; 19. Laws, standards and industry; 8. Running a project |
 | Sensors, apps or AI | 18. Technology past, present and future; 14. Responsibilities and ownership |
 | A big team | 2. Design processes and teamwork; 8. Running a project |
 | A career in design | 1. What designers do; 14. Responsibilities and ownership |
@@ -55,11 +55,11 @@ For each student, note the projects, the topics and the rubrics with evidence. K
 
 ## If the course is 200 hours
 
-Do all four projects and all 18 topics. One order that works:
+Do all four projects and all 19 topics. One order that works:
 
 | Project | New topics |
 | --- | --- |
 | 1 | 3, 4, 5, 7, 9, 10, 13 |
 | 2 | 2, 8, 11, 12, 14 |
-| 3 | 1, 6, 15, 16, 18 |
+| 3 | 1, 6, 15, 16, 18, 19 |
 | 4 | 17, and anything a student has missed |

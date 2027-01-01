@@ -39,13 +39,13 @@ If an event has a fixed date, such as a sports carnival, swap the research and t
 
 ## Topics for each year
 
-Together, the two years cover all 18 topics, so a student who takes both meets all 69 content points. Each year also touches all nine outcomes.
+Together, the two years cover all 19 topics, so a student who takes both meets all 69 content points. Each year also touches all nine outcomes.
 
 | Project | Year 9 topics | Year 10 topics |
 | --- | --- | --- |
 | Weeks 1 to 10 | 3 Finding a need, 4 Research and specifications, 5 Ideas, 7 Models and prototypes, 9 Safe making, 13 Testing and evaluating | 9 Safe making, 10 Materials, tools and processes, 12 Digital making, 16 Inclusive design |
 | Research | 1 What designers do, 14 Responsibilities and ownership, 15 Aboriginal and Torres Strait Islander design | 11 Sustainable design, 18 Technology past, present and future |
-| Team project | 2 Design processes and teamwork, 10 Materials, tools and processes, 12 Digital making | 6 Drawing, folios and presenting, 8 Running a project, 17 Innovation and enterprise |
+| Team project | 2 Design processes and teamwork, 10 Materials, tools and processes, 12 Digital making | 6 Drawing, folios and presenting, 8 Running a project, 17 Innovation and enterprise, 19 Laws, standards and industry |
 | My project | 6 Drawing, folios and presenting, and what the project needs | 13 Testing and evaluating, and what the project needs |
 
 ### The first year (2027)
@@ -56,7 +56,7 @@ The course is new, so **nobody in Year 10 has done Year 9 of it**. In 2027, teac
 | --- | --- |
 | Weeks 1 to 10 | 3 Finding a need, 4 Research and specifications, 5 Ideas, 7 Models and prototypes, 9 Safe making, 13 Testing and evaluating |
 | Research | 11 Sustainable design, 18 Technology past, present and future |
-| Team project | 6 Drawing, folios and presenting, 8 Running a project, 16 Inclusive design, 17 Innovation and enterprise |
+| Team project | 6 Drawing, folios and presenting, 8 Running a project, 16 Inclusive design, 17 Innovation and enterprise, 19 Laws, standards and industry |
 | My project | 10 Materials, tools and processes, 12 Digital making, and what the project needs |
 
 This is the same first term as Year 9, so one set of lessons works for both classes. It still touches all nine outcomes. These students finish with 100 hours, so they don't need the other topics.

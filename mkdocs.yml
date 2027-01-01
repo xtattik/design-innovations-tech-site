@@ -33,6 +33,8 @@ extra_css:
 extra_javascript:
   - path: javascripts/choose.js
     defer: true
+  - path: javascripts/sections.js
+    defer: true
 
 markdown_extensions:
   - admonition
@@ -88,7 +90,8 @@ nav:
           - "Models and prototypes": learn/models-and-prototypes.md
           - "Running a project": learn/running-a-project.md
       - Make and test:
-          - "Safe and legal making": learn/safe-making.md
+          - "Safe making": learn/safe-making.md
+          - "Laws, standards and industry": learn/laws-and-industry.md
           - "Materials, tools and processes": learn/materials-and-tools.md
           - "Digital making": learn/digital-making.md
           - "Testing and evaluating": learn/testing-and-evaluating.md

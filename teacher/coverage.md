@@ -16,7 +16,7 @@ The labels here are short summaries. For the exact wording, use the NESA syllabu
 | 6. Drawing, folios and presenting | [Written](../docs/learn/drawing-and-presenting.md) | graphical communication (idg-01); annotating folios (idg-02); digital presentation (at-05); writing about design processes (ev-05) |
 | 7. Models and prototypes | [Written](../docs/learn/models-and-prototypes.md) | modelling function and form (idg-07); refining through iteration (idg-09); building and testing prototypes (pr-01) |
 | 8. Running a project | [Written](../docs/learn/running-a-project.md) | managing time, money and resources (inv-02); managing data safely (inv-03) |
-| 9. Safe and legal making | [Written](../docs/learn/safe-making.md) | safe work practices (pr-04); using tools and technologies safely (at-01); regulations, standards and codes (idg-08); industrial practices and workplace law (de-05) |
+| 9. Safe making | [Written](../docs/learn/safe-making.md) | safe work practices (pr-04); using tools and technologies safely (at-01) |
 | 10. Materials, tools and processes | [Written](../docs/learn/materials-and-tools.md) | justifying materials (pr-02); choosing and using tools (pr-03) |
 | 11. Sustainable design | [Written](../docs/learn/sustainable-design.md) | why sustainability matters (de-06); sustainable materials and strategies (inv-08); applying sustainable strategies (idg-04); technologies that support sustainability (ut-05) |
 | 12. Digital making | [Written](../docs/learn/digital-making.md) | computer-aided design (at-03); computer-aided manufacturing (at-04); digital control technologies (at-02) |
@@ -26,3 +26,4 @@ The labels here are short summaries. For the exact wording, use the NESA syllabu
 | 16. Inclusive design | [Written](../docs/learn/inclusive-design.md) | designs that improve inclusion (ie-05); universal design and safety by design in briefs (ie-06); assistive and adaptive technologies (ut-03) |
 | 17. Innovation and enterprise | [Written](../docs/learn/innovation-and-enterprise.md) | what innovation is (ie-01); types of innovation (ie-02); impacts of innovation (ie-04); entrepreneurial skills (ie-10); business plans and pitching (ie-12); writing about enterprise and innovation (ie-13) |
 | 18. Technology past, present and future | [Written](../docs/learn/technology-and-futures.md) | impact of technologies over time (ut-02); writing critiques of technologies (ut-04); preferred futures (dp-08); using AI critically and ethically (at-06) |
+| 19. Laws, standards and industry | [Written](../docs/learn/laws-and-industry.md) | regulations, standards and codes (idg-08); industrial practices and workplace law (de-05) |
