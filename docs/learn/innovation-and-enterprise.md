@@ -147,6 +147,8 @@ Useful joining words: *because, which allows, as a result, however, without.*
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** What is the difference between an invention and an innovation?
 
     ??? success "Answer 1"

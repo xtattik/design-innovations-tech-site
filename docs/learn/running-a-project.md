@@ -29,7 +29,9 @@ A **Gantt chart** shows each job as a bar on a calendar. Bars side by side happe
 
 ![A Gantt chart for a six-week project. Research and ideas come first, then a prototype, then testing. Ordering parts overlaps with the ideas stage. The last week is spare time.](../images/learn/gantt.svg)
 
-Look for jobs that have to **wait** for another one. You can't test before you have a prototype. You **can** order parts while you're still sketching the case.
+Look for jobs that have to **wait** for another one. These are called **dependencies**. You can't test before you have a prototype. You **can** order parts while you're still sketching the case.
+
+Then mark the **milestones**: the big moments when something is finished, such as "brief approved" or "prototype tested". A milestone isn't a job. It's a flag that shows you whether you're on time. The [six checkpoints](../start/checkpoints.md) are ready-made milestones.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Spare time in a plan is wasted time.
@@ -75,6 +77,7 @@ Resources are materials, tools, spaces and **people**.
 - Name them so that they sort in order: `lamp-base-v1`, `lamp-base-v2`.
 - Save a new version before a big change.
 - Share the **folder**, not copies of the file.
+- Passwords, strange links and sharing settings are in [Safe making](safe-making.md#stay-safe-online).
 
 ### Information about people
 
@@ -88,6 +91,8 @@ If you interview or test with people, you have to look after what they tell you.
 Sensors collect information too. A room monitor with a microphone could record private conversations. Does your design need to know **what** was said, or only **how loud** it was?
 
 ## Test yourself
+
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
 
 1. **Emerging.** What does a Gantt chart show?
 
@@ -120,6 +125,8 @@ Sensors collect information too. A room monitor with a microphone could record p
 | Term | Meaning |
 | --- | --- |
 | Gantt chart | A chart that shows jobs as bars on a calendar. |
+| Milestone | An important moment in a project, when something is finished. |
+| Dependency | A job that can't start until another one is finished. |
 | Budget | A plan for what you will spend. |
 | Contingency | Extra time or money for things that go wrong. |
 | Resources | The materials, tools, spaces and people that a project needs. |

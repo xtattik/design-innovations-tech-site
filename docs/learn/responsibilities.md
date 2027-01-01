@@ -119,6 +119,8 @@ Indigenous Cultural and Intellectual Property (ICIP) is different, and these law
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** What does copyright protect? Give one example.
 
     ??? success "Answer 1"

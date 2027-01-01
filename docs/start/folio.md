@@ -35,7 +35,7 @@ You can use the printed folio, a slide deck or a document. The sections are the 
 
 ## How to write a note that counts
 
-A good note, called an **annotation**, explains a **decision**. It isn't a label.
+A good note, called an **annotation**, explains a **decision**. It isn't a label. [Writing verbs](writing-verbs.md) has sentence starters that help.
 
 | Level of note | Example |
 | --- | --- |

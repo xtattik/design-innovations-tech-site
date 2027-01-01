@@ -153,6 +153,8 @@ If you can't answer the first two, stop and talk to your teacher.
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** What does ICIP stand for?
 
     ??? success "Answer 1"

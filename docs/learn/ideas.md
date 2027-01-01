@@ -88,6 +88,8 @@ When it's your turn, don't defend your idea. Write everything down, then decide 
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** Name one way to come up with ideas.
 
     ??? success "Answer 1"

@@ -111,6 +111,8 @@ Don't just list them. **Judge** them. Ask five questions:
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** Name two ways to make a product more sustainable.
 
     ??? success "Answer 1"

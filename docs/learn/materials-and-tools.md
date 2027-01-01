@@ -150,6 +150,8 @@ Finishes are chemicals, so check the [safety data sheet](safe-making.md#glues-pa
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** Name one material that would be a bad choice for an umbrella, and say why.
 
     ??? success "Answer 1"

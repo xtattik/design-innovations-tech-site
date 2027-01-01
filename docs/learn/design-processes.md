@@ -95,6 +95,8 @@ Choose with three questions: Can everybody open it? Does it show who changed wha
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** Name two steps in a design process.
 
     ??? success "Answer 1"
