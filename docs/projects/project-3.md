@@ -57,6 +57,7 @@ Choose from the [spaces and events ideas](spaces-and-events.md). These three wor
 
 ### 1. Brief approved
 
+- [ ] Working in a group? Hold a [team kick-off](../start/team-kick-off.md).
 - [ ] Visit at three different times. Draw where people walk, sit and avoid.
 - [ ] Interview three people, including one who **doesn't** use the place. Why not?
 - [ ] Write a brief that includes a universal design principle.

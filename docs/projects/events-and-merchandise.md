@@ -166,7 +166,7 @@ Follow the steps in [Project 3](project-3.md#your-steps). For an event, add thes
 | **Graphic designer** | Promotion, signs and merchandise |
 | **Money and materials** | The budget, orders and waste |
 
-Everybody helps to test, set up and pack up.
+Everybody helps to test, set up and pack up. Share out the jobs at your [team kick-off](../start/team-kick-off.md).
 
 ### A run sheet
 

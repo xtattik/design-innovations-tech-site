@@ -45,6 +45,7 @@ Check everything with `venv\Scripts\python -m pytest`.
 | Change | Run |
 | --- | --- |
 | Folio: `tools/folio/project-1.md` | `python tools/build_folio.py project-1` |
+| Printed sheets: `tools/sheets/team-kick-off.md` | `python tools/build_folio.py team-kick-off` |
 | Project portfolio (PDF, Word and slides): `tools/portfolio/creative-cycle.yaml` | `python tools/build_portfolio.py` |
 | Diagrams: `tools/diagrams.py` | `python tools/diagrams.py` |
 | Coverage and the syllabus mapping boxes: `teacher/coverage.yaml` | `python tools/build_coverage.py` |

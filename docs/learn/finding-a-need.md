@@ -45,6 +45,8 @@ The person who will use your design is called the **end user**. The buyer and th
 !!! tip "Look after the person"
     Tell them what the project is for, and ask before you take photos. Leave their name out of your folio. They can stop whenever they like.
 
+Found more than one? [Choose your project](../projects/choose-your-project.md) helps you to compare them and pick one.
+
 ## Factors that affect a design
 
 Every design has to balance several things. These are the ones to check against your brief.

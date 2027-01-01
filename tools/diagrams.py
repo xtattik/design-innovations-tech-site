@@ -73,6 +73,18 @@ def creative_cycle():
     save('start/creative-cycle', 830, 465, b)
 
 
+def look_underneath():
+    """What people argue about, what each of them is worried about, and what they both want."""
+    b = text(120, 30, 'What you hear', 16, 'start', GR, 'bold') + text(120, 185, "What's underneath", 16, 'start', GR, 'bold')
+    for x, say, worry, more in ((60, '"3D print it!"', 'A glued box might', 'break if it falls'), (420, '"Laser cut it!"', 'The printer queue is long.', 'We might not finish')):
+        b += rect(x, 45, 280, 65, OR, 'none', 0, 'rx="14"') + text(x + 140, 85, say, 21, fill='#fff', weight='bold')
+        b += rect(x, 200, 280, 80, LT, OR, 2, 'rx="14"') + text(x + 140, 235, worry, 18) + text(x + 140, 260, more, 18)
+        b += line(x + 140, 284, 380 + (x - 240) * .35, 322, GN, 3, 'marker-end="url(#big)"')
+    b += line(20, 148, 740, 148, GR, 2, 'stroke-dasharray="8 6"')
+    b += rect(150, 330, 460, 55, '#e3efe8', GN, 2, 'rx="14"') + text(380, 364, 'Both want a case that is ready, and doesn\'t break', 18, fill=GN, weight='bold')
+    save('start/look-underneath', 760, 400, b)
+
+
 def hierarchy():
     rows = [('Eliminate', '#2d6a4f'), ('Substitute', '#4f8a5b'), ('Isolate', '#8a9a3f'), ('Engineering controls', '#c98a1b'),
             ('Administrative controls', '#c9651b'), ('PPE', '#a83a1b')]
@@ -537,7 +549,7 @@ def event_plan():
 
 
 if __name__ == '__main__':
-    for draw in (checkpoints, creative_cycle, hierarchy, isometric, orthographic, kerf, extrude, layers,
+    for draw in (checkpoints, creative_cycle, look_underneath, hierarchy, isometric, orthographic, kerf, extrude, layers,
                  double_diamond, gantt, circular, cad_cam, control, breadboard, circuits,
                  slicer_steps, supports, card_strength, caliper, cad_tools, laser_modes,
                  iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip, journey, event_plan):

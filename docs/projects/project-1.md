@@ -39,7 +39,7 @@
 | **Fix it, don't bin it:** make a part that repairs something broken | Anyone with a snapped clip, foot or knob | Write a repair guide so that others can print and fit the part |
 | **Pocket game:** a small game for someone who waits a lot | A younger sibling, a commuter | Design it for a player who can't see colours well |
 
-Not sure? Choose the **desk or bag helper**. It uses every core skill and it's the easiest to test.
+Stuck between two or three? [Choose your project](choose-your-project.md) helps you to compare them. Still not sure? Choose the **desk or bag helper**. It uses every core skill and it's the easiest to test.
 
 ## Your steps
 

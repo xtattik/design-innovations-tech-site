@@ -5,6 +5,9 @@
 - [Project 1 folio (PDF)](../files/project-1-folio.pdf): a guided folio with space for every step
 - [Creative Cycle project portfolio](../start/thinking-guide.md#record-your-thinking): space to plan and record a whole project. Comes as a PDF to print, a Word document or a slide deck, with or without explanations. It goes with the [thinking guide](../start/thinking-guide.md)
 - [Folio for any project (PDF)](../files/any-project-folio.pdf): for Projects 2 to 4, with team, planning and pitch pages
+- [Choosing sheet (PDF)](../files/choose-your-project.pdf): compare two or three problems and pick one. It goes with [Choose your project](../projects/choose-your-project.md)
+- [Team kick-off sheet (PDF)](../files/team-kick-off.pdf): your first team meeting, with an agreement to sign. It goes with [Team kick-off](../start/team-kick-off.md)
+- [When your team disagrees (PDF)](../files/when-your-team-disagrees.pdf): six strategies, and a page to help you talk it through. It goes with [this page](../start/when-your-team-disagrees.md)
 - [All rubrics (PDF)](../files/rubrics/dit-stage5-outcome-rubrics.pdf), or [read them online](rubrics.md)
 
 ## Software

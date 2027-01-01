@@ -71,7 +71,7 @@ def test_student_pages_talk_about_learning_not_marks():
     # Students see strengths and next steps, not marks. "Mark the line" and "trade marks" are fine.
     bad = re.compile(r"(your|my|better|lose|losing|more|full|extra|good|for|get|gets) marks\b|\bmarker\b|\bmarked with\b|how it's marked|"
                      r'marks? (yourself|themselves)|\b(your|final|better|good) grades?\b|not a mark\b', re.I)
-    for p in [*DOCS.rglob('*.md'), *(ROOT / 'tools' / 'folio').glob('*.md'), *(ROOT / 'tools' / 'portfolio').glob('*.yaml')]:
+    for p in [*DOCS.rglob('*.md'), *(ROOT / 'tools' / 'folio').glob('*.md'), *(ROOT / 'tools' / 'sheets').glob('*.md'), *(ROOT / 'tools' / 'portfolio').glob('*.yaml')]:
         assert not bad.search(read(p)), (p.name, bad.search(read(p)))
 
 
@@ -103,3 +103,13 @@ def test_portfolio_files_are_up_to_date():
             for part in [*parts, data['reflection']]:
                 assert set(part['think']) <= set(found), (kind, version, part['name'])
                 assert (set(part['why']) <= set(found)) == (version == 'full'), (kind, version, part['name'])
+
+
+def test_printed_sheets_match_the_pages():
+    for p in (ROOT / 'tools' / 'sheets').glob('*.md'):
+        assert (DOCS / 'files' / f'{p.stem}.pdf').exists(), (p.name, 'run tools/build_folio.py')
+
+    def questions(p):
+        return re.findall(r'^\| \*\*[^|]+\?\*\*(?: \|[^|]+){5} \|$', read(p), re.M)
+    page = questions(DOCS / 'projects' / 'choose-your-project.md')
+    assert len(page) == 4 and page == questions(ROOT / 'tools' / 'sheets' / 'choose-your-project.md')
