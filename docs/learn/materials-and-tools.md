@@ -21,7 +21,10 @@
 | **Toughness** | Does it survive a knock? | Nylon | Glass |
 | **Hardness** | Does it resist scratches? | Ceramic tile | Balsa |
 | **Density** | How heavy is it for its size? | Lead | Foam |
+| **Flexibility** | Can it bend and spring back? | Rubber band | Ceramic tile |
 | **Water resistance** | What happens when it gets wet? | Acrylic | Cardboard |
+| **Weather resistance** | Does it survive sun, heat and rain? | Stainless steel | Untreated pine |
+| **Workability** | Is it easy to cut and shape? | Balsa | Stainless steel |
 | **Conductivity** | Does it carry heat or electricity? | Copper | Timber |
 
 A **characteristic** is a feature that you notice, such as colour, texture, grain or smell.
@@ -30,6 +33,29 @@ A **characteristic** is a feature that you notice, such as colour, texture, grai
     **Wrong idea:** Strong, stiff and tough mean the same thing.
 
     **Actually:** Glass is stiff, but it isn't tough: drop it and it shatters. Rubber is tough, but it isn't stiff. Say which one you need.
+
+![Four tests. Strong: a thin rod holds a hundred kilogram weight. Stiff: a beam hardly bends when it's pushed. Tough: a ball bounces after a drop. Brittle: a beam snaps into two pieces.](../images/learn/material-words.svg)
+
+**Brittle** is the opposite of tough. A dry biscuit is brittle: it doesn't bend, it just snaps. Acrylic and PLA are both quite brittle, so a thin clip made from either one may break without any warning.
+
+## Material families
+
+Knowing the family tells you a lot about a material that you haven't used before.
+
+| Family | Types | What to expect |
+| --- | --- | --- |
+| **Timber** | **Softwood** comes from trees with cones, such as pine | Usually light, cheap and easy to cut |
+| | **Hardwood** comes from trees with flowers, such as spotted gum | Usually heavy and hard-wearing |
+| | **Manufactured boards** are made from layers, chips or fibres, such as plywood and MDF | Big flat sheets that don't warp much. Most hate water |
+| **Plastic** | **Thermoplastics** go soft when they're heated, such as acrylic and PLA | Can be bent, moulded and 3D printed |
+| | **Thermosets** set hard for good, such as epoxy glue | Can't be melted and reshaped |
+| **Fabric** | **Natural** fibres come from plants or animals, such as cotton and wool | Breathe and soak up water. Can shrink |
+| | **Synthetic** fibres are made from chemicals, such as polyester and nylon | Strong and quick to dry. Melt under a hot iron |
+
+The names can trick you. Balsa is one of the softest timbers that you can buy, and it's a **hardwood**, because of the tree that it comes from.
+
+??? extension "Extension: why can't a thermoset melt?"
+    Plastics are made from very long molecules. In a thermoplastic, they're like cooked spaghetti: warm them up and they slide past each other. In a thermoset, they're tied together, like a net. Heat can't untie the knots, so it burns instead of melting. That's also why thermosets are hard to recycle.
 
 ## Materials in our workshop
 
@@ -40,9 +66,21 @@ A **characteristic** is a feature that you notice, such as colour, texture, grai
 | **Plywood** | Strong flat parts, laser cutting | Rough edges. Check that the glue is safe to laser cut |
 | **MDF** | Smooth painted parts | Fine dust, swells when it's wet |
 | **Acrylic** | Clear or bright flat parts | Cracks if you drill it too fast |
-| **PLA** (3D printing) | Odd shapes, cases, clips | Goes soft in a hot car |
+| **PLA** (3D printing) | Odd shapes, cases, models. The easiest to print | Goes soft in a hot car. Brittle |
+| **PETG** (3D printing) | Clips and holders that need to be [tougher or warmer](https://help.prusa3d.com/article/petg_2059) | Strings of plastic, and supports that are hard to remove |
+| **TPU** (3D printing) | Bendy, rubbery parts, such as grips and bumpers | Slow to print. Not every printer can do it, so ask first |
 | **Woven cotton** | Bags, clothes | Frays, and can shrink. Wash it first |
 | **Aluminium** | Light, stiff parts | Sharp edges. Needs metalwork tools |
+
+### Will it touch food or drink?
+
+Then the material has to be **food-safe**, and most things from a workshop aren't.
+
+- **3D prints:** food and bacteria get stuck in the tiny grooves between the layers, where you can't clean them. The printer's metal nozzle can also leave traces. So [Prusa advises against](https://help.prusa3d.com/article/food-safe-fdm-printing_112313) using prints as food containers, even if the plastic is sold as food-safe.
+- **Timber and boards:** the glue or the finish may not be safe. The label has to say that it's suitable for food.
+- **A better idea:** design the part that **doesn't** touch the food. Print the holder, and buy the cup.
+
+Anything that people will eat or drink from needs your teacher's approval first.
 
 ## Justify your choice
 
@@ -89,8 +127,26 @@ Then choose the tool with these questions:
 
 - Test each tool and finish on a **scrap piece** first.
 - Mark the **waste side** of the line, and cut on that side.
-- Sand with coarse paper first, then fine, along the grain.
 - Do a **dry fit**: put it together without glue to check that it works.
+- Leave a small gap between parts that have to fit together. It's called [clearance](../workshops/3d-printing.md#clearance).
+- A saw or a laser turns a thin strip of your material into dust or smoke. That's the [kerf](../workshops/laser-cutting.md#kerf-the-missing-sliver), so allow for it.
+
+### Finish it
+
+A **finish** is the last layer. It does three jobs: it **protects** the material, makes it **feel** better and makes it **look** better. Choose it when you choose the material, not on the last day.
+
+| Material | A finish that suits it | Why |
+| --- | --- | --- |
+| Timber indoors | Clear water-based varnish | Shows the grain, and wipes clean |
+| Timber outdoors | Exterior paint or decking oil | Keeps out rain and sun |
+| MDF | Seal the edges, then paint | The edges soak up paint like a sponge |
+| Acrylic | Leave the film on until the end, then smooth the edges | It scratches easily |
+| 3D print | Sand, filler primer, then paint | Hides the layer lines |
+| Fabric | Hem the edges, or use pinking shears | Stops it fraying |
+
+**Sanding:** the number on the back is the **grit**. A bigger number is finer. Go in order, such as **80, then 120, then 240**. Each one removes the scratches from the one before, so if you skip one, the scratches stay. Sand along the grain, and wipe off the dust before you paint. Fine dust is bad for your lungs, so use the dust extraction and the mask that your teacher tells you to.
+
+Finishes are chemicals, so check the [safety data sheet](safe-making.md#glues-paints-and-other-chemicals) first.
 
 ## Test yourself
 
@@ -127,5 +183,10 @@ Then choose the tool with these questions:
 | Property | How a material behaves, such as its strength or stiffness. |
 | Characteristic | A feature you can notice, such as colour or grain. |
 | Toughness | How well a material survives a knock without breaking. |
+| Brittle | Snaps suddenly, without bending first. |
+| Thermoplastic | A plastic that goes soft when it's heated, and can be reshaped. |
+| Thermoset | A plastic that sets hard and can't be melted again. |
+| Finish | The last layer, which protects a surface and makes it look and feel better. |
+| Grit | How rough sandpaper is. A bigger number is finer. |
 | Jig | A guide that holds work so that each piece comes out the same. |
 | Dry fit | Putting parts together without glue, to check that they fit. |

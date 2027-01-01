@@ -552,9 +552,48 @@ def event_plan():
     save('projects/event-plan', 800, 420, b)
 
 
+def risk_grid():
+    """Likelihood down the side, how bad along the top. The arrow is the drilling example on the page."""
+    col = {'Low': ('#2d8a4f', '#fff'), 'Medium': ('#ffe34d', INK), 'High': ('#f0a02c', INK), 'Extreme': ('#c6281e', '#fff')}
+    rows = [('Almost certain', 'M H H E E'), ('Likely', 'M M H H E'), ('Possible', 'L M M H H'), ('Unlikely', 'L L M M H'), ('Rare', 'L L L M M')]
+    names = {n[0]: n for n in col}
+    b = text(465, 24, 'How bad could it be?', 18, weight='bold') + text(75, 70, 'How likely is it?', 18, weight='bold')
+    for i in range(5):
+        b += text(215 + 125 * i, 54, f'Level {i + 1}', 17, weight='bold')
+    b += text(215, 74, 'least serious', 14, fill=GR) + text(715, 74, 'worst', 14, fill=GR)
+    for r, (n, cells) in enumerate(rows):
+        y = 85 + 58 * r
+        b += text(140, y + 35, n, 17, 'end', weight='bold')
+        for c, k in enumerate(cells.split()):
+            fill, ink = col[names[k]]
+            b += rect(153 + 125 * c, y, 125, 58, fill, '#fff', 3) + text(215 + 125 * c, y + 35, names[k], 18, fill=ink, weight='bold')
+    b += f'<circle cx="543" cy="172" r="9" fill="#fff" stroke="{INK}" stroke-width="3"/>' + line(543, 182, 543, 330, INK, 4)
+    b += f'<path d="M534,326 h18 l-9,15 Z" fill="{INK}"/>'
+    save('learn/risk-grid', 790, 385, b)
+
+
+def material_words():
+    """Strong, stiff, tough and brittle: the same kinds of test on different materials."""
+    b = ''
+    for i, (n, c, d) in enumerate((('Strong', 'takes a big load', 'before it breaks'), ('Stiff', 'hardly bends', 'when you push it'), ('Tough', 'survives a knock', 'or a drop'), ('Brittle', 'snaps suddenly,', 'without bending first'))):
+        x = 105 + 205 * i
+        b += text(x, 28, n, 20, weight='bold') + text(x, 212, c, 16) + text(x, 234, d, 16)
+    b += line(50, 52, 160, 52, GR, 7) + line(105, 55, 105, 102, OR, 5) + rect(65, 102, 80, 66, '#f1c9ae') + text(105, 142, '100 kg', 18, weight='bold')
+    for x in (262, 348):
+        b += poly([(x, 130), (x - 13, 168), (x + 13, 168)], '#ddd', GR)
+    b += rect(238, 117, 144, 13) + line(310, 58, 310, 108, GN, 5, 'marker-end="url(#big)"')
+    b += line(440, 170, 592, 170, GR, 4) + f'<circle cx="516" cy="140" r="27" fill="{LT}" stroke="{INK}" stroke-width="2"/>'
+    b += f'<path d="M462,80 Q490,70 508,104" fill="none" stroke="{GN}" stroke-width="4" stroke-dasharray="7 5" marker-end="url(#big)"/>'
+    b += f'<path d="M548,130 Q556,140 548,152 M560,124 Q572,140 560,158" fill="none" stroke="{GR}" stroke-width="2.5"/>'
+    for x in (677, 763):
+        b += poly([(x, 130), (x - 13, 168), (x + 13, 168)], '#ddd', GR)
+    b += poly([(650, 117), (712, 127), (719, 133), (711, 140), (650, 130)]) + poly([(790, 117), (729, 127), (734, 134), (727, 141), (790, 130)]) + line(720, 58, 720, 106, GN, 5, 'marker-end="url(#big)"')
+    save('learn/material-words', 830, 250, b)
+
+
 if __name__ == '__main__':
     for draw in (checkpoints, creative_cycle, look_underneath, hierarchy, isometric, orthographic, kerf, extrude, layers,
                  double_diamond, gantt, circular, cad_cam, control, breadboard, circuits,
                  slicer_steps, supports, card_strength, caliper, cad_tools, laser_modes,
-                 iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip, journey, event_plan):
+                 iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip, journey, event_plan, risk_grid, material_words):
         draw()
