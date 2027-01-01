@@ -8,7 +8,7 @@ Settings, speeds and machine rules depend on your equipment. Fill in the **At ou
 
 - **Set up:** walk the room and list what you want them to find. Lay out six safe "mistakes", such as a lanyard on a chair or a blocked exit sign.
 - **Lesson 1:** 10 min, show how to dress and where the stops and exits are. 25 min, hazard hunt in pairs. 15 min, share, and sort the controls from best to weakest.
-- **Lesson 2:** spoken quiz in small groups while the others start [Safe and legal making](../docs/learn/safe-making.md).
+- **Lesson 2:** spoken quiz in small groups while the others start [Safe making](../docs/learn/safe-making.md).
 - **Say:** "Stopping someone who is about to get hurt isn't dobbing."
 - **What goes wrong:** they list PPE for everything. Ask, "How could we remove the hazard completely?"
 - **Don't sign off if** they need to look around for the emergency stop.

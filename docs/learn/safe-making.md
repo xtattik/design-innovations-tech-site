@@ -1,11 +1,9 @@
-# Safe and legal making
+# Safe making
 
 <!-- syllabus-box: made by tools/build_coverage.py -->
 ??? note "Syllabus mapping"
     | Syllabus heading | Content on this page | Outcome |
     | --- | --- | --- |
-    | Design | Industrial practices and workplace law | DIT5-WOR-01 |
-    | Idea generation and development | Regulations, standards and codes | DIT5-SAF-01 |
     | Production and realisation | Safe work practices | DIT5-SAF-01 |
     | Applying technology | Using tools and technologies safely | DIT5-SAF-01 |
 
@@ -97,48 +95,7 @@ Files and information need care as well.
 - **Protect people:** don't put names, faces or addresses of your users online.
 - **Online accounts:** use your school account, and never share your password.
 
-## Rules that designers follow
-
-Laws and standards exist because somebody got hurt.
-
-- **Work health and safety law:** in NSW, the *Work Health and Safety Act 2011* says that workplaces must keep people safe, as far as is reasonably practicable. Workers must also take care of themselves and others. It changes how things are made: which machines are guarded, who is trained and how dust is removed.
-- **Mandatory safety standards:** some products must pass certain tests before they can be sold. Two examples are [toys for children up to 36 months](https://www.productsafety.gov.au/business/search-mandatory-standards/toys-for-children-up-to-and-including-36-months-of-age-mandatory-standard) and [products with button batteries](https://www.productsafety.gov.au/business/search-mandatory-standards/button-and-coin-batteries-mandatory-standards/products-containing-button-and-coin-batteries-mandatory-safety-standard).
-- **Codes of practice:** practical guides that explain how to meet the law for one kind of work.
-
-### Who writes the standards?
-
-A **standard** is an agreed set of rules for making something safe, or making it fit. [Standards Australia](https://standards.org.au/standards-development/what-is-standard) isn't part of the government. It brings together groups of experts, businesses and community members to write them. That's how a plug from one company fits a socket from another.
-
-A standard isn't a law by itself. It becomes one when a law says that you must follow it.
-
-| Code | What it's about | You'd use it for |
-| --- | --- | --- |
-| **AS 1428.1** | [Access for people with disability](https://www.standards.org.au/blog/spotlight-on-as-14281-1-2021): ramps, doorways, handrails, signs | Spaces and events |
-| **AS/NZS ISO 8124.1** | [Toy safety](https://www.productsafety.gov.au/business/search-mandatory-standards/toys-for-children-up-to-and-including-36-months-of-age-mandatory-standard), such as small parts | Toys and games |
-
-AS means Australian Standard, NZS means New Zealand Standard, and ISO means that other countries use it too.
-
-Even if you'll never sell your design, ask: "**If this was in a shop, which rules would it have to meet?**" Then write the answer in your folio.
-
-## Our workshop and a factory
-
-**Industrial practices** are the ways that factories and professional workshops make things. They change the design as well as the making.
-
-| | Our workshop | A factory | So the designer has to… |
-| --- | --- | --- | --- |
-| **How many** | One, or a few | A **batch** of hundreds, or **mass production** of thousands | Choose a process that suits the number |
-| **Quality** | You check your own piece | **Quality assurance** plans the work so that faults don't happen. **Quality control** tests the results | Say exactly how big, how strong and how smooth it must be |
-| **Supply** | What's in the cupboard | Parts from many suppliers. One late part can stop everything | Use standard parts that are easy to get |
-| **Machines** | Hand tools and a few digital machines | Moulds, robots and CNC machines that run all day | Make parts that a machine can hold, make and join quickly |
-| **Safety law** | Sign-offs, guards and supervision | Training, guards, clean air and safe working hours for every worker | Avoid dangerous steps and materials |
-| **Waste** | The offcuts box | Tonnes of it, with rules for storing it and getting rid of it | Use less, and avoid toxic glues and finishes |
-
-???+ example "Worked example: one phone stand, or ten thousand?"
-    **One stand:** 3D printing works well. There's nothing to set up, and it doesn't matter that it takes two hours.
-
-    **Ten thousand:** at two hours each, one printer would need more than two years of non-stop printing. A factory would pay for a metal **mould** and squirt melted plastic into it. The mould is expensive, but each stand then takes seconds.
-
-    **What changes in the design:** the walls need to be thin and even, so that they cool at the same speed. The shape has to slide out of the mould. And there's no spray paint, because the workers would need protection from the fumes. Colour goes into the plastic instead.
+Is your design something that people could buy or use in public? Then read [Laws, standards and industry](laws-and-industry.md) too.
 
 ## Test yourself
 
@@ -157,10 +114,10 @@ Even if you'll never sell your design, ask: "**If this was in a shop, which rule
     ??? success "Answer 3"
         For example: *Eliminate:* cut the blocks cleanly on the laser cutter so that they don't need sanding. *Engineering:* use a jig that holds each block away from fingers, and turn on the dust extraction. These remove or reduce the hazard. A mask only protects the person wearing it.
 
-4. **Proficient.** A teddy bear for a two-year-old has button eyes. Analyse how the toy safety standard changes the design.
+4. **Proficient.** A student rates cutting foam with a hot wire as "Possible, level 3". Their only control is a pair of gloves, and they rate it "Rare, level 1" afterwards. Analyse the mistake, using the risk grid.
 
     ??? success "Answer 4"
-        Loose buttons could fit inside the test cylinder (31 mm wide and 57 mm long), so they're a choking hazard. The eyes should be sewn or printed onto the fabric. This eliminates the small part completely, which is better than sewing the buttons on more tightly or adding a warning label.
+        On the grid, possible and level 3 is Medium, and rare and level 1 is Low. But gloves are the weakest kind of control, so a drop from possible to rare is hard to believe. Gloves also do nothing about the fumes. The student should start higher up: a stand that holds the wire still, a fan or a fume extractor, and one person at a time. Then the rating can go down for a good reason, and they should say what the reason is.
 
 5. **Mastery.** Your class will run a stall where visitors use a small press to make their own badges. Plan how you would manage the risks.
 
@@ -176,11 +133,5 @@ Even if you'll never sell your design, ask: "**If this was in a shop, which rule
 | Hierarchy of controls | The order of safety controls, from the most to the least effective. |
 | PPE | Personal protective equipment, such as safety glasses. |
 | Risk assessment | A plan that lists the hazards and what you'll do about each one. |
-| Mandatory standard | A set of safety rules that a product must meet by law before it's sold. |
 | Residual risk | The risk that's left after your controls are in place. |
 | Safety data sheet (SDS) | A document that says how a chemical could hurt you, and how to use it safely. |
-| Standard | An agreed set of rules for making something safe, or making it fit. |
-| Code of practice | A practical guide to meeting the law. |
-| Industrial practices | The ways that factories and professional workshops make things. |
-| Mass production | Making very large numbers of the same thing. |
-| Quality control | Testing products to find faults before they're sold. |

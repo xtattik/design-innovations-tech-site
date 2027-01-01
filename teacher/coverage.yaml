@@ -27,9 +27,9 @@ topics:
 - name: Running a project
   page: running-a-project.md
   points: {inv-02: "managing time, money and resources", inv-03: managing data safely}
-- name: Safe and legal making
+- name: Safe making
   page: safe-making.md
-  points: {pr-04: safe work practices, at-01: using tools and technologies safely, idg-08: "regulations, standards and codes", de-05: industrial practices and workplace law}
+  points: {pr-04: safe work practices, at-01: using tools and technologies safely}
 - name: Materials, tools and processes
   page: materials-and-tools.md
   points: {pr-02: justifying materials, pr-03: choosing and using tools}
@@ -57,6 +57,9 @@ topics:
 - name: Technology past, present and future
   page: technology-and-futures.md
   points: {ut-02: impact of technologies over time, ut-04: writing critiques of technologies, dp-08: preferred futures, at-06: using AI critically and ethically}
+- name: Laws, standards and industry
+  page: laws-and-industry.md
+  points: {idg-08: "regulations, standards and codes", de-05: industrial practices and workplace law}
 
 # The home outcome of each content point, as in the DIT rubrics.
 outcomes:

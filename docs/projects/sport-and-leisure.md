@@ -155,7 +155,7 @@ Follow the steps in [Project 1](project-1.md#your-steps). You don't have to stay
 | Read | Do this workshop |
 | --- | --- |
 | [Materials, tools and processes](../learn/materials-and-tools.md) | [Measuring, card and quick models](../workshops/card-models.md) |
-| [Safe and legal making](../learn/safe-making.md) | [3D modelling](../workshops/3d-modelling.md) or [3D printing](../workshops/3d-printing.md) |
+| [Safe making](../learn/safe-making.md), and [Laws, standards and industry](../learn/laws-and-industry.md) if you might sell it | [3D modelling](../workshops/3d-modelling.md) or [3D printing](../workshops/3d-printing.md) |
 | [Responsibilities and ownership](../learn/responsibilities.md), for logos | [Vector drawing and laser cutting](../workshops/laser-cutting.md), for logos and flat parts |
 
 ## Quick check

@@ -28,7 +28,8 @@ Your teacher will tell you which topics everybody does, and which ones you can c
 
 | Page | Read it when… |
 | --- | --- |
-| [Safe and legal making](safe-making.md) | You need a risk assessment |
+| [Safe making](safe-making.md) | You need a risk assessment |
+| [Laws, standards and industry](laws-and-industry.md) | Somebody else will buy it or use it, or you want to make a lot of them |
 | [Materials, tools and processes](materials-and-tools.md) | You're choosing what to make it from, and how |
 | [Digital making](digital-making.md) | You're using a laser cutter, a 3D printer or an Arduino |
 | [Testing and evaluating](testing-and-evaluating.md) | You have something that people can try |
