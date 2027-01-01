@@ -40,7 +40,9 @@ Measure along these lines at full size. To draw something more complicated, star
 
 An **orthographic** drawing shows the object from the front, the top and the side, with no 3D. It's what you use to **make** something, because every size can be read.
 
-![An L-shaped bracket drawn from the front, the top and the side, lined up with each other, with sizes in millimetres.](../images/workshops/orthographic.svg)
+![An L-shaped bracket drawn from the top, the front and the side, lined up with each other, with sizes in millimetres. Beside them is the same bracket in 3D, with arrows that show where each view looks from.](../images/workshops/orthographic.svg)
+
+Each view has its own colour, so you can find the same faces on the 3D bracket.
 
 - Choose the view that shows the most as the front view.
 - Put the top view directly above it, and the side view beside it on the right. Line them up.
