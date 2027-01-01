@@ -135,28 +135,32 @@ def isometric():
 
 
 def orthographic():
-    # L-shaped bracket: 80 wide, 60 high, 40 deep, 10 thick. 2 px = 1 mm.
-    b = rect(90, 40, 160, 80) + rect(90, 40, 20, 80, '#f1c9ae')
-    b += text(170, 28, 'Top', 16, weight='bold')
-    b += poly([(90, 170), (110, 170), (110, 270), (250, 270), (250, 290), (90, 290)])
-    b += text(170, 345, 'Front', 16, weight='bold')
-    b += rect(320, 170, 80, 120) + line(320, 270, 400, 270)
-    b += text(360, 345, 'Side', 16, weight='bold')
-    b += dim(90, 318, 250, 318, '80') + dim(68, 170, 68, 290, '60', -8) + dim(272, 40, 272, 120, '40', 8) + dim(272, 270, 272, 290, '10', 8)
-    for x in (90, 250):
-        b += line(x, 122, x, 168, GR, 1, 'stroke-dasharray="4 4"')
-    for y in (170, 290):
-        b += line(254, y, 318, y, GR, 1, 'stroke-dasharray="4 4"')
-    # the same bracket in 3D
-    P = lambda x, y, z: iso(545, 270, x, y, z)
-    for pts, f in (([(0, 0, 0), (120, 0, 0), (120, 0, 15), (15, 0, 15), (15, 0, 90), (0, 0, 90)], '#fbe6d8'),
-                   ([(0, 0, 0), (0, 60, 0), (0, 60, 90), (0, 0, 90)], '#f1c9ae'),
-                   ([(0, 0, 90), (15, 0, 90), (15, 60, 90), (0, 60, 90)], '#fff6ef'),
-                   ([(15, 0, 15), (120, 0, 15), (120, 60, 15), (15, 60, 15)], '#fff6ef'),
-                   ([(15, 0, 15), (15, 0, 90), (15, 60, 90), (15, 60, 15)], '#f6d8c3')):
-        b += poly([P(*p) for p in pts], f)
-    b += text(575, 345, 'The real bracket', 16, weight='bold') + text(480, 28, 'Sizes in mm', 14, fill=OR)
-    save('workshops/orthographic', 700, 365, b)
+    """An L-shaped bracket: 80 wide, 60 high, 40 deep, 10 thick. Each direction has one colour, in the flat views and in 3D."""
+    top, front, side = '#d9ebe0', '#f8cfb0', '#cfe1ef'
+    s, x, ty, fy, sx = 2.5, 90, 45, 205, 390  # pixels per mm, left edge, top of the top view, top of the front view, left of the side view
+    r, base = x + 80 * s, fy + 60 * s
+    b = ''
+    for px, y1 in ((x, fy), (x + 10 * s, fy), (r, base - 10 * s)):
+        b += line(px, ty + 40 * s, px, y1, GR, 1, 'stroke-dasharray="4 4"')
+    for y, x1 in ((fy, x + 10 * s), (base - 10 * s, r), (base, r)):
+        b += line(x1, y, sx, y, GR, 1, 'stroke-dasharray="4 4"')
+    b += rect(x, ty, 80 * s, 40 * s, top) + line(x + 10 * s, ty, x + 10 * s, ty + 40 * s)
+    b += poly([(x, fy), (x + 10 * s, fy), (x + 10 * s, base - 10 * s), (r, base - 10 * s), (r, base), (x, base)], front)
+    b += rect(sx, fy, 40 * s, 60 * s, side) + line(sx, base - 10 * s, sx + 40 * s, base - 10 * s)
+    b += text(x + 40 * s, 32, 'Top', 17, weight='bold') + text(x + 40 * s, 420, 'Front', 17, weight='bold') + text(sx + 20 * s, 420, 'Side', 17, weight='bold')
+    b += dim(x, 388, r, 388, '80') + dim(66, fy, 66, base, '60', -8) + dim(r + 22, ty, r + 22, ty + 40 * s, '40', 8)
+    b += dim(r + 22, base - 10 * s, r + 22, base, '10', 8) + dim(x, fy - 14, x + 10 * s, fy - 14, '10')
+    # The same bracket in 3D, from the front and the right, so that we see exactly the faces that the flat views show.
+    k = 2.1
+    P = lambda a, d, h: iso(725, 365, d * k, (80 - a) * k, h * k)
+    for pts, f in (([(0, 0, 60), (10, 0, 60), (10, 40, 60), (0, 40, 60)], top), ([(10, 0, 10), (80, 0, 10), (80, 40, 10), (10, 40, 10)], top),
+                   ([(10, 0, 10), (10, 40, 10), (10, 40, 60), (10, 0, 60)], side), ([(80, 0, 0), (80, 40, 0), (80, 40, 10), (80, 0, 10)], side),
+                   ([(0, 0, 0), (80, 0, 0), (80, 0, 10), (10, 0, 10), (10, 0, 60), (0, 0, 60)], front)):
+        b += poly([P(*q) for q in pts], f)
+    for (x1, y1), (x2, y2), (lx, ly), name in (((722, 120), (722, 245), (722, 110), 'Top'), ((590, 375), (632, 335), (580, 394), 'Front'), ((815, 385), (776, 352), (825, 404), 'Side')):
+        b += line(x1, y1, x2, y2, GR, 2.5, 'marker-end="url(#grey)"') + text(lx, ly, name, 17, weight='bold')
+    b += text(690, 32, 'The same bracket in 3D', 17, weight='bold') + text(690, 55, 'The arrows show where you look from', 15, fill=GR) + text(440, 32, 'Sizes in mm', 15, fill=OR)
+    save('workshops/orthographic', 860, 435, b)
 
 
 def kerf():
@@ -442,13 +446,13 @@ def drawing_types():
     b = ''
     for i, (n, c) in enumerate((('Thumbnail', 'fast ideas'), ('Isometric', 'looks 3D'), ('Orthographic', 'exact sizes'), ('Exploded', 'how it fits together'))):
         b += text(100 + 200 * i, 28, n, 18, weight='bold') + text(100 + 200 * i, 250, c, 15)
-    b += f'<path d="M58,120 C80,116 112,122 140,117 C143,140 138,170 141,196 C112,199 84,193 59,197 C61,170 55,146 58,120 M50,102 C85,97 118,103 150,98 C150,106 151,112 149,118 C118,122 82,116 51,121 Z M92,99 C92,84 110,84 110,99" fill="none" stroke="{INK}" stroke-width="2.2"/>'
+    b += f'<path d="M58,120 C80,116 112,122 140,117 C143,140 138,170 141,196 C112,199 84,193 59,197 C61,170 55,146 58,120 M50,102 C85,97 118,103 150,98 C150,106 151,112 149,118 C118,122 82,116 51,121 Z" fill="none" stroke="{INK}" stroke-width="2.2"/>'
 
     def box(x, y, h, s=46, fills=(LT, '#f1c9ae', '#fff')):
         t = s * .5
         return (poly([(x - s * .87, y), (x, y + t), (x, y + t + h), (x - s * .87, y + h)], fills[0]) + poly([(x + s * .87, y), (x, y + t), (x, y + t + h), (x + s * .87, y + h)], fills[1])
                 + poly([(x, y - t), (x + s * .87, y), (x, y + t), (x - s * .87, y)], fills[2]))
-    b += box(300, 125, 60) + box(300, 104, 14, 52)
+    b += box(300, 118, 67) + box(300, 104, 14, 52)
     b += rect(425, 90, 66, 12) + rect(430, 102, 56, 56) + text(458, 78, 'front', 14, fill=GR) + rect(510, 90, 66, 12) + rect(515, 102, 56, 56) + text(543, 78, 'side', 14, fill=GR)
     b += dim(430, 185, 486, 185, '56') + dim(585, 90, 585, 158, '68')
     b += line(700, 105, 700, 160, GR, 2, 'stroke-dasharray="6 5"') + box(700, 160, 50) + line(700, 95, 700, 150, GR, 2, 'stroke-dasharray="6 5"') + box(700, 78, 14, 52)
