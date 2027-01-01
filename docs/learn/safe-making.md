@@ -78,6 +78,26 @@ Laws and standards exist because somebody got hurt.
 
 Even if you'll never sell your design, ask: "**If this was in a shop, which rules would it have to meet?**" Then write the answer in your folio.
 
+## Our workshop and a factory
+
+**Industrial practices** are the ways that factories and professional workshops make things. They change the design as well as the making.
+
+| | Our workshop | A factory | So the designer has to… |
+| --- | --- | --- | --- |
+| **How many** | One, or a few | A **batch** of hundreds, or **mass production** of thousands | Choose a process that suits the number |
+| **Quality** | You check your own piece | **Quality assurance** plans the work so that faults don't happen. **Quality control** tests the results | Say exactly how big, how strong and how smooth it must be |
+| **Supply** | What's in the cupboard | Parts from many suppliers. One late part can stop everything | Use standard parts that are easy to get |
+| **Machines** | Hand tools and a few digital machines | Moulds, robots and CNC machines that run all day | Make parts that a machine can hold, make and join quickly |
+| **Safety law** | Sign-offs, guards and supervision | Training, guards, clean air and safe working hours for every worker | Avoid dangerous steps and materials |
+| **Waste** | The offcuts box | Tonnes of it, with rules for storing it and getting rid of it | Use less, and avoid toxic glues and finishes |
+
+???+ example "Worked example: one phone stand, or ten thousand?"
+    **One stand:** 3D printing works well. There's nothing to set up, and it doesn't matter that it takes two hours.
+
+    **Ten thousand:** at two hours each, one printer would need more than two years of non-stop printing. A factory would pay for a metal **mould** and squirt melted plastic into it. The mould is expensive, but each stand then takes seconds.
+
+    **What changes in the design:** the walls need to be thin and even, so that they cool at the same speed. The shape has to slide out of the mould. And there's no spray paint, because the workers would need protection from the fumes. Colour goes into the plastic instead.
+
 ## Test yourself
 
 1. **Emerging.** What does PPE stand for? Give one example.
@@ -116,3 +136,6 @@ Even if you'll never sell your design, ask: "**If this was in a shop, which rule
 | Risk assessment | A plan that lists the hazards and what you'll do about each one. |
 | Mandatory standard | A set of safety rules that a product must meet by law before it's sold. |
 | Code of practice | A practical guide to meeting the law. |
+| Industrial practices | The ways that factories and professional workshops make things. |
+| Mass production | Making very large numbers of the same thing. |
+| Quality control | Testing products to find faults before they're sold. |

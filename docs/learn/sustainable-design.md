@@ -82,7 +82,32 @@ A label like "eco" or "green" doesn't prove anything. When a company makes somet
 
 ## Technology that helps
 
-Some technologies make sustainable choices easier: solar panels, LED lights, sensors that turn things off, and software that packs parts closely on a sheet. Judge them fairly. What do they save? What do they cost to make? What happens when they break? Do people end up using more, because it's cheaper?
+Some technologies make sustainable choices easier: solar panels, LED lights, sensors that turn things off, and software that packs parts closely on a sheet.
+
+Don't just list them. **Judge** them. Ask five questions:
+
+1. What problem does it solve?
+2. What does it save, and when?
+3. What does it cost to make, in materials and energy?
+4. What happens when it breaks?
+5. Will people change what they do because of it? They might use more, because it's cheaper to run.
+
+???+ example "Worked example: a phone that you can repair"
+    Fairphone makes a phone with parts that the owner can swap. These numbers are for the [Fairphone 5](https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/gsma_study/fairphone-designed-for-circularity-and-built-to-last/).
+
+    | Question | What we found |
+    | --- | --- |
+    | **Problem** | Phones get thrown away when one part breaks |
+    | **Saves** | Replacing a cracked screen instead of buying a new phone saves about 24 kg of greenhouse gases. That's like driving a petrol car 122 km |
+    | **Costs** | Making it still causes 78% of its climate impact |
+    | **When it breaks** | The owner can buy the part. Software updates are promised for 8 to 10 years |
+    | **People** | It only works if they really keep the phone and fix it |
+
+    **Judgement:** "Most of the harm comes from making the phone, so keeping it for longer is the best thing that the design can do. It supports a future where we repair things. But if the owner gets bored and buys a new one after two years, the spare parts didn't help. The technology makes the better choice possible. It doesn't make people choose it."
+
+    These numbers came from a phone industry report, not from an independent test. Say so when you use a source like that.
+
+**Try the same five questions** with solar panels, LED lights, a sensor that turns off lights, recycled 3D printing filament or packaging made from fungus.
 
 ## Test yourself
 
