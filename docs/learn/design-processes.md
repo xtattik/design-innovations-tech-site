@@ -65,18 +65,15 @@ Everybody designs and everybody makes. A role only says who checks that it gets 
 
 ### Write a team agreement
 
-Do this on the first day, before there's a problem:
-
-1. When and how will we talk to each other?
-2. What does each person want to learn?
-3. How will we decide when we disagree?
-4. What do we do if somebody is away, or doesn't do their part?
+Do this on the first day, before there's a problem. The [team kick-off](../start/team-kick-off.md) takes you through it, with a sheet to print and sign. You'll share what each person is good at and wants to learn, then agree on how you'll talk, share the jobs and decide.
 
 ### Decide fairly
 
 - Score the ideas against the **specifications**, not against who had them.
 - Give each person three votes to spread around.
 - Still stuck? Make a quick model of both and test them.
+
+Is it more than a choice between ideas? Use the strategies in [When your team disagrees](../start/when-your-team-disagrees.md).
 
 ## Tools for working together
 

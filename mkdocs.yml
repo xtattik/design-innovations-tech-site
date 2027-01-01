@@ -30,6 +30,10 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - path: javascripts/choose.js
+    defer: true
+
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -54,9 +58,12 @@ nav:
       - "The six checkpoints": start/checkpoints.md
       - "Thinking guide": start/thinking-guide.md
       - "Your folio": start/folio.md
+      - "Team kick-off": start/team-kick-off.md
+      - "When your team disagrees": start/when-your-team-disagrees.md
       - "Your laptop and software": start/your-laptop.md
   - Projects:
       - projects/index.md
+      - "Choose your project": projects/choose-your-project.md
       - "Project 1: one person, one problem": projects/project-1.md
       - "Project 2: team system": projects/project-2.md
       - "Project 3: a place or an event": projects/project-3.md

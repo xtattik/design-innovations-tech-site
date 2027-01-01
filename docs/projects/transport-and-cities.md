@@ -131,7 +131,7 @@ So a vehicle has at least four users: the driver, the passengers, the people aro
 
 ## Plan your project
 
-A team of three or four works well. Use the steps on the page that fits your design:
+A team of three or four works well. Start with a [team kick-off](../start/team-kick-off.md). Use the steps on the page that fits your design:
 
 - **It senses and reacts:** follow [Project 2](project-2.md#your-steps).
 - **It's a street, a station or a sign:** follow [Project 3](project-3.md#your-steps).

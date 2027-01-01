@@ -24,7 +24,7 @@
     - go through **two rounds** of testing with users
     - be shown at the **class showcase**.
 
-Work alone, or in a small group.
+Work alone, or in a small group. Groups start with a [team kick-off](../start/team-kick-off.md).
 
 ## Not sure what to do?
 
@@ -35,6 +35,8 @@ Open the [project portfolio](../start/thinking-guide.md#record-your-thinking) an
 - Which tool have you never used?
 - What does a local club, shop or shelter need?
 - Look through the ideas for [products](products.md), [systems](systems.md) and [spaces and events](spaces-and-events.md).
+
+Once you have two or three problems, [choose your project](choose-your-project.md) helps you to pick one.
 
 ## The proposal
 

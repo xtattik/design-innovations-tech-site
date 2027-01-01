@@ -32,12 +32,9 @@ Your class might choose a theme. Each page has the ideas you need, real examples
 
 ## Choosing well
 
-Ask these four questions before you pick:
+Have you got two or three problems that you could work on? [Choose your project](choose-your-project.md) helps you to compare them, on the screen or on a printed sheet. It looks at how close you are to each problem, how much you care, who you could talk to and what you could finish.
 
-1. **Who is it for?** If you can't name a person or group, keep looking.
-2. **Can I talk to them?** You need someone who can test it.
-3. **What will I learn?** Pick at least one tool or skill that's new to you.
-4. **Can I finish it?** Aim for something you could finish in half the time you have. Testing and fixing use the rest.
+Working with others? Start with a [team kick-off](../start/team-kick-off.md).
 
 ## Pick your level
 

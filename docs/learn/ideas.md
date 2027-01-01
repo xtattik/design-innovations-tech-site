@@ -57,6 +57,8 @@ In a group, each person sketches an idea for two minutes and passes it to the le
 
 ## Choose with evidence
 
+This is for choosing between **answers**. If you're still choosing a **problem**, use [Choose your project](../projects/choose-your-project.md).
+
 Pick your best three ideas and score them in a **decision matrix**. Give each specification a score out of 5. If a specification matters more, count it twice.
 
 ???+ example "Worked example: choosing a phone stand"

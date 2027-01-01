@@ -74,6 +74,9 @@ outcomes:
 practice:
   start/folio.md: [idg-02, ev-01, ev-05]
   start/thinking-guide.md: [dp-04, ie-08, idg-03, idg-06, ev-01]
+  start/team-kick-off.md: [ie-09, at-07]
+  start/when-your-team-disagrees.md: [ie-09]
+  projects/choose-your-project.md: [ie-07, inv-04]
   projects/research-project.md: [de-06, dp-03, ie-01, ie-02, ie-03, ie-04, ie-13, inv-07, inv-08, ut-02, ut-04, ut-05, at-05]
   projects/transport-and-cities.md: [de-02, dp-05, dp-08, ie-06, ie-09, inv-07, idg-07, ut-02, at-02]
   projects/events-and-merchandise.md: [de-04, ie-06, ie-09, ie-10, inv-02, inv-04, idg-01, ev-02, at-05]

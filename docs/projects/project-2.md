@@ -58,14 +58,14 @@ You also need [Inclusive design](../learn/inclusive-design.md) if your system is
 ### 1. Brief approved
 
 - [ ] Do the electronics workshop.
-- [ ] Choose roles, and sign a [team agreement](../learn/design-processes.md#make-your-team-work).
+- [ ] Hold a [team kick-off](../start/team-kick-off.md). Choose roles, and sign your agreement.
 - [ ] Interview your user, and write the brief together.
 - [ ] **Checkpoint 1.**
 
 ### 2. Idea chosen
 
 - [ ] Write specifications. Include one about **sustainability** and one about **what happens if it fails**.
-- [ ] Each person sketches four ideas alone. Then share and score them.
+- [ ] Each person sketches four ideas alone. Then share and score them. Can't agree? Try [these strategies](../start/when-your-team-disagrees.md).
 - [ ] Draw your input, process, output and feedback.
 - [ ] **Checkpoint 2.**
 

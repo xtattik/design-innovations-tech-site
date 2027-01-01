@@ -81,3 +81,22 @@
 [data-md-color-scheme="slate"][data-md-color-accent="custom"] {
   --md-accent-fg-color: #f8bd94;
 }
+
+/* Choose your project: the table that javascripts/choose.js builds. */
+.pm-names { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.6rem; }
+.pm-names input { display: block; width: 100%; padding: 0.4rem 0.5rem; font: inherit; color: inherit; background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--light); border-radius: 0.2rem; }
+.md-typeset .pm-grid { display: table; width: 100%; margin: 1.2rem 0; border-collapse: collapse; }
+.pm-grid caption { padding-bottom: 0.3rem; text-align: left; font-weight: 700; }
+.pm-grid thead th { font-weight: 700; }
+.pm-grid thead th, .pm-grid tbody td { width: 2.4rem; text-align: center; }
+.pm-grid tbody tr { border-top: 1px solid var(--md-default-fg-color--lightest); }
+.pm-grid tbody th { padding: 0.3rem 0.4rem 0.3rem 0; text-align: left; font-weight: 400; }
+.pm-grid tbody td { padding: 0; }
+.pm-grid label { display: block; padding: 0.35rem 0; cursor: pointer; }
+.pm-grid input { width: 1rem; height: 1rem; margin: 0; vertical-align: middle; accent-color: #d9702f; cursor: pointer; }
+.pm-card { margin: 0.6rem 0; padding: 0.6rem 0.8rem; border-left: 0.2rem solid #d9702f; background: var(--md-accent-fg-color--transparent); }
+.pm-track { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; margin: 0.4rem 0; }
+.pm-track span { min-height: 1.3rem; text-align: center; color: #d9702f; background: var(--md-default-bg-color); }
+.pm-ends { display: flex; justify-content: space-between; margin-bottom: 0.3rem; font-size: 0.65rem; }
+.pm-copy { width: 100%; height: 10rem; font: inherit; }
+.pm-note { font-size: 0.7rem; }

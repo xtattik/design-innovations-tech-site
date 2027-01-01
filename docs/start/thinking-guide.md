@@ -46,6 +46,8 @@ For Google Slides or Canva, download the slide deck, then upload it there.
 | What it feels like | Go to |
 | --- | --- |
 | "I don't know what to do for my project" | [Consider: the problem](#the-problem) |
+| "I have a few problems, and I can't pick one" | [Choose your project](../projects/choose-your-project.md) |
+| "My team can't agree" | [When your team disagrees](when-your-team-disagrees.md) |
 | "I can't tell which idea is better" | [Consider: criteria](#criteria) |
 | "I have no ideas" | [Combine: content](#content), then [three ways to combine](#three-ways-to-combine) |
 | "I don't know enough to start" | [Combine: research](#research) |
