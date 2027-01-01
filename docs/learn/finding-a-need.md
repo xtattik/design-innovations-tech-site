@@ -110,6 +110,8 @@ A **design brief** is a short statement of the job. It says who, what, why and t
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 Answer each question before you open the answer.
 
 1. **Emerging.** What is an end user?

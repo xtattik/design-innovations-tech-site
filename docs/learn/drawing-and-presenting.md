@@ -97,6 +97,8 @@ You'll present to your class, to a user or at a showcase. Keep it to three minut
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** Which drawing shows exact sizes from the front, top and side?
 
     ??? success "Answer 1"

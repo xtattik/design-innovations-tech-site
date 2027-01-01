@@ -123,6 +123,8 @@ Follow your school's rules about which tools you can use.
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** Name one good thing and one bad thing about smartphones.
 
     ??? success "Answer 1"

@@ -59,6 +59,8 @@ Even if you'll never sell your design, ask: "**If this was in a shop, which rule
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** What's the difference between making a one-off and mass production?
 
     ??? success "Answer 1"

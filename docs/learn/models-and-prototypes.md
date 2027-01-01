@@ -78,6 +78,8 @@ For each version, put four things in your folio: a photo, your question, the res
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** What is a prototype?
 
     ??? success "Answer 1"

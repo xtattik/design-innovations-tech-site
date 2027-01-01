@@ -86,6 +86,8 @@ Not everyone who is deaf wants one. Many people are proud of Deaf culture and Au
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** Give one example of assistive technology.
 
     ??? success "Answer 1"

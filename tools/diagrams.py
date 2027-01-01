@@ -591,9 +591,24 @@ def material_words():
     save('learn/material-words', 830, 250, b)
 
 
+def percentiles():
+    """How many people there are of each size, with the 5th, 50th and 95th percentiles."""
+    X, Y = (lambda z: 340 + 105 * z), (lambda z: 250 - 190 * 2.718281828 ** (-z * z / 2))
+    curve = lambda a, b: [(X(a + (b - a) * i / 60), Y(a + (b - a) * i / 60)) for i in range(61)]
+    b = ''
+    for lo, hi, fill in ((-3, -1.645, '#f1c9ae'), (-1.645, 1.645, LT), (1.645, 3, '#f1c9ae')):
+        b += poly([(X(lo), 250), *curve(lo, hi), (X(hi), 250)], fill, 'none', 0)
+    b += f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in curve(-3, 3))}" fill="none" stroke="{INK}" stroke-width="3"/>' + line(20, 250, 660, 250, INK, 2)
+    for z, n, c, d in ((-1.645, '5th', 'Reaching', 'design for this end'), (0, '50th', 'Average', ''), (1.645, '95th', 'Fitting into', 'design for this end')):
+        b += line(X(z), 250, X(z), Y(z), OR, 3) + text(X(z), 272, n, 18, fill=OR, weight='bold')
+        b += text(X(z), 298, c, 17, weight='bold') + text(X(z), 319, d, 15)
+    b += text(22, 272, 'smallest', 14, 'start', GR) + text(658, 272, 'largest', 14, 'end', GR) + text(262, 205, 'Most people', 16) + text(340, 30, 'How many people are this size?', 17, weight='bold')
+    save('learn/percentiles', 680, 332, b)
+
+
 if __name__ == '__main__':
     for draw in (checkpoints, creative_cycle, look_underneath, hierarchy, isometric, orthographic, kerf, extrude, layers,
                  double_diamond, gantt, circular, cad_cam, control, breadboard, circuits,
                  slicer_steps, supports, card_strength, caliper, cad_tools, laser_modes,
-                 iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip, journey, event_plan, risk_grid, material_words):
+                 iterations, drawing_types, process_families, handles, break_even, futures, hand_sizes, sneaker_ip, journey, event_plan, risk_grid, material_words, percentiles):
         draw()

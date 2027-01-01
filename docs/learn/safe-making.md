@@ -85,19 +85,22 @@ Before you use one, read its **safety data sheet** (SDS). The company that makes
 
 Check the date too. It should be less than five years old. Then copy what matters into your risk assessment. If section 2 worries you, go back to the top of the hierarchy: is there a water-based one?
 
-## Digital safety
+## Stay safe online
 
-Files and information need care as well.
+Your accounts need protecting too. If you lose yours, you lose your project.
 
-- **Back up:** keep two copies in different places, such as the cloud and a USB drive.
-- **Name files clearly:** `phone-stand-v3`, not `final final NEW`.
-- **Check sharing:** can only your group open it, or can anyone?
-- **Protect people:** don't put names, faces or addresses of your users online.
-- **Online accounts:** use your school account, and never share your password.
+- **Passwords:** use a long one that you don't use anywhere else. Three or four random words are easier to remember than `P@ss1`. Turn on two-step sign-in if you can, and never share your password, even with your team.
+- **Phishing:** a fake message that tries to make you click or sign in. It's usually in a hurry: "Your file will be deleted today!" Don't use its link. Go to the website yourself, or ask a teacher.
+- **Sharing:** "anyone with the link" really means **anyone**. Share with named people instead.
+- **Downloads:** only get software and design files from websites that your teacher trusts.
+
+For backing up files, naming them and looking after people's information, see [Running a project](running-a-project.md#look-after-files-and-information).
 
 Is your design something that people could buy or use in public? Then read [Laws, standards and industry](laws-and-industry.md) too.
 
 ## Test yourself
+
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
 
 1. **Emerging.** What does PPE stand for? Give one example.
 
@@ -131,6 +134,7 @@ Is your design something that people could buy or use in public? Then read [Laws
 | Hazard | Something that could cause harm. |
 | Risk | How likely the harm is, and how bad it would be. |
 | Hierarchy of controls | The order of safety controls, from the most to the least effective. |
+| Phishing | A fake message that tries to make you click a link or give away your password. |
 | PPE | Personal protective equipment, such as safety glasses. |
 | Risk assessment | A plan that lists the hazards and what you'll do about each one. |
 | Residual risk | The risk that's left after your controls are in place. |

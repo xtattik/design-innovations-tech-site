@@ -79,6 +79,8 @@ Industrial designer, architect, landscape architect, fashion designer, game desi
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** Name three types of design.
 
     ??? success "Answer 1"

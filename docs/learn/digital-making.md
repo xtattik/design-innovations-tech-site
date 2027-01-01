@@ -134,6 +134,8 @@ Adding a computer isn't always an improvement. Ask:
 
 ## Test yourself
 
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
+
 1. **Emerging.** What do the letters CAD stand for?
 
     ??? success "Answer 1"

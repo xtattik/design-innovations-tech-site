@@ -42,10 +42,20 @@ You need both. A chair can hold 200 kg and still be uncomfortable.
 
 ### Keep it fair
 
-- Use the same test for each version.
-- Repeat it at least three times.
+A **fair test** changes only **one** thing. The things that can change are called **variables**.
+
+| Variable | What it is | Example: which shelf bracket is stronger? |
+| --- | --- | --- |
+| **Independent** | The one thing that you change | The shape of the bracket |
+| **Dependent** | What you measure | The mass that it holds before it breaks |
+| **Controlled** | Everything that you keep the same | Same plywood, same screws, load in the same place |
+
+If you change the shape **and** the material, you won't know which one made the difference.
+
+- Repeat each test at least three times.
 - Record what really happened, even if you don't like it.
-- Test until it fails, if that's safe. Then you know the limit.
+
+**Destructive testing** means testing until it breaks, to find the limit. **Non-destructive testing** checks it without damage, such as measuring, looking for cracks or loading it gently. Break a spare one, not your only one, and check the plan with your teacher first. Wear safety glasses, and stand clear.
 
 ## Judge it against your specifications
 
@@ -83,12 +93,21 @@ This part is about **how you worked**, not what you made.
 - What did you find out too late? How could you have found it earlier?
 - What will you do differently in your next project?
 
+???+ example "Worked example: evaluating how you worked"
+    **Weak:** "I worked well, but I ran out of time. Next time I'll manage my time better."
+
+    **Strong:** "I planned two lessons for printing, but it took five, because the first two prints came off the bed. I only found out in week 7. If I'd printed one small test clip in week 4, I would have had time to fix it. In my next project, I'll test the riskiest part first."
+
+    The strong one says **what** happened, **why**, and **one thing to change** that somebody could check.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** If I admit that something failed, my project looks bad.
 
     **Actually:** Honest evidence about what failed, and why, is what a strong evaluation is made of. It shows what you learned. If everything seems perfect, you probably haven't tested it hard enough yet.
 
 ## Test yourself
+
+Not sure what a word such as *analyse* is asking for? See [Writing verbs](../start/writing-verbs.md).
 
 1. **Emerging.** Give one way to check if a design works.
 
@@ -123,5 +142,7 @@ This part is about **how you worked**, not what you made.
 | Ongoing evaluation | Checking and changing your plan during the project. |
 | Suitability test | A test of the product itself. |
 | End-user test | A test of how well people can use the product. |
+| Variable | Something in a test that can change. |
+| Destructive testing | Testing something until it breaks, to find its limit. |
 | Fit for purpose | Does the job it was designed for. |
 | Reliable | Keeps working, time after time. |
