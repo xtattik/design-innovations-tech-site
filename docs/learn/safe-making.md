@@ -53,7 +53,20 @@ Fill in one row for each hazard in your plan. Do it **before** you make anything
 
 ![A risk grid. Almost certain: medium, high, high, extreme, extreme, from level 1 to level 5. Likely: medium, medium, high, high, extreme. Possible: low, medium, medium, high, high. Unlikely: low, low, medium, medium, high. Rare: low, low, low, medium, medium. An arrow goes down the level 4 column, from likely to rare.](../images/learn/risk-grid.svg)
 
-Find the row for how likely it is, then the column for how bad it could be. They meet at the rating. Your teacher can show you what each level means at your school. Other schools and workplaces use different grids, so always check which one you're using.
+Find the row for how likely it is, then the column for how bad it could be. They meet at the rating. Use these levels as a guide, unless your teacher gives you different ones.
+
+| Level | How bad could it be? |
+| --- | --- |
+| **1** | No injury, or hardly any |
+| **2** | Needs first aid, and then you carry on |
+| **3** | Needs a doctor, and maybe a few days off |
+| **4** | A serious injury or illness that lasts a long time |
+| **5** | Death, or an injury that never fully heals |
+
+Choose the worst harm that you could reasonably expect, not the worst that you can imagine.
+
+!!! misconception "Common mix-up"
+    "Level 1 is always the safest." Not on every grid. Some have four levels instead of five, and some number the ratings so that **1 is the most dangerous**. Always read the key before you use a grid that's new to you.
 
 If a job is still **High** or **Extreme** with your controls in place, don't start it. Change the plan, and talk to your teacher.
 
@@ -64,7 +77,7 @@ If a job is still **High** or **Extreme** with your controls in place, don't sta
     | --- | --- | --- | --- |
     | The work spins with the drill bit. Cut or broken fingers | Likely, level 4: **High** | Clamp it. Never hold it by hand | Rare, level 4: **Medium** |
     | Hair, sleeves or a lanyard gets caught | Possible, level 4: **High** | Tie hair back, roll up sleeves, take the lanyard off | Rare, level 4: **Medium** |
-    | Chips fly up and hit an eye | Likely, level 3: **High** | Keep the guard down. Safety glasses for me and for anyone nearby | Unlikely, level 3: **Medium** |
+    | Chips fly up and scratch an eye | Likely, level 3: **High** | Keep the guard down. Safety glasses for me and for anyone nearby | Unlikely, level 3: **Medium** |
     | The bit breaks. Small cuts | Possible, level 2: **Medium** | Check the bit and the speed with a teacher first | Unlikely, level 2: **Low** |
 
     Look at the arrow on the grid. The clamp makes an injury much **less likely**, but the drill could still do just as much harm. That's why it doesn't drop to Low. To change **how bad** it could be, you'd have to eliminate or substitute something, such as using a hand drill.
