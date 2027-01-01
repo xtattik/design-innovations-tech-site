@@ -25,12 +25,16 @@
 | **Isometric drawing** | Show what it looks like in 3D |
 | **Orthographic drawing** | Give exact sizes to the person who makes it |
 | **Exploded view** | Show how the parts fit together |
+| **Cross-section** | Show what's inside, as if you'd cut it in half like an orange |
+| **Perspective drawing** | Show a room or a place the way that your eyes see it, with far things smaller |
 | **Storyboard** | Show somebody using it, step by step |
 | **Mood board** | Agree on a style: colours, textures and photos |
 | **3D model on a computer** | Check the size, and look at it from any side |
 | **Flow chart** | Show how a system or a program decides |
 
 The [Sketching workshop](../workshops/sketching.md) teaches the first four.
+
+Isometric and perspective both look 3D. In an isometric drawing, lines that are parallel stay parallel, so you can measure them. In a perspective drawing they get closer together as they go away, like train tracks. It looks more real, but you can't measure from it.
 
 Drawings aren't only for showing the final idea. Draw the same handle five times and you'll see problems you hadn't thought of.
 
@@ -67,6 +71,8 @@ Try **PEEL** when you're stuck: **P**oint, **E**vidence, **E**xplain, **L**ink b
 ## Present your work
 
 You'll present to your class, to a user or at a showcase. Keep it to three minutes.
+
+**Is it a presentation or a pitch?** Use this three-minute presentation when the work is **finished** and you're explaining what you did. Use the [two-minute pitch](innovation-and-enterprise.md#the-two-minute-pitch) when you're asking for something **before** you start, such as a yes, money or help.
 
 1. **The person.** Who is it for, and what was hard for them?
 2. **The turning point.** What did you find out that changed the design?
@@ -131,6 +137,8 @@ Not sure what a word such as *analyse* is asking for? See [Writing verbs](../sta
 | --- | --- |
 | Annotation | A note that explains a decision on a drawing or a photo. |
 | Exploded view | A drawing with the parts pulled apart, to show how they fit. |
+| Cross-section | A drawing that shows the inside, as if the object was cut. |
+| Perspective | A way of drawing where far things look smaller. |
 | Storyboard | A row of pictures that shows something happening in order. |
 | Mood board | A collection of images, colours and textures that shows a style. |
 | Reflect | To think about what you did, and what you learned from it. |

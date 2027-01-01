@@ -48,6 +48,7 @@ Each view has its own colour, so you can find the same faces on the 3D bracket.
 - Put the top view directly above it, and the side view beside it on the right. Line them up.
 - Write sizes in **millimetres**. Put each size once.
 - Draw hidden edges with dashed lines.
+- This layout is called **third-angle projection**, and it's the usual one in Australia.
 - Add the scale. 1:1 is full size, and 1:2 is half size.
 
 !!! misconception "Common mix-up"

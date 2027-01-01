@@ -44,6 +44,7 @@ Most designs do more than one. A school hat protects you from the sun, and it al
 | **Graphic** | Images, type, logos, signs and screens | What will people notice first? |
 | **Fashion** | Clothes and accessories | How does it fit, move and wash? |
 | **Digital** (user experience) | Apps, games and websites | Can a new user find what they need? |
+| **Event** | Festivals, sports days, exhibitions | What will people do first, next and last? |
 | **Industrial and engineering** | Machines, vehicles and systems | Will it work every time, and can we make thousands? |
 
 A big project needs several of them. A new playground may use a landscape architect, a product designer for the equipment and a graphic designer for the signs.
@@ -60,7 +61,7 @@ A big project needs several of them. A new playground may use a landscape archit
 
 ## Which discipline is your project?
 
-Say it in your folio: "My project is mostly **product** design, with some **graphic** design for the instructions." It helps you to work out who to learn from.
+Say it in your folio: "My project is mostly **product** design, with some **graphic** design for the instructions." It helps you to work out who to learn from. Not sure what you could make? The [project ideas](../projects/index.md) include products, systems, spaces and events.
 
 ## Skills that designers use at work
 
@@ -73,7 +74,16 @@ You practise both here. Interviewing your user is a professional skill. So is ch
 
 ## Jobs that use design
 
-Industrial designer, architect, landscape architect, fashion designer, game designer, user experience designer, engineer, set designer, furniture maker, sign writer, packaging designer, exhibition designer and more. Some need university, some start with a TAFE course or an apprenticeship, and many people move between them.
+| Job | A normal day might include | A common way in |
+| --- | --- | --- |
+| **Industrial designer** | Sketching, 3D modelling, testing prototypes, talking to factories | University |
+| **Architect** | Drawing plans, meeting clients, visiting building sites | [University](https://www.unsw.edu.au/study/your-future/career-guides/how-to-become-an-architect-in-australia), then work experience and registration |
+| **User experience designer** | Interviewing users, drawing screens, watching people try them | University or a short course, and a good portfolio |
+| **Cabinet or furniture maker** | Reading drawings, cutting, joining and finishing timber | Apprenticeship, with a [Certificate III](https://www.tafensw.edu.au/course-areas/carpentry-joinery-and-furniture/courses/certificate-iii-in-cabinet-making-and-timber-technology-furniture--MSF30322-04) |
+| **Sign maker** | Vector drawing, cutting vinyl, putting up signs | Apprenticeship, with a [Certificate III](https://www.tafensw.edu.au/course-areas/design-and-media/courses/certificate-iii-in-signs-and-graphics--CPC30216-01) |
+| **Event planner** | Budgets, bookings, site plans, solving problems on the day | TAFE, university or starting as a volunteer |
+
+There are many more, such as landscape architect, fashion designer, game designer, engineer, set designer and packaging designer. Many people move between them.
 
 **Try this:** search for one job on [Your Career](https://www.yourcareer.gov.au/), the Australian Government's careers site. Write down what they do each day, how people get into it, and one skill you already have.
 
