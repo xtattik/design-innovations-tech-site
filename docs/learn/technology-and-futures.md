@@ -31,6 +31,36 @@
 
     **Actually:** Newer is **different**. A pencil never needs charging. Judge a technology by what it does for people, not by its age.
 
+### One object, over time
+
+To see how technology changes, follow **one** object. Look at what stays the same, as well as what changes.
+
+???+ example "Worked example: artificial limbs"
+    | When | What people made | What was new |
+    | --- | --- | --- |
+    | **Ancient Egypt**, nearly 3000 years ago | A big toe made from wood and leather | It bent, and it was refitted several times to suit its owner |
+    | **1500s** | Metal arms and legs with springs and gears | Parts could move, but they had to be adjusted by hand |
+    | **1900s** | Plastic, aluminium and titanium | Lighter, stronger and a better fit |
+    | **Now** | Powered knees and ankles with software | The leg works out how the person is moving |
+    | **Emerging** | Limbs that read signals from muscles | Moving it without having to think about it |
+
+    Source: [MedlinePlus Magazine](https://magazine.medlineplus.gov/pdf/Prosthetics_Through_Ages.pdf_.final_.042823.pdf). Dates are approximate.
+
+    **What stayed the same:** it has to fit one person's body. The maker of the wooden toe already knew that.
+
+    **What to question:** the newest limbs cost a lot. Who gets one, and who misses out?
+
+### Emerging technologies to look into
+
+| Technology | What it does | A question to ask |
+| --- | --- | --- |
+| **Robots and automation** | Do jobs that are boring, heavy or dangerous | What happens to the people who did that job? |
+| **Internet of things** | Connects everyday objects, such as a fridge or a street light | Who can see the data? |
+| **Biomaterials** | Grow materials from living things, such as packaging made from fungus | Does it really break down, and where? |
+| **Virtual and augmented reality** | Put you inside a digital space, or add digital things to the real one | Who can't use it? |
+| **Smart textiles** | Put sensors, heat or light into fabric | Can you wash it, repair it or recycle it? |
+| **AI** | Finds patterns, and makes text, images and decisions | See [Using AI, and questioning it](#using-ai-and-questioning-it) |
+
 ## Judge the impact
 
 Use a simple table: **industry, society, environment**. Look for good and bad in each.

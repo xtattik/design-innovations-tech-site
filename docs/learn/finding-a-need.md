@@ -51,37 +51,42 @@ Found more than one? [Choose your project](../projects/choose-your-project.md) h
 
 Every design has to balance several things. These are the ones to check against your brief.
 
-| Factor | Ask yourself |
-| --- | --- |
-| Function | What must it do? |
-| Aesthetics | How should it look and feel? |
-| Ergonomics | Does it fit the size and strength of a real body? |
-| Accessibility | Who might not be able to use it? |
-| Safety | How could it hurt somebody? |
-| Durability and quality | How long must it last, and how well must it be made? |
-| Cost | What can the user pay? What can you spend? |
-| Sustainability | Where do the materials come from, and where do they end up? |
-| Culture | Does it respect the people who will use it? |
-| Location | Where will it be used: wet, hot, dark or crowded? |
-| Trends | Will it still make sense in a few years? |
+| Factor | Ask yourself | Words that help you to explain |
+| --- | --- | --- |
+| Function | What must it do? | holds, protects, sorts, carries, warns |
+| Aesthetics | How should it look and feel? | proportion, colour, texture, finish, style |
+| Ergonomics | Does it fit the size and strength of a real body? | grip, reach, posture, comfort, force |
+| Accessibility | Who might not be able to use it? | sight, hearing, movement, language |
+| Safety | How could it hurt somebody? | sharp, hot, heavy, small parts, trip |
+| Durability and quality | How long must it last, and how well must it be made? | wear, strength, joins, accurate, repair |
+| Cost | What can the user pay? What can you spend? | materials, time, price, running costs |
+| Sustainability | Where do the materials come from, and where do they end up? | renewable, recycled, energy, waste |
+| Culture | Does it respect the people who will use it? | beliefs, symbols, customs, permission |
+| Location | Where will it be used: wet, hot, dark or crowded? | weather, space, light, noise |
+| Trends | Will it still make sense in a few years? | fashion, new technology, classic |
 
 These factors pull against each other. A stronger product often costs more. A cheaper one may not last. Your job is to choose what matters most **for this user**, and to say why.
 
+???+ example "Worked example: analysing a drink bottle for a bike rider"
+    **Weak:** "Aesthetics: it looks good. Ergonomics: it's easy to use. Cost: it's cheap."
+
+    **Strong:**
+
+    - **Ergonomics:** the sides curve in, so a hand in a glove can **grip** it, and it opens with teeth, so the other hand stays on the handlebar.
+    - **Safety:** it's soft, so it won't hurt anyone if it falls out.
+    - **Durability:** soft plastic survives a **drop**, but the lid **wears** out first. You can't buy a new lid.
+    - **How they pull against each other:** a steel bottle would last longer and keep water cold. But it's heavier, and you can't squeeze it with one hand.
+    - **What matters most:** ergonomics, because the rider uses it while they're moving.
+
+    The strong one says **what** the feature is, **why** it's there and **who** it helps.
+
 ## Design for more people
 
-**Universal design** means designing so that as many people as possible can use something, without needing a special version. There are [seven principles](https://universaldesign.ie/about-universal-design/the-7-principles). In plain words:
-
-1. It's fair: people with different abilities can all use it.
-2. It's flexible: it works for left and right hands, or fast and slow users.
-3. It's simple to work out.
-4. Its information is easy to see, hear or feel.
-5. Mistakes don't cause harm.
-6. It doesn't take much effort.
-7. There's enough space to reach it and use it.
+**Universal design** means designing so that as many people as possible can use something, without needing a special version. The [seven principles](inclusive-design.md#universal-design), with an example of each, are on the Inclusive design page. Choose one or two that matter for your user, and put them in your brief.
 
 *Think of it like this:* a ramp at a library door was built for wheelchairs. It also helps prams, delivery trolleys and somebody on crutches. Designing for one person's need often helps everybody.
 
-**Safety by design** means planning for harm before it happens, not adding a warning label afterwards. For an app, that might mean that new accounts are private from the start. For a toy, it means that there are no small parts to come loose.
+**Safety by design** means planning for harm before it happens, not adding a warning label afterwards. For a toy, it means that there are no small parts to come loose. [Read more](inclusive-design.md#safety-by-design).
 
 ## Writing the brief
 

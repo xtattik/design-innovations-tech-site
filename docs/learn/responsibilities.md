@@ -26,6 +26,11 @@
 
 **Ethics** means thinking about what's right, not only what's legal. A game can be legal and still be designed to keep children spending money.
 
+Two tricks to look out for, and to avoid in your own work:
+
+- **Planned obsolescence:** designing something so that it stops working, or feels old, sooner than it needs to. A battery that's glued in is an example, because when the battery wears out, so does the whole product.
+- **Dark patterns:** screens that are designed to confuse people or push them into a choice. Think of a big bright "Yes" and a tiny grey "No thanks", or a subscription that takes one click to start and ten to cancel.
+
 ### Make it part of your design
 
 Don't add ethics at the end. Turn it into **specifications**.
@@ -50,11 +55,29 @@ Compare designers by asking: what problem did they see, what did they do, and wh
 | Designer | When | What they did | Impact |
 | --- | --- | --- | --- |
 | **Marion Mahony Griffin** (architecture) | 1910s | Co-author, with Walter Burley Griffin, of the [winning design for Canberra](https://www.naa.gov.au/visit-us/events-and-exhibitions/marion-other-griffin/federal-capital-design-no-29) | Helped to shape a whole city. For a long time, most of the credit went to her husband |
-| **Dieter Rams** (product) | 1950s onwards | Simple, long-lasting radios, shelves and calculators. Wrote [ten principles for good design](https://www.vitsoe.com/gb/about/good-design) | Argued that good design is honest, long-lasting and "as little design as possible" |
+| **Dieter Rams** (product) | 1950s onwards | Simple, long-lasting radios, shelves and calculators. Wrote [ten principles for good design](https://www.vitsoe.com/gb/about/good-design) | Argued that good design is honest, long-lasting and "as little design as possible". Things that last don't need replacing, so there's less waste |
 | **Smart Design with Sam Farber** (product) | 1989 onwards | [Kitchen tools with fat, soft handles](https://www.cooperhewitt.org/2015/12/17/getting-a-grip-on-user-inspired-design/), after Betsey Farber's arthritis made an ordinary peeler hard to use | Showed that designing for people with sore hands can make a better product for everybody |
 | **Grace Lillian Lee** (fashion) | Today | [Woven body sculptures and fashion performances](https://www.qagoma.qld.gov.au/stories/australian-artist-grace-lillian-lee-preserving-culture-through-fashion-and-design) that draw on her Torres Strait Islander heritage | Keeps weaving knowledge strong, and opens doors for other designers |
 
-Find one more, from the field that your project is in.
+Stories about designers often leave out the environment, and so do most of the rows above. To fill the gap, ask: What was it made from? How long did people keep it? Could it be repaired?
+
+### How to compare two designers
+
+Choose one from the past and one from now who worked on a **similar problem**. Then use the same questions for both.
+
+???+ example "Worked example: designing things that last"
+    | | Dieter Rams, 606 shelves (1960) | Fairphone's designers (today) |
+    | --- | --- | --- |
+    | **Problem** | Storage that can grow and change with its owner | Phones that get thrown away when one part breaks |
+    | **What they did** | Shelves that [pin into a metal track](https://identity.ae/60-years-of-the-606-universal-shelving-system) without tools | A phone made from parts that the owner can swap, with [spare parts and repair guides](https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/gsma_study/fairphone-designed-for-circularity-and-built-to-last/) |
+    | **Impact on society** | People can add to what they own instead of starting again | People can fix their own phone. The company also tries to buy metals from [mines with fairer conditions](https://circulareconomy.europa.eu/platform/en/good-practices/fairphone-created-worlds-first-ethical-modular-smartphone) |
+    | **Impact on the environment** | New parts [still fit shelves from 1965](https://www.archpaper.com/2011/05/a-dieter-rams-design-stays-designed/), so old ones don't become waste | Replacing a cracked screen has a much smaller impact than making a new phone |
+
+    **Now write the comparison:** "**Both** designs last because the owner can change one part and keep the rest. **However**, shelves don't go out of date, **whereas** a phone also needs new software. So Fairphone's designers have to plan for years of updates as well as repairs. This shows that designing for a long life is harder when the technology keeps changing."
+
+    A list of facts about each one isn't a comparison. Words such as *both, however* and *whereas* make you connect them.
+
+Now find one more designer, from the field that your project is in.
 
 ## Who owns a design?
 
@@ -69,6 +92,8 @@ Find one more, from the field that your project is in.
 
 Source: [IP Australia](https://www.ipaustralia.gov.au/design-rights/what-are-design-rights). This is a simple guide, not legal advice.
 
+**What about "design rights"?** You may read online that new designs are protected automatically. That's partly true in some other countries, such as the UK. In Australia, rights over how a product looks come from **registering** the design. To stop somebody who copies it, the owner also has to get it [examined and certified](https://manuals.ipaustralia.gov.au/design/how-designs-are-protected-in-australia).
+
 *Think of a sneaker:* the logo is a trade mark, the shape could be a registered design, a new cushioning system could have a patent, and the advertisement has copyright.
 
 ![A sneaker with four labels. The logo is a trade mark. The way the cushion works could have a patent. The way the shoe looks could be a registered design. The words and photos in the advertisement have copyright.](../images/learn/sneaker-ip.svg)
@@ -78,7 +103,17 @@ Indigenous Cultural and Intellectual Property (ICIP) is different, and these law
 ## In your own project
 
 - **Inspired by** something? Name it in your folio, and explain what you changed.
-- **Downloaded a file?** Check the licence. **Creative Commons** licences tell you what you're allowed to do. "BY" means that you must name the creator. "NC" means you can't sell it.
+- **Downloaded a file?** Check the licence. **Creative Commons** licences tell you what you're allowed to do. They're made from [four codes](https://creativecommons.org/what-is-creative-commons/cc-licenses), and you'll see them on most 3D printing sites.
+
+    | Code | What you must do |
+    | --- | --- |
+    | **BY** | Name the creator |
+    | **NC** | Don't use it to make money |
+    | **SA** (share alike) | If you change it and share it, use the same licence |
+    | **ND** (no derivatives) | You can share it, but you can't share a changed version |
+
+    So "BY-NC-SA" means name them, don't sell it, and share your version in the same way.
+- **Copying without saying so?** That's **plagiarism**: pretending that somebody else's work is yours. It isn't the same as breaking copyright. You can have permission to use a file and still plagiarise it, if you don't say where it came from.
 - **Using a logo or character?** You need permission before you sell or publish it.
 - **Your design is yours.** Date your sketches. If you want to patent an idea, don't show it in public first, because that can stop you from getting the patent.
 
@@ -115,9 +150,12 @@ Indigenous Cultural and Intellectual Property (ICIP) is different, and these law
 | Term | Meaning |
 | --- | --- |
 | Ethics | Thinking about what's right and fair. |
+| Planned obsolescence | Designing something to stop working, or feel old, sooner than it needs to. |
+| Dark pattern | A screen that's designed to confuse people or push them into a choice. |
 | Intellectual property | Something created with the mind that somebody can own. |
 | Copyright | Automatic protection for things such as drawings, writing and code. |
 | Patent | Protection for how a new invention works. |
 | Registered design | Protection for how a new product looks. |
 | Trade mark | A sign, such as a logo, that shows who made something. |
 | Licence | Permission to use something, with rules. |
+| Plagiarism | Using somebody else's work and pretending that it's yours. |
