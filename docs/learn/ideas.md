@@ -67,6 +67,10 @@ Ask: "What in nature **grips, floats, folds, keeps cool** or does whatever my de
 
 Stuck? Spend three minutes on the worst ideas you can think of, such as a phone holder made of ice. Then flip each one. Ice melts, so what if the holder went flat when you didn't need it?
 
+### Draw a card
+
+The [Inspiration Cards](https://classroom-sims.xtattik.workers.dev/idea-cards/){ target="_blank" rel="noopener" } ask you one random question at a time. Say why you're stuck, draw a card and spend two minutes on it. Keep the useful ones, write your ideas under them, then copy them into your folio.
+
 ### Pass it on
 
 In a group, each person sketches an idea for two minutes and passes it to the left. The next person adds to it. Don't cross anything out.

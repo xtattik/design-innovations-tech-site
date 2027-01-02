@@ -8,6 +8,7 @@
 - [Choosing sheet (PDF)](../files/choose-your-project.pdf): compare two or three problems and pick one. It goes with [Choose your project](../projects/choose-your-project.md)
 - [Team kick-off sheet (PDF)](../files/team-kick-off.pdf): your first team meeting, with an agreement to sign. It goes with [Team kick-off](../start/team-kick-off.md)
 - [When your team disagrees (PDF)](../files/when-your-team-disagrees.pdf): six strategies, and a page to help you talk it through. It goes with [this page](../start/when-your-team-disagrees.md)
+- [Inspiration Cards](https://classroom-sims.xtattik.workers.dev/idea-cards/){ target="_blank" rel="noopener" }: 72 questions for when you're stuck. Use them on a screen, or select **Print all 72 cards** at the bottom of the page for a deck to cut out
 - [All rubrics (PDF)](../files/rubrics/dit-stage5-outcome-rubrics.pdf), or [read them online](rubrics.md)
 
 ## Software

@@ -49,13 +49,16 @@ For Google Slides or Canva, download the slide deck, then upload it there.
 | "I have a few problems, and I can't pick one" | [Choose your project](../projects/choose-your-project.md) |
 | "My team can't agree" | [When your team disagrees](when-your-team-disagrees.md) |
 | "I can't tell which idea is better" | [Consider: criteria](#criteria) |
-| "I have no ideas" | [Combine: content](#content), then [three ways to combine](#three-ways-to-combine) |
+| "I have no ideas" | [Combine: content](#content), then [three ways to combine](#three-ways-to-combine) or the [Inspiration Cards](https://classroom-sims.xtattik.workers.dev/idea-cards/?stuck=n){ target="_blank" rel="noopener" } |
 | "I don't know enough to start" | [Combine: research](#research) |
 | "I can't get the materials or tools I wanted" | [Combine: resources](#resources) |
 | "I have an idea, but I don't know what to do first" | [Craft: plan](#plan) |
-| "My ideas feel ordinary" | [Craft: play](#play) |
+| "My ideas feel ordinary" | [Craft: play](#play), or the [Inspiration Cards](https://classroom-sims.xtattik.workers.dev/idea-cards/?stuck=o){ target="_blank" rel="noopener" } |
 | "I think I'm finished" | [Critique: completion](#completion) |
 | "It didn't work" | [Critique: reconsider](#reconsider) |
+
+!!! tip "Just need a nudge?"
+    Draw an [Inspiration Card](https://classroom-sims.xtattik.workers.dev/idea-cards/){ target="_blank" rel="noopener" }. Each one asks a random question, such as "What if your budget was halved?" or "How would you make the problem worse?" Give it two minutes and write down whatever comes.
 
 ## Consider
 
@@ -165,6 +168,8 @@ Now put things together, and see what happens.
 - **Adapt:** find something that solves some of the problem. What would you have to change so that it solves the rest?
 - **Connect:** pick one skill, one concept and one resource, and ask, "What could these make together?" Do it five times. Strange combinations are the point.
 - **Experiment:** try it and see.
+
+Run out of combinations? The [Inspiration Cards](https://classroom-sims.xtattik.workers.dev/idea-cards/?kind=mix){ target="_blank" rel="noopener" } have more questions about mixing ideas.
 
 ### Experiment
 
